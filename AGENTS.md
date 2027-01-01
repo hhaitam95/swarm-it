@@ -7,12 +7,12 @@
 
 ## Roles and authority
 - **Haitam:** creative director, product owner, hands-on playtester, final approval.
-- **ChatGPT:** writes and maintains GitHub planning artifacts on explicit request; drafts tickets, reviews Sivi's *reported* implementation, suggests QA; cannot infer actual Spawn runtime behavior without evidence.
-- **Sivi:** implements in Spawn, saves known-good versions, validates what it can, submits one implementation report. GitHub **public read-only and on-demand**; no token, private-repo access, GitHub writes, repository source sync or webhook monitoring.
+- **ChatGPT:** writes and maintains GitHub planning artifacts on explicit request; drafts tickets, reviews Savi's *reported* implementation, suggests QA; cannot infer actual Spawn runtime behavior without evidence.
+- **Savi:** implements in Spawn, saves known-good versions, validates what it can, submits one implementation report. GitHub **public read-only and on-demand**; no token, private-repo access, GitHub writes, repository source sync or webhook monitoring.
 
 ## Read order before any implementation
-1. Read `AGENTS.md` and `PROJECT_STATUS.md`.
-2. Read the one explicitly approved GitHub issue, and relevant sections of `GAME_DESIGN.md` / `ROADMAP.md`.
+1. Read `SAVI_INBOX.md`, `AGENTS.md` and `PROJECT_STATUS.md` on Haitam's manual request. The inbox is the current handoff, not automatic permission; confirm its ID and issue, and the owner's explicit approval. Do not repeat completed or superseded handoffs.
+2. Read the one explicitly approved GitHub issue, and relevant sections of `GAME_DESIGN.md` / `ROADMAP.md`. If Haitam explicitly authorizes a pending inbox handoff in Spawn, that counts as approval for the named issue; a generic request to check does not. Stop if versions or instructions conflict.
 3. If exact revision matters, use links pinned to a Git commit SHA (branch views can be cached).
 4. Confirm scope and dependencies. Record **starting Spawn version** and current known-good checkpoint.
 5. Change only the approved feature; preserve existing working gameplay.
@@ -25,7 +25,7 @@ Do not implement every roadmap item, add unrelated content, claim unperformed te
 ## Ticket standards
 Each issue has: objective, current behavior (if established), scoped tasks, out-of-scope items, dependencies, acceptance criteria, playtest procedure, failure/rollback notes. Proposed numerical parameters are **hypotheses**, not tested settings. Prefer configurable timings and debug visibility where supported.
 
-## Report from Sivi (paste into a response to Haitam)
+## Report from Savi (paste into a response to Haitam)
 ```md
 Issue: #N
 Starting Spawn version: ...
@@ -41,7 +41,7 @@ Manual playtest steps: ...
 Recommendation / blocker: ...
 ```
 
-Haitam relays the report to ChatGPT for GitHub updates. **Do not attempt automatic polling or looped/timer prompting of Sivi**; it is against Spawn's terms.
+Savi returns the report as a text file with the handoff ID. Haitam uploads the report to ChatGPT for GitHub updates and the next inbox handoff. **Do not attempt automatic polling or looped/timer prompting of Savi**; it is against Spawn's terms.
 
 ## Project guardrails
 - Short, single-player, first-person comedy-horror; stealth in office, brief climax chase in data center.
