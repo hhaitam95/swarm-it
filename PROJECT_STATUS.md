@@ -1,28 +1,33 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** E00 — pre-production / repo initialization  
-**Playable-game stage:** Existing Spawn.co prototype reported by Haitam; **not inspected or verified in this repository**.  
-**Known-good Spawn version:** _Awaiting Sivi's assessment_  
-**Current approved implementation ticket:** _None. Begin with the non-implementation audit issue once Haitam requests it._  
-**Next gate:** Sivi assesses current Spawn prototype, constraints, checkpoint support, and smallest safe sandbox step.
+**Planning stage:** E00 — prototype audit received; owner approval pending.  
+**Playable-game stage:** Experimental Spawn 7 prototype, not an approved game design.  
+**Baseline:** Build 132 (`7293871e777f`), unchanged during assessment. Latest platform save reported by Sivi: 133 (`f6ee4ea77196`), architecture summary only. Baseline is known-good only for the reported smoke checks, not a fully validated game.  
+**Current approved implementation ticket:** None.  
+**Next gate:** Haitam reviews [Issue #1](https://github.com/hhaitam95/swarm-it/issues/1) and approves [Issue #2](https://github.com/hhaitam95/swarm-it/issues/2) (isolated controller bay) before implementation.
+
+## E00 assessment (Sivi's reported evidence, not independently playtested by ChatGPT)
+- Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
+- B switches between lit office and whitebox **but keeps active gameplay and timer**; H hides HUD. Keep current approximately 20 × 20 m office as a comparison, not final layout.
+- Existing normal shift is shared 1–4 player, five-minute purge timer, typing then USB backups West/East/South, uplink and exit. Capture drops USB but retains completed copies. Preserve as experiment; reusable interaction/progress/door systems. The approved direction remains single-player with access card → USB → security terminal.
+- Existing boss has inspections, distractions, hunting, scuttle and grab/return; keep as reference for later fairness testing. Guided Escape has Memory/Voice/Body tasks and town chase, not the proposed server-room finale.
+- Spawn supports JavaScript states, separate player input/stamina, obstacle maps, HUD, touch/gamepad bindings, animated models/screens, recorded audio, builder tests, captures and diagnostics. Seeded objectives and dedicated visibility/suspicion debug overlay not found.
+- Versioned undo/restore creates a new history entry; check intervening edits. Restoring a build need not restore live player state. Destructive restore untested; project unpublished.
+- No game changes, assets, publishing or source sync in E00. Preserve experimental assets for later review; no visual design approved.
+
+## Known issues and open risks
+- Fresh-start clarity: in one saved-state copy, Start Shift resumed round 12 at ~2:39; confirmed New Shift reset round 13 to 5:00 and removed USB. Not established for every fresh player. Track when working on shift reset; do not broaden controller bay ticket.
+- Fairness: inspection can trigger pursuit on desk-radius departure and some sprint alerts bypass sight checks, per inspection. Test cues and line-of-sight in E03; wall-grab not established.
+- Pacing: earlier experimental solo clears ~1:24, ~1:25 and guided ~1:39 do not establish final-game duration. Discuss whether approximately 10-minute maximum or 10–15-minute target before E06 balance; no target changed yet.
+- Untested: full Build 132 clear, all walls/routes, touch/gamepad feel, persistence, sustained performance, novice clarity; reported resolution drop unexplained. Seed validity and server ending not implemented/testable.
 
 ## Collaboration capabilities (Sivi's reported tests)
-- Sivi can read **public** GitHub documents (including raw and GitHub pages), public issues/comments/milestones **on demand**.
-- Branch content may be cached; for exact revisions provide commit-pinned links.
-- Sivi cannot authenticate to GitHub here, write files/issues/comments, export/sync source or watch webhooks.
-- Spawn saves are versioned; Sivi reports starting, resulting and known-good version. Published release rollback is separate.
-- Haitam manually invokes Sivi per approved ticket. Do not schedule loops or timers to invoke Sivi.
-- ChatGPT maintains GitHub planning through its connector when called upon, based on reports relayed by Haitam.
-
-## What is verified here
-- The repository is a **public planning repository**. Initial documentation and starter tickets are being established.
-- No Spawn code or implementation is modified as part of this setup.
+- Sivi reads public GitHub on demand; no writes, private access, source sync or webhooks. Use commit-pinned links if cached.
+- Haitam manually invokes Sivi per approved ticket. No timer/loop prompting.
+- ChatGPT maintains planning on GitHub based on relayed reports. Spawn remains the playable-game source of truth.
 
 ## Next steps
-1. Haitam asks Sivi to inspect the existing prototype using the **E00 audit issue** only.
-2. Sivi reads AGENTS.md, this status, the issue, and relevant design; returns structured report with version IDs and technical findings.
-3. Haitam relays report to ChatGPT; ChatGPT updates this file and the next issue.
-4. Haitam approves each implementation before proceeding.
-
-## Open unknowns
-Exact Spawn version and game mechanics, available scripting/runtime, asset handling, playable area/navigation, debug tools, export and screenshot capabilities. Do not assume answers.
+1. Haitam reviews the audit and approves the next task explicitly.
+2. Sivi implements only the builder-only isolated controller bay in #2, preserving the existing experimental office and chase.
+3. Haitam playtests isolation, controls, interaction, reset and return-to-office state, then approves or requests fixes.
+4. Proceed to E02 office greybox only after E01 passes.
