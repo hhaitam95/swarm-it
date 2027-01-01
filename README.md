@@ -1,0 +1,39 @@
+# SWARM IT! 🎮
+**An unofficial, short, single-player comedy-horror stealth game.** Built in **Spawn.co** with **Sivi**. The player is an overworked AI agent escaping a streamer-boss's office, surviving a server-room chase, and freeing fellow agents.
+
+> **Project status:** E00 — pre-production. No game implementation is tracked in this repository. Spawn.co is the source of truth for builds and versioned saves.
+
+## Start here
+- [Shared collaboration rules](AGENTS.md) — **read before any work**
+- [Game design](GAME_DESIGN.md) — experience, mechanics, story, levels and constraints
+- [Roadmap](ROADMAP.md) — milestone gates and scope
+- [Current project status](PROJECT_STATUS.md) — active issue, known-good Spawn build and blockers
+- [Creative ideas](IDEAS.md) — optional comedy and community references
+- [QA and implementation report](qa/PLAYTESTING.md)
+- [Design decisions](DECISIONS.md)
+- [GitHub Issues](https://github.com/hhaitam95/swarm-it/issues) — actionable work and bugs
+
+## Roles
+| Role | Responsibility |
+|---|---|
+| Haitam | Creative direction, scope approval, manual playtesting and final acceptance |
+| ChatGPT | Documentation, issue preparation, planning and QA review; writes to GitHub when invoked |
+| Sivi (Spawn.co) | Game implementation, Spawn version checkpoints and technical testing; **public GitHub read-only, on-demand** |
+
+## One-ticket workflow
+1. Haitam approves a single GitHub issue.
+2. Haitam tells Sivi: **“Implement issue #N from https://github.com/hhaitam95/swarm-it. First read AGENTS.md and PROJECT_STATUS.md.”**
+3. Sivi reads the approved issue and instructions, records the starting Spawn version, implements the scoped change and tests it.
+4. Sivi gives Haitam one structured implementation report. Haitam relays it to ChatGPT to update GitHub.
+5. Haitam playtests and approves or requests a targeted fix. **Do not begin the next ticket without approval.**
+
+No automatic Sivi polling, prompting loop or GitHub webhook: Sivi cannot listen to repository changes, and timer/loop prompting would violate Spawn's terms.
+
+## Guardrails
+- Gameplay-first greybox prototypes; no unsolicited full-game build or scope expansion.
+- Target 10–15 minutes for a successful initial playthrough, subject to testing.
+- Do not upload secrets, copied/unauthorized recordings or private assets to this public repository.
+- Fan-parody concept does **not** by itself grant rights to real-person likeness, clips or branding. Resolve public-use permissions.
+- Use commit-pinned file URLs for exact approved revisions when stale GitHub content is a concern.
+
+This repository contains **planning materials only**, not the Spawn source code or game assets.
