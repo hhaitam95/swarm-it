@@ -9,6 +9,7 @@
 - [Game design](GAME_DESIGN.md) — experience, mechanics, story, levels and constraints
 - [Roadmap](ROADMAP.md) — milestone gates and scope
 - [Current project status](PROJECT_STATUS.md) — active issue, known-good Spawn build and blockers
+- [Visual reference board](docs/VISUAL_REFERENCES.md) — mood, blockout and art inspiration (not approved assets)
 - [Creative ideas](IDEAS.md) — optional comedy and community references
 - [QA and implementation report](qa/PLAYTESTING.md)
 - [Design decisions](DECISIONS.md)
