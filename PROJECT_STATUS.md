@@ -1,10 +1,10 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** E02-A — empty office shell accepted; draft layout concept under review.  
+**Planning stage:** E02-A — empty office shell accepted; provisional Concept A massing test ready.  
 **Playable-game stage:** New standalone white sandbox in the same Spawn 7 project; old experiments inactive and preserved per Savi.  
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
-**Current ticket:** [Issue #13](https://github.com/hhaitam95/swarm-it/issues/13) — accepted and closed. #12 accepted; #2 on hold; #3 remains backlog. No new implementation ticket authorized.  
-**Next gate:** Review the [draft office layout concept A](docs/VISUAL_REFERENCES.md#vr-004--office-layout-concept-a-original-schematic-2027-01-01), then scope one small placement ticket.
+**Current ticket:** [Issue #14](https://github.com/hhaitam95/swarm-it/issues/14) — provisional geometry-only massing test; awaiting explicit activation in Spawn. #12 and #13 accepted; #2 on hold; #3 remains backlog.  
+**Next gate:** Owner reviews the proposed arrangement in first person after #14, before committing to detailed cubicles or other elements.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -47,12 +47,12 @@
 - ChatGPT maintains planning on GitHub based on relayed reports. Spawn remains the playable-game source of truth.
 
 ## Current handoff
-[SAVI_INBOX.md](SAVI_INBOX.md) is the single outbound instruction file. HANDOFF-004 supersedes HANDOFF-003. #12 accepted; #13 accepted; no new implementation authorized pending layout review. Savi returns one text-file report; Haitam uploads it to ChatGPT.
+[SAVI_INBOX.md](SAVI_INBOX.md) is the single outbound instruction file. HANDOFF-005 supersedes HANDOFF-004. #14 ready for explicit owner activation; no later work authorized. Savi returns one text-file report; Haitam uploads it to ChatGPT.
 
 ## New direction — clean restart
 Preserve experimental saves and assets for reference, but do not build further on the old office/shift/chase or controller bay. New project/scene must launch directly into a blank white floor with basic first-person movement only. If safe separation is unsupported, report options without destructive changes. Add walls and layout one approved small step at a time; original GDD remains design intent, not an instruction to implement all mechanics.
 
 ## Next steps
-1. Review the draft office layout concept A in docs/VISUAL_REFERENCES.md. Owner accepted the empty shell (Save 139), without a detailed per-check manual report.
-2. Agree on layout; then create one small placement ticket for workstation positions, no cubicles or other gameplay yet.
-3. Walk/test placements before the next task. #3 broader office layout remains backlog, not authorized.
+1. On explicit activation, Savi implements #14 only: two workstation masses, four simple pod masses, three nonblocking zone markers. Preserve accepted Save 139 and standalone space 12; no other features.
+2. Owner walks the routes and judges scale. Concept A remains provisional until approved after playtest.
+3. Revise geometry or proceed to incremental cubicle detailing after owner feedback. #3 broader office layout remains backlog, not authorized.
