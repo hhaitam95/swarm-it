@@ -2,7 +2,7 @@
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
 ## Current development priority: E02 (office blockout)
-Build 139's standalone white floor and empty four-wall shell are accepted. Next: revise the layout according to VR-005 (Concept B), after explicit HANDOFF-006 activation. Use primitive geometry only.
+Build 142 is the tested booth control, pending final layout acceptance. Owner approved VR-007 / HANDOFF-008 for reversible local depth comparison only. Use primitive geometry only.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -111,3 +111,25 @@ SOUTH / WORKER AISLE
 Visual inspiration shown in chat: rear-view dual-monitor gaming setup and industrial observation booth with viewing window. Exact search images not accessible for repository linking; descriptions only, no external assets copied. Original Build 132 booth is a historical visual reference, not approved art.
 
 Owner refinement: prefer LIVE over ON AIR for future streaming signage; defer to art phase. HANDOFF-007 tests booth geometry only.
+
+## VR-007 — Local booth depth comparison (HANDOFF-008)
+**Status:** owner approved reversible geometry test only, 2027-01-01. Build 142 is the control. See #14 active revision. Do not enlarge other office geometry.
+
+```text
+             BUILD 142                 PROPOSED
+NORTH      +------------+             +------------+  z=-10.50
+           |  monitors  |             |  monitors  |
+ z=-9.00   |  desk/seat |             |  desk/seat |
+           | rear 0.66m |             |            |
+           | usable     |             | rear 2.16m |
+           +==window==  +             +==window==  +  z=-6.60
+             east entry                  east entry
+SOUTH        SAME AISLE                  SAME AISLE
+           6 x 2.4m bay                6 x 3.9m bay
+```
+Rear usable clearance is an estimate; compare matched screenshots and measure. Only x=−3 to +3 north section extends. Window/entry remain fixed; no new visible decoration. The other four rooms and worker cubicles remain where they are. [Control aisle](https://www.spawn.co/cdn/value.d233531175e1ff86dd1c6d34e5836606f61ff3789fce12429b0f44a93f95b313.jpg) · [Window](https://www.spawn.co/cdn/value.c3f9f08286914cb9d5c3e73b3363a5eb6d7f19dda89cef5ae286ab8703afefab.jpg) · [Behind seat](https://www.spawn.co/cdn/value.733c93fd91d4242663998b4e2a54383d0cab73c465fd763c6172107274e9cbe5.jpg) · [Overhead](https://www.spawn.co/cdn/value.74b87c89b3b2c9596df48abb5c87c76ae935c83ada61a6d540e313f53c0327f0.jpg).
+
+### Future reference direction — descriptions only (not active scope)
+- Streamer's personal room: messy dual-monitor gaming setup, rolling chair, trash and gear; contrast with bleak worker area. Clear studio-style observation window and glass sliding door along frontage; LIVE header. Preserve back-of-boss and screen sightlines. No exact displayed search-image links available; record descriptions, not substitute URLs or copyrighted assets.
+- Office route concept: storage near booth (USB), security opposite corner, escape staging across office; Agent Prison optional narrative risk. Three required room stops only as proposed; access-card placement unresolved. Keep all four rooms until objective testing.
+- Concealment references: office cubicle partitions for line-of-sight breaks, crouch under desks (requires future accessible geometry), storage shelving/boxes for room concealment. None implemented. Test one predictable patrol first, then consider middle west cubicle opening variant only if needed.
