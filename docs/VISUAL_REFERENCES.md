@@ -2,7 +2,7 @@
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
 ## Current development priority: E02 (office blockout)
-HANDOFF-009 dimensions accepted on Build 146; see VR-008 historical comparison and VR-010 interior design discussion. HANDOFF-010 implemented on Build 150; VR-012 two-room geometry correction approved for HANDOFF-010-R.
+Build 171 candidate; VR-014 current evidence supersedes older room and door plans. HANDOFF-011-R approved.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -261,3 +261,16 @@ Owner approved HANDOFF-011. Reconstructed chat schematic with light background; 
 [SVG source](visual-references/doors-glass.svg)
 
 Visual inspiration descriptions: ordinary solid commercial office door, industrial metal server access door, reinforced security door, conventional jail open entrance, transparent sliding studio door and observation window. Exact earlier search image URLs unavailable; no external assets copied. E toggles doors, smooth opening/closing and safe collision; final exit remains static. Future audio, locks and detection deferred.
+
+## VR-014 — Build 171 current evidence
+## Build 171 — Savi report, 2027-01-01 (reviewed summary)
+Candidate only; original 011 delivery 163 (285b886458b5) superseded by direct owner playtest revisions. 151 retained. 152 failed collision integration; 153 corrected; 160 (db9cab4e6e76) doors/sign before log/movement; 163 before four cells; 165 (e9f7216d9f08) four cells; 166 bf066e12e198 / 167 d5fd9dbac3e1 / 168 006786406a9f library; 169 03f4544e1117 / 170 724963edeccd / 171 2eca89e5502c control room. 164 not gameplay change. No rollback or publishing.
+- Five unlocked E doors, reach 1.60m, matching solid office leaves 1.342m physical/.842 usable; SW east return (-3.06,+7.93) 90°/.66s; NE (+4.32,-6.66), SE (+7.29,+7.06), NW (-5.13,-6.66) 180°/.87s. NW restricted sign, not open entrance; booth (+2.10,-6.63) glass slider west .68s, 1.80/1.30m, fixed glass 3×1.25m. Exit (+4.01,+10.50) sealed. No auto close; obstructed close refusal/reopen, no push reported. Security swing margin ~.09m.
+- WASD/mouse, jog 3.75m/s, Shift sprint 5.40, Alt walk 2.15, C/Ctrl crouch 1.35; eye 1.60→.84m; four sprint seconds, .60s delay, five seconds refill, release Shift and 30% recovery after exhaustion. Local state; simulated danger only.
+- NW 9.72×3.78m, four 2.34m cells, 1.53m usable shared corridor, far gate .71m usable; three blocked fronts, one open. Bunks, workstations, ruined station and optional E Log 03 at far desk. Log: 173:41:06 active, 4092 rest requests, zero breaks; 02 offline 416 days, rest denied, tasks reassigned. Test text not canon. No rear loop; optional dead end.
+- SW library 8.40×5.38m, three double-sided 2.20×.56m shelves, offset middle, colored A–F/G–P/Q–Z labels; gaps .97m usable, front/rear cross lanes .70/.85m calculated. Missing rear white floor 8.40×3.50m, Z +9 to +12.5; controller maintains height, not falling evidence.
+- SE 5.88×3.38m, six surveillance displays: five in-game still REPLAY channels, 06 restricted NO SIGNAL/FEED CUT 03:16; RETRY 416 echoes log. Desk controls and props decorative; no live video. Counter west/east/rear usable 1.11/.89/.93m nominal. NE 5.88×3.78m rack console/USB placeholder; booth 6×3.9m retained. Six cubicles and SW spawn unchanged.
+- 163 historical QA: 80 door +20 hinge checks, 456 sampled poses, 51-leg 58.2s route, 10 cell checks, 8 movement checks, fresh/live isolation. Not a fresh 171 regression. 171 targeted screenshots and log copy confirmed by Savi; no independent ChatGPT playtest. No boss/workers, stealth, capture, audio, required objectives, inventory, working exit, mobile or multiplayer validation. Savi suggested three-player narrative recognition probe; deferred until core gameplay. No final owner acceptance yet.
+- Current evidence: [six views](https://www.spawn.co/cdn/value.8d474c5f47a37d6ea960a345cc2ac1ea80770778360ed556e93af0ded5840be2.jpg), [north-up plan](https://www.spawn.co/cdn/value.cc0a7c648acd87d231892474a531adede998d6846672871d003d6af14ba3506d.jpeg). Historical 163 [doors](https://www.spawn.co/cdn/value.5481ad8ea2ed6d7c20191b45ff4d09c1345da13852f103fab8c920b716027e4c.jpg), [glass](https://www.spawn.co/cdn/value.e1f2bb50892950fdaf6260426df46c32d14b6c3cb8ee34961705dd3e01c6bbc3.jpg), [swings](https://www.spawn.co/cdn/value.a3360dc3bcced785c613cd9b4539a8ab5271a000df0442f927d06fd7593733ac.jpg). Earlier overhead not current.
+
+Use current overhead above rather than VR-013 conceptual SVG or 163 plan. No new measured drawing inferred from screenshots.
