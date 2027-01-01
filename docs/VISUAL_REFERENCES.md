@@ -92,3 +92,20 @@ These are newly sourced examples of the previously discussed visual direction, n
 When ChatGPT shows relevant visual references in project responses, append a related reference entry here (or link directly from the relevant ticket), with the visual source URL/image link if verifiable, intended mood or gameplay detail, phase and status. Original sketches may be added when explicitly requested and suitable for public sharing. If an exact displayed image is not accessible, label the description or replacement as such rather than invent a URL.
 
 Savi should read the relevant reference entries for the approved phase, and use them to understand intended direction only. Never copy an existing game's asset or level, assume a reference grants commercial rights, or add visual polish before gameplay validation. Keep third-party assets and downloaded recordings out of the public repo; link to legitimate source pages for inspiration.
+
+## VR-006 — Boss streaming booth refinement (owner feedback, 2027-01-01)
+Proposed local correction to Build 141, not implementation authorization. Preserve six cubicles and four rooms. Boss sits facing north toward two monitors, back toward workers to south. Restore original prototype's ON AIR frontage: partial wall with viewing opening and accessible side entrance; exact dimensions provisional. Player should see boss's back and screen faces from office and approach behind him. Greybox only: desk, monitor slabs, seat marker, frontage and opening; no boss AI, lighting, actual chat or final assets. Check sightlines from main aisle and access without narrowing primary routes. Keep 141 as rollback. Defer alternate cubicle rotation until stealth testing.
+
+```text
+NORTH
++-----------------------+
+|   CHAT    AI SCREEN   |
+|       DESK            |
+|       ^ boss          |
+|       back            |
+|                       |
+|-- ON AIR / window --  | <- side entry
++-----------------------+
+SOUTH / WORKER AISLE
+```
+Visual inspiration shown in chat: rear-view dual-monitor gaming setup and industrial observation booth with viewing window. Exact search images not accessible for repository linking; descriptions only, no external assets copied. Original Build 132 booth is a historical visual reference, not approved art.
