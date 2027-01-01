@@ -1,8 +1,8 @@
 # Visual reference board — SWARM IT!
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
-## Current development priority: combined HANDOFF-017+018 ready for explicit invocation
-Build 228 accepted; see VR-024 for evidence and VR-025 for production art direction. No publishing authorized.
+## Current development priority: HANDOFF-017-R realistic horror correction
+Build 250 partial; 228 accepted gameplay. VR-026 supersedes earlier stylized mood. See [full handoff](HANDOFF-017-R.md). A–B benchmark gate then C–F full visible asset replacement on approval. No publishing.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -354,3 +354,45 @@ Owner requested one combined final package. [#11](https://github.com/hhaitam95/s
 - **Character:** original fictional caricature, expressive headset-wearing goblin with lanky silhouette, hunched shoulders, long arms, seated typing / upright patrol / four-limb chase. Original rig/pose fallback, no copying third-party model or exact likeness. Existing passable AI staff, exhausted poses. Keep collider and LOS/reach semantics.
 - **Sound/comedy:** distinguish booth typing/grumbles, chair warning, patrol, chase, capture and shutdown via distance/door gain, original SFX or cleared voice. Rare fart then desk slam, generic funny prompt/chat lines and admin-revoked payoff. No copyrighted music or uncleared stream recordings; original or permission-cleared audio only. Essential cues captioned/visible when muted.
 - **UI:** custom restrained objective and interaction prompts, hold progress, stamina, retry/replay, small title/control/result treatment. Color plus text/shape, adequate contrast, no exact proprietary interface. No decorative signage blocking navigation. Keep production art proportionate to performance. See full #11 acceptance and staged QA.
+
+
+## VR-026 — Realistic horror correction: recover the identity of Build 132 (2027-01-01)
+**Current direction supersedes VR-025's stylized sandbox aesthetic only.** Execution authority: [#11](https://github.com/hhaitam95/swarm-it/issues/11) and [HANDOFF-017-R](HANDOFF-017-R.md). Build 250 is reported partial, not owner accepted. 228 remains accepted gameplay. No release. Full visual replacement is the target for both levels. Start with one office/booth benchmark and stop for visual acceptance; the detailed rollout is queued behind this gate.
+
+### Primary: our own game
+- Build 132 (7293871e777f) historical office captures provided by Haitam in chat: dirty stained green-grey walls, cracked ceiling grid, cool broken-looking fluorescent strips, dark worn tile/checker floor, walnut desks, near-black cubicles, teal monitor screens, strong red booth behind window slats, unsettling old boss silhouette. **Recover this atmosphere, not old geometry, old game code or protected/uncleared material.** Actual images from chat lack public direct URLs; Savi should inspect the historical version non-destructively via Spawn history/available captures. Never restore active head to 132 just to read it. If non-destructive inspection unavailable, ask Haitam to share the original captures.
+- Recent candidate [250 final views](https://www.spawn.co/cdn/value.7214cff0e38b6ab0266332d27753bd9bda1e5d4e82a039f5148d541a029a2a1d.jpg), [248–249 details](https://www.spawn.co/cdn/value.9cdcd351f1fd774a8fa4b7556ff934e1fb346ea8e28edeccbba5520697915b41.jpg), [247 desk/aisle](https://www.spawn.co/cdn/value.d78bbd18b50b7793455f125957331b9d2f8f34fdfafe02dece733a91ff6c2dcd.jpg), [progressive baseline vs production](https://www.spawn.co/cdn/value.49353aa01cd812f51ff6bd101dd03a67c066362167925a8b5650872c9ae90bf8.jpg). URLs are reconstructed from Savi's supplied Spawn-relative paths; not independently retrieved or certified. These are comparison targets, not proof of aesthetic success.
+ 
+![Original illustrative lighting direction](visual-references/horror-lighting-benchmark.svg)
+
+[SVG source](visual-references/horror-lighting-benchmark.svg). Concept diagram: existing arrangement generally, no new geometry, no measured lighting settings; darkness hierarchy and focal points only.
+
+### Curated external visual references (inspiration only; source pages contain images)
+| Ref | Source | Observe and apply selectively |
+|---|---|---|
+| R1 | [Stuart Winton — Office Environment](https://spookysketches.artstation.com/projects/Jld34R) | Strongest external direction: believable deteriorated late-80s working office, practical light and color contrast. Study environmental believability and lighting, not its plan, models or monster. |
+| R2 | [Dmitriy Pavlov — Abandoned office on factory premises](https://jarheadsandman.artstation.com/projects/OGKb5w) | Dust, discolored surfaces, faded carpet and scattered records; directional shadow. SWARM IT remains operational, so no collapse, vegetation invasion, or copied scene. |
+| R3 | [CubeSpace — real cubicles, Asa Wilson](https://commons.wikimedia.org/wiki/File:CubeSpace.jpg) | Real modular partition proportions, dark trim, desk/ceiling relationships, repetition. Use as reference; not the clean lighting target. |
+| R4 | [OboeBlanket — Messy office cubicle photo](https://commons.wikimedia.org/wiki/File:Messy_office_(cubicle).jpg) | Human-scale office clutter: small objects and believable desk use, not uniformly scattered identical cubes. |
+| R5 | [Ecem — Abandoned Control Room](https://clyraze.artstation.com/projects/YG054P) | Industrial desk/casework, aged paint and directional light. Apply restrained surface aging to boss booth/security, not control room layout or exact designs. |
+| R6 | [Matthew Fogarty — Base Under Attack relighting study](https://matthewfogarty.artstation.com/projects/98oWXq) | Localized emergency-red lighting contrasted against cooler work lights. Red is a motivated source, not a global red wash. Do not copy military scene. |
+| R7 | [James Fort Prison — cell photo](https://commons.wikimedia.org/wiki/File:James_Fort_Prison_-_Inside_the_cell.jpg) | Conventional bars and severe institutional enclosure; preserve existing three-cell office prison footprint, add believable material only after benchmark. |
+| R8 | [Derrick Coetzee — Front of server racks at NERSC](https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg) | Rack height/vent details, overhead cable organization, grounded industrial specificity. Preserve current route, carts and posts. |
+| R9 | [80 Level — Setting Up a Mysterious 3D Scene](https://80.lv/articles/setting-up-a-mysterious-looking-3d-scene-in-maya-substance-3d-unreal-engine) | Study exposure control and readable horror; do not assume Spawn supports Unreal-specific features. |
+
+| R10 | [Redhill Games — The Facility](https://www.redhillgames.com/portfolio/the-facility/) | Realistic industrial horror production: carefully staged POV, tangible materials, ordinary equipment that implies a disturbing story. Study the broad art direction and focal hierarchy, not the actual assets or scene. |
+
+These sources were found through web search. External artwork and photos are visual references only, not permission to use their imagery, models, level geometry or distinctive elements in-game. No existing game scenes are to be recreated. The CC0 asset links below are separate. Savi may have limited access to preview images; if a page fails, use the primary project reference and written notes, not an unsourced imitation.
+
+### Optional production material candidates (actual asset pages, not imported)
+[Poly Haven asset license](https://polyhaven.com/license) and [ambientCG official library](https://ambientcg.com/?og=1) state their assets are CC0. Verify the exact selected asset and license when importing; document title/source/license, actual texture resolution/size and modified use. No automatic scraping or mandatory imports; native Spawn equivalents, old project-approved resources and procedural masks preferred where faster. Do not import other material from these websites' logos/images or third-party referenced projects. No external asset purchases.
+| Candidate | Use |
+|---|---|
+| [Worn Plaster Wall](https://polyhaven.com/a/worn_plaster_wall), [Painted Plaster Wall](https://polyhaven.com/a/painted_plaster_wall), [Brushed Concrete 2](https://polyhaven.com/a/brushed_concrete_2) | Rough painted institutional walls, stains, chipped lower edges; avoid extreme exposed brick everywhere. |
+| [Worn Tile Floor](https://polyhaven.com/a/worn_tile_floor), [Floor Tiles 06](https://polyhaven.com/a/floor_tiles_06) | Dark scuffed square floor and restrained checker reference; no high-gloss marble showroom. |
+| [Wood Table Worn](https://polyhaven.com/a/wood_table_worn) | Walnut/brown desks with visible grain and contact grime, not shiny rounded toy surfaces. |
+| [Metal Plate 02](https://polyhaven.com/a/metal_plate_02), [Metal Plate](https://polyhaven.com/a/metal_plate) | Dull steel, scraped paint, future data center floors and bars. |
+| [Metal Office Desk](https://polyhaven.com/a/metal_office_desk) | Optional verified-license casework reference or mesh for compatible existing footprint. Not mandatory replacement. |
+| [Poly Haven Furniture](https://polyhaven.com/models/furniture) | Candidate catalogue for racks, storage cart or bunk only if native import and performance support. |
+
+Use appropriate small texture variants starting ~1K/2K for near hero surfaces and lower for repeated props; not source 8K/16K by default. Normal/roughness/AO only if supported and efficient; avoid geometry displacement and new collisions. Asset site license does not establish rights for the existing third-party boss head/likeness, user-provided mic clips, or trademarks.

@@ -14,7 +14,11 @@ All milestones are **planned internal labels**, not evidence that corresponding 
 | E08 / v0.8 | Comedy, environmental narrative, optional Easter eggs | Jokes improve game; tension still works |
 | E09 / v0.9–1.0 | Regression, external playtesting, optimization, publish | Release checklist complete and user-approved |
 
-## Current execution order — Build 228
+## Current execution order — Build 250 partial / Build 228 accepted
+1. HANDOFF-017-R A–B: realistic office/booth benchmark; compare to 132 and 250, owner visual gate.
+2. C–E: replace/rebuild all visible low-poly assets across both levels, realistic animation and sound; only after benchmark approval and invocation.
+3. F: full visual coverage, performance/regression QA and rights readiness, then owner acceptance. No release without separate approval.
+See [active handoff](docs/HANDOFF-017-R.md). Historical 017+018 below superseded in art direction and execution gates.
 ## Build 228 — HANDOFF-016 accepted 2027-01-01
 Haitam explicitly approved Build 228 and all five manual QA checks after Savi's report. Current accepted Spawn build **228 (6f69c10177ef)**. Preserve **223 (e1a3812b3a5f)** full pre-016 rollback; A 224 (b63b40204b07), B 225 (1f77baf25cf3), C 226 (8f547aeaacf0), D 227 (2581a28f2818), D final 228; all 015/014 and earlier checkpoints separately. No restore/history rewrite or publishing. [Issue #7](https://github.com/hhaitam95/swarm-it/issues/7) complete. [Savi's stage QA contact sheet](https://www.spawn.co/cdn/value.b669de20a3af0c4f9856b2429bbd13bb2af5f2ddbaa5fd2b64b6de3bd7fbf4d5.jpg), positioned captures not footage of timed runs.
 - **Complete end-to-end gameplay:** authorized physical crossing (bank 5, team USB) locks office behind player; same local boss actor reassigned to Intake in a scripted threshold handoff, not physical transit from desk. 3s intro, 6.2m/s burst 1.3s then 3.12m/s recovery 2.3s, warning, legal corridor search refreshed ~.32s; clear reach under 1.08m and >.31s windup. Three existing carts pause for occupied sweep and each cause one proximity stumble 1.6s, not physics impacts. Side doors breach under pursuit; Low standing-clear. Master gate opens under pressure after >2.6s nearby (~.86s lift); occupied drop refused. Hold fresh E 1.65s at Master within 1.9m, valid aim/stationary; interruption/capture cancels. Admin revoked, boss stops, six FREE indicators (not crowd evacuation), USB retained. Final E opens doors after shutdown only; physical z73.94 crossing wins, persistent result. R after defeat retries Intake with bank/USB and reset chase/stamina/carts/gate/doors; Enter fresh run 05, no items/unlocks. Builder L/R preview cannot award win. No new map, office retuning or art pass.
@@ -66,5 +70,5 @@ Prioritize fun and functional completeness over decoration; drop optional polish
 ## Initial milestone plan
 Use issue title prefixes `[E00]`, `[E01]` etc. until GitHub milestones are created. If available, assign issues to native GitHub milestones corresponding to phases. GitHub is planning-only; Spawn is playable-game source of truth.
 
-## Final package acceleration — owner requested 2027-01-01
+## Historical final package acceleration — owner requested 2027-01-01
 One invocation of [#11](https://github.com/hhaitam95/swarm-it/issues/11) executes HANDOFF-017 A–F and HANDOFF-018 A–C in sequence. #8–10 are supporting tracking tickets, not additional invocations. 228 remains accepted baseline; save each stage, fix/test before continuing and submit one final report. Owner's explicit final acceptance and publishing approval remain separate. No release without rights/platform review.
