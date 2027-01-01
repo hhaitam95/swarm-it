@@ -1,9 +1,10 @@
 # SWARM IT! 🎮
-**An unofficial, short, single-player comedy-horror stealth game.** Built in **Spawn.co** with **Sivi**. The player is an overworked AI agent escaping a streamer-boss's office, surviving a server-room chase, and freeing fellow agents.
+**An unofficial, short, single-player comedy-horror stealth game.** Built in **Spawn.co** with **Savi**. The player is an overworked AI agent escaping a streamer-boss's office, surviving a server-room chase, and freeing fellow agents.
 
 > **Project status:** E00 — pre-production. No game implementation is tracked in this repository. Spawn.co is the source of truth for builds and versioned saves.
 
 ## Start here
+- [Savi inbox](SAVI_INBOX.md) — **current handoff and approval state**
 - [Shared collaboration rules](AGENTS.md) — **read before any work**
 - [Game design](GAME_DESIGN.md) — experience, mechanics, story, levels and constraints
 - [Roadmap](ROADMAP.md) — milestone gates and scope
@@ -18,16 +19,16 @@
 |---|---|
 | Haitam | Creative direction, scope approval, manual playtesting and final acceptance |
 | ChatGPT | Documentation, issue preparation, planning and QA review; writes to GitHub when invoked |
-| Sivi (Spawn.co) | Game implementation, Spawn version checkpoints and technical testing; **public GitHub read-only, on-demand** |
+| Savi (Spawn.co) | Game implementation, Spawn version checkpoints and technical testing; **public GitHub read-only, on-demand** |
 
 ## One-ticket workflow
-1. Haitam approves a single GitHub issue.
-2. Haitam tells Sivi: **“Implement issue #N from https://github.com/hhaitam95/swarm-it. First read AGENTS.md and PROJECT_STATUS.md.”**
-3. Sivi reads the approved issue and instructions, records the starting Spawn version, implements the scoped change and tests it.
-4. Sivi gives Haitam one structured implementation report. Haitam relays it to ChatGPT to update GitHub.
+1. ChatGPT prepares the current handoff in [SAVI_INBOX.md](SAVI_INBOX.md) and links the scoped GitHub issue.
+2. Haitam explicitly approves the ticket and tells Savi to check the inbox and act on that handoff. A generic check request alone does not approve a pending task.
+3. Savi reads the inbox, approved issue and instructions, records starting Spawn version, implements the scoped change and tests it.
+4. Savi gives Haitam one structured text-file report. Haitam uploads it to ChatGPT for review and GitHub updates.
 5. Haitam playtests and approves or requests a targeted fix. **Do not begin the next ticket without approval.**
 
-No automatic Sivi polling, prompting loop or GitHub webhook: Sivi cannot listen to repository changes, and timer/loop prompting would violate Spawn's terms.
+No automatic Savi polling, prompting loop or GitHub webhook: Savi cannot listen to repository changes, and timer/loop prompting would violate Spawn's terms.
 
 ## Guardrails
 - Gameplay-first greybox prototypes; no unsolicited full-game build or scope expansion.
