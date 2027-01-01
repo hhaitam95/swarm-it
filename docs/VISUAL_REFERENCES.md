@@ -145,3 +145,42 @@ Owner approved moving forward 2027-01-01. Baseline/rollback Build 143 (0fee45172
 Evidence: Savi's design discussion reports Build 143 and booth dimensions, not a new playtest or complete HANDOFF-008 QA. [Aisle](https://www.spawn.co/cdn/value.64a07445a103e6e76d484ae7e3d8eecf448cba1ba81939d948727576d2a6b69e.jpeg) · [142/143 overhead](https://www.spawn.co/cdn/value.fad430dc2712219af4a7039cf7b19027db8a2dd7b5bfc0127c67943586ad13a8.jpg). Not independently verified.
 
 Visual inspiration from chat (descriptions only, exact source URLs unavailable): corporate archive filing cabinets, dark office server racks, dystopian AI cells, security monitors and exit. Distinct primitive silhouettes only. Prior VR-005 room assignments superseded by this proposal. No external assets copied.
+
+## VR-009 — Narrative room interiors and door baseline
+
+**Status:** ChatGPT initial design ideas recorded at Haitam's request, 2027-01-01. For future interior/door playtests, not an active implementation instruction. HANDOFF-009 dimension comparison remains unchanged. See [GAME_DESIGN.md](../GAME_DESIGN.md#current-narrative-to-room-baseline-2027-01-01-provisional) for the narrative and future objective chain. This original conceptual diagram is not to scale and is not new approved geometry.
+
+```text
+                               NORTH
++------------------+---------------------+------------------+
+| AI PRISON        | STREAMER BOOTH       | OFFICE SERVERS   |
+| cells / desks    | dual screens / desk  | racks / terminal |
+| empty cell       | chair (faces north)  | USB placeholder  |
+| open entrance    | window / glass slide | solid door       |
++------------------+---------------------+------------------+
+                      NORTH CROSS AISLE
+       Side aisle    [cub 1]  |  [cub 2]    Side aisle
+                     [cub 3]  |  [cub 4]
+                     [PLAYER] |  [cub 6]
+                          MAIN AISLE
+                      SOUTH CROSS AISLE
++------------------+                     +------------------+
+| ARCHIVE          |                     | SECURITY / EXIT  |
+| files / shelf    |                     | control desk     |
+| card placeholder |                     | cover / exit     |
+| solid door       |                     | solid entry door |
++------------------+                     +------------------+
+
+Required route: player -> archive -> office servers -> security/exit.
+Optional: AI prison. Level 2 begins after the future final escape door.
+```
+
+| Room | Silhouette / primitive reference | Mood or narrative cue (later) |
+|---|---|---|
+| Archive | Tall filing cabinets, one solid freestanding file shelf, records desk | Bureaucratic records of terminated/replaced agents; your record is next. |
+| Office servers | Rectangular full-height rack blocks, backup terminal, equipment blocks | Active computer infrastructure, not an abandoned storage closet; USB/backup. |
+| AI prison | Cell dividers, small desks, one empty cell, permanently open threshold | Deprecated agents still being forced to work. Optional eerie discovery. |
+| Security/exit | Control desk, monitor slabs, tall cabinet, exit marker | Controlled access and last obstacle to escape. |
+| Streamer booth | Existing desk, dual monitors, seat facing away, later gear blocks; clear window and sliding door | Streamer's personal command center with chat and assistant screens; future LIVE sign and audio cues. |
+
+Visual references shown in chat: office file archive, server rack room, dystopian holding cells, security control station and dual-monitor streaming studio. Exact image URLs were not retained, so these descriptions and the original schematic are recorded instead; no external images or assets are copied. Use primitive silhouettes, not decorative detail, to test whether players can identify rooms and find cover. Test doors in a separate approved step after room geometry/interior review; maintain clear sightlines and retreat paths.
