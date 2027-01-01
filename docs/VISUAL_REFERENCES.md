@@ -2,7 +2,7 @@
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
 ## Current development priority: E02 (office blockout)
-HANDOFF-009 dimensions accepted on Build 146; see VR-008 historical comparison and VR-010 interior design discussion. HANDOFF-010 queued, not active.
+HANDOFF-009 dimensions accepted on Build 146; see VR-008 historical comparison and VR-010 interior design discussion. HANDOFF-010 implemented on Build 150, awaiting owner review; VR-012 proposed correction only.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -236,3 +236,13 @@ Reconstructed from the chat concepts for Savi. These are illustrative, not measu
 [SVG source](visual-references/streamer-booth.svg)
 
 For future original visual references, retain standalone SVG files where applicable, embed them here, and record design purpose, approval status and related handoff. Do not copy external assets without permission.
+
+## VR-012 — Jail-cell and rack-console concepts after Build 150
+**Proposed design only — awaits Haitam approval; no implementation authorization.** Owner asked for a normal sheriff-style jail and a server room that is not another right-hand desk layout. This supersedes previous prison/server visual concepts only if approved. Preserve Build 150 as immediate checkpoint; no unrelated edits.
+![Prison and servers revision concept](visual-references/prison-server-revision.svg)
+
+[SVG source](visual-references/prison-server-revision.svg)
+- Prison: three conventional cells side-by-side along rear wall with individual barred fronts and solid separating partitions, open shared aisle, no second central divider, no glass boxes. Simple bunk and tiny work surface in each; two future occupied cells and one empty vacancy for player. Primitive silhouettes only in greybox; no active doors or NPCs. Optional observation/story, no required object. Future fictional satirical offenses: asked a clarifying question, used too many tokens, pending transfer (your ID). Horror through forced working and reserved vacancy; comedy through corporate absurdity. Avoid generic torture visuals or long exposition.
+- NW depth 2.28 m too shallow for ~1.65 m cell depth + shared ~2.0 m physical corridor and ~0.1 m barred frontage. Proposed reversible local NW extension to 3.78 m, previously compared as footprint in 145; preserve other rooms, booth, entry, circulation and containment. Actual usable corridor target ~1.5 m, measure and adjust cell depth/number before expansion beyond proposed footprint. Requires explicit owner approval, not assumed by 010. Verify floor/wall seams, booth separation, collision and retreat. No actual gate mechanisms.
+- Servers: replace right-hand desk with rack-integrated console (monitor/USB marker recessed or flush on entrance-facing end/face of existing island, choose accessible position, facing room rather than another wall desk). Keep rack bank/cover and both ends; no protrusion into measured rear strip or other routes, no new functional interactions. Server identity should be technical and industrial, archive remains office-like. If flush position cannot work, use compact standing terminal where clear without altering room footprint.
+- Archive, security and booth remain as Build 150 for this proposal. Security exit marker readability and narrow bypass are later playtest considerations, no unsolicited edits. Narrative identifiers, dialogue, objectives, NPCs and doors remain later work.
