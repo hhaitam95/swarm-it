@@ -1,8 +1,8 @@
 # Visual reference board — SWARM IT!
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
-## Current development priority: E03-B discussion only
-Build 211 accepted; no active implementation.
+## Current development priority: HANDOFF-014 — Level 1 boss system
+Build 211 accepted; Issue #5 approved for explicit Spawn invocation. Use existing Build 211 streamer/office and prior booth/cover references as geometry and behavior context only. No new visual asset pass or external clip rights implied. Future references remain backlog.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
