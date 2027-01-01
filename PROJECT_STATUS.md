@@ -1,10 +1,10 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** E02-A — empty office shell implemented; awaiting owner QA.  
+**Planning stage:** E02-A — empty office shell accepted; draft layout concept under review.  
 **Playable-game stage:** New standalone white sandbox in the same Spawn 7 project; old experiments inactive and preserved per Savi.  
-**Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 138 (`2f3fc089ef57`), standalone space 12. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
-**Current ticket:** [Issue #13](https://github.com/hhaitam95/swarm-it/issues/13) — implemented in Save 139 (`a8df21d7da5a`); awaiting owner QA. #12 accepted; #2 on hold; #3 remains backlog.  
-**Next gate:** Haitam checks four walls, corners, legacy key isolation and fresh reload, then approves or requests a targeted fix.
+**Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
+**Current ticket:** [Issue #13](https://github.com/hhaitam95/swarm-it/issues/13) — accepted and closed. #12 accepted; #2 on hold; #3 remains backlog. No new implementation ticket authorized.  
+**Next gate:** Review the [draft office layout concept A](docs/VISUAL_REFERENCES.md#vr-004--office-layout-concept-a-original-schematic-2027-01-01), then scope one small placement ticket.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -29,7 +29,7 @@
 - Revised report: Save 137 FAILED on Haitam's live page; old whitebox office in space 7 overlapped new floor. Savi corrected Save 138 (2f3fc089ef57) using isolated space 12 and view following the floor's space. Savi reports live office disappeared and fresh entry, reported viewpoint, walking and B-key checks passed; no movement tuning. Earlier full movement/edge tests were on 137. [Corrected screenshot](https://www.spawn.co/cdn/value.3537e9ada9770c01ca17b3e03b6ced3ed3231783dfd3399a1ba4f0dcd2798eab.jpg). Haitam approved moving forward. No destructive restore tested; inspect intervening changes and use 136 (not 137) for pre-ticket rollback. Desktop only; no independent ChatGPT playtest.
 
 ## Implementation evidence — HANDOFF-004 (Savi report, 2027-01-01)
-- **Implemented, pending owner QA; not accepted.** Start and rollback Save 138 (2f3fc089ef57); result Save 139 (a8df21d7da5a).
+- **Accepted by Haitam ('Works well', 2027-01-01).** Start and rollback Save 138 (2f3fc089ef57); result Save 139 (a8df21d7da5a).
 - Four plain walls, 3 m high and 0.2 m thick, open above. Inner faces at ±9 m on unchanged 18 × 18 m floor. Existing 0.25 m inset stops movement at ±8.75 m without controller tuning. Old experiments inactive and preserved, no other features or publishing.
 - Savi reports 19 desktop checks passed (15 fresh isolated session, 4 live room): entry/spawn/eye height, geometry, look/WASD, all walls/corners (staged approaches), wall sliding and no escape. B/P/E did not revive legacy modes in either fresh session or live room as separate player. Existing creator page camera/floor/walls together in space 12.
 - Limitation: Savi did not provide inputs to or reload Haitam's own tab; owner verifies live view, collision and reload. ChatGPT has not independently playtested. Dimensions remain provisional.
@@ -47,12 +47,12 @@
 - ChatGPT maintains planning on GitHub based on relayed reports. Spawn remains the playable-game source of truth.
 
 ## Current handoff
-[SAVI_INBOX.md](SAVI_INBOX.md) is the single outbound instruction file. HANDOFF-004 supersedes HANDOFF-003. #12 accepted; #13 implemented; awaiting Haitam's manual QA and approval. Savi returns one text-file report; Haitam uploads it to ChatGPT.
+[SAVI_INBOX.md](SAVI_INBOX.md) is the single outbound instruction file. HANDOFF-004 supersedes HANDOFF-003. #12 accepted; #13 accepted; no new implementation authorized pending layout review. Savi returns one text-file report; Haitam uploads it to ChatGPT.
 
 ## New direction — clean restart
 Preserve experimental saves and assets for reference, but do not build further on the old office/shift/chase or controller bay. New project/scene must launch directly into a blank white floor with basic first-person movement only. If safe separation is unsupported, report options without destructive changes. Add walls and layout one approved small step at a time; original GDD remains design intent, not an instruction to implement all mechanics.
 
 ## Next steps
-1. Owner playtests Save 139: turn around, walk into corners, try B/P/E, reload and repeat; verify only the empty shell remains.
-2. Accept #13 or request targeted fixes. Preserve Save 138 as pre-ticket checkpoint.
-3. Plan the next small layout element only after approval. #3 broader office layout remains backlog, not authorized.
+1. Review the draft office layout concept A in docs/VISUAL_REFERENCES.md. Owner accepted the empty shell (Save 139), without a detailed per-check manual report.
+2. Agree on layout; then create one small placement ticket for workstation positions, no cubicles or other gameplay yet.
+3. Walk/test placements before the next task. #3 broader office layout remains backlog, not authorized.
