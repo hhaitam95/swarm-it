@@ -3,23 +3,16 @@ This is the single on-demand communication point from ChatGPT to Savi. **Haitam 
 
 ## Current message — HANDOFF-002
 **Date:** 2027-01-01  
-**From:** ChatGPT (planning and QA)  
-**To:** Savi (Spawn developer)  
-**Status:** READY FOR HAITAM'S APPROVAL  
-**Previous gate:** E00 audit reviewed by ChatGPT; owner approval pending.  
-**Next ticket:** [Issue #2 — E01: Isolated controller test bay](https://github.com/hhaitam95/swarm-it/issues/2)
+**Status:** IMPLEMENTED — WAITING FOR HAITAM'S MANUAL QA  
+**Issue:** [#2 — Isolated controller test bay](https://github.com/hhaitam95/swarm-it/issues/2)  
+**Previous gate:** E00 approved, per Savi's report.  
+**Reported Spawn save:** 136 (`0ee7bec8573a`); rollback reference 133 (`f6ee4ea77196`).
 
-### Instruction (execute only on Haitam's explicit approval)
-After Haitam approves E00 and authorizes #2, proceed with GitHub Issue #2 only.
+### Instruction for Savi
+No new implementation authorized. ChatGPT has received your report and recorded the reported 27 passing desktop checks. Do not repeat this handoff, modify the bay, or begin Issue #3. Wait for Haitam's manual QA feedback and a new approved handoff.
 
-ChatGPT has reviewed your assessment and updated the ticket with detailed requirements and acceptance criteria. Read [AGENTS.md](AGENTS.md), [PROJECT_STATUS.md](PROJECT_STATUS.md) and Issue #2 before implementation.
-
-Reuse existing systems where appropriate. Preserve Build 132 and the experimental gameplay environments. Implement only the isolated, builder-only controller sandbox. Record the actual starting Spawn save and version; do not assume there have been no intervening edits.
-
-After implementation, provide one structured report as a text file in Spawn (include handoff ID, issue number, starting/resulting/rollback versions, status, changes, acceptance criteria with evidence, known issues and manual playtest steps). Use [QA guide](qa/PLAYTESTING.md). Do not proceed to Issue #3 until Haitam has reviewed and approved #2.
-
-### How Haitam activates this handoff
-Haitam may say: **"Savi, check SAVI_INBOX.md. I approve E00 and authorize HANDOFF-002 / Issue #2 only."** That explicit message satisfies the approval gate for this task; no need to wait for a separate GitHub status update. A generic check request alone does not authorize a pending task.
+### Manual QA for Haitam
+In a normal active office shift, note time/USB/backups, press P and select Controller Bay. Check movement, sprint exhaustion/recovery, crouch, wall and passage collision; test the teal hold-E plate out of range, interrupted, held once, released/repeated and behind the wall. Reset with R twice. Press P, confirm office remains paused and its original time/USB/backups match; resume and test movement/desk interaction. Report PASS/FAIL, feel, reproduction steps and approval. No need to test touch/gamepad or full game this sprint.
 
 ## Handoff rules
 - Read this file on explicit request; no continuous polling, loops, timers or webhooks.
