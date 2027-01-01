@@ -1,18 +1,17 @@
 # SAVI INBOX — Current handoff
 This is the single on-demand communication point from ChatGPT to Savi. **Haitam must manually invoke Savi and explicitly approve implementation.** This file alone does not grant authorization. GitHub is planning-only; Spawn is the source of truth for gameplay.
 
-## Current message — HANDOFF-002
+## Current message — HANDOFF-003 (clean restart)
 **Date:** 2027-01-01  
-**Status:** IMPLEMENTED — WAITING FOR HAITAM'S MANUAL QA  
-**Issue:** [#2 — Isolated controller test bay](https://github.com/hhaitam95/swarm-it/issues/2)  
-**Previous gate:** E00 approved, per Savi's report.  
-**Reported Spawn save:** 136 (`0ee7bec8573a`); rollback reference 133 (`f6ee4ea77196`).
+**Status:** READY FOR HAITAM'S APPROVAL  
+**Ticket:** [#12 — Start from zero: standalone empty white sandbox](https://github.com/hhaitam95/swarm-it/issues/12)  
+**Previous handoff:** HANDOFF-002 / #2 on hold, not accepted; do not repeat or require QA on old controller bay.
 
-### Instruction for Savi
-No new implementation authorized. ChatGPT has received your report and recorded the reported 27 passing desktop checks. Do not repeat this handoff, modify the bay, or begin Issue #3. Wait for Haitam's manual QA feedback and a new approved handoff.
+Haitam wants a fresh map from zero, progressing step by step. This is NOT another test room in the old office. Preserve old versions and create a clean separate sandbox that opens directly into a plain white/light-grey floor, neutral lighting, first-person spawn and basic walk/look. Nothing else. Read #12 for exact acceptance criteria. No old shift/timer, menus, NPCs, art, chase or interactions. No need to tune movement, add sprint or crouch yet. Do not delete the old prototype. If safe standalone separation is unsupported, report the limitation and stop rather than create another embedded test mode.
 
-### Manual QA for Haitam
-In a normal active office shift, note time/USB/backups, press P and select Controller Bay. Check movement, sprint exhaustion/recovery, crouch, wall and passage collision; test the teal hold-E plate out of range, interrupted, held once, released/repeated and behind the wall. Reset with R twice. Press P, confirm office remains paused and its original time/USB/backups match; resume and test movement/desk interaction. Report PASS/FAIL, feel, reproduction steps and approval. No need to test touch/gamepad or full game this sprint.
+Return one actual screenshot and short report (starting/resulting/rollback version IDs and checks). Wait for feedback. No later issue authorized.
+
+**Activation:** Haitam may explicitly say "Savi, check SAVI_INBOX.md. I approve HANDOFF-003 / Issue #12 only." Generic checks do not authorize a pending task.
 
 ## Handoff rules
 - Read this file on explicit request; no continuous polling, loops, timers or webhooks.
