@@ -14,17 +14,17 @@ All milestones are **planned internal labels**, not evidence that corresponding 
 | E08 / v0.8 | Comedy, environmental narrative, optional Easter eggs | Jokes improve game; tension still works |
 | E09 / v0.9–1.0 | Regression, external playtesting, optimization, publish | Release checklist complete and user-approved |
 
-## Current execution order — Build 171
-1. HANDOFF-011-R floor correction and targeted QA (approved).
-2. Remaining office furnishings and environmental details.
+## Current execution order — Build 186 (owner-directed map-first revision)
+1. Office map, doors, archive floor correction and primitive furnishing studies already implemented (Build 186 candidate; #14 remains open).
+2. **HANDOFF-012 / E05-A — isolated Level 2 chase route sandbox (#7)**: geometry only, after focused office regression. Owner plays both map prototypes before gameplay work.
 3. Player workstation, sitting and pretending to work.
 4. AI workers and prisoners.
 5. Boss character and streaming behaviour.
-6. Patrol, detection, hiding and capture.
-7. Main objectives and escape progression.
-8. Level 2 data center chase.
+6. Patrol, detection, hiding and capture (Level 1).
+7. Main objectives and office escape progression.
+8. E05-B: connect the maps, implement scuttle chase, quick obstacles, master server USB and ending in separately approved passes.
 9. Balance, polish, external playtesting and release.
-Doors/glass, sprint/stamina, walk/crouch and optional prison log already implemented in 011 owner revisions; regression pending, do not rebuild. Room dimensions provisional. Later steps require separate approval. Aim around ten minutes for first successful complete run, not a timer.
+The E05-A map-only exception is now earlier in execution order; E05-B mechanics remain blocked on Level 1 gameplay gates. Later steps require separate approval. Aim around ten minutes for first successful complete run, not a timer. Level 2 chase 60–120 seconds is provisional, not a required walking time.
 
 ## Decision rules
 1. Smallest useful ticket first; avoid building multiple epic phases simultaneously.
