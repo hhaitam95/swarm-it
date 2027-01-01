@@ -14,6 +14,18 @@ All milestones are **planned internal labels**, not evidence that corresponding 
 | E08 / v0.8 | Comedy, environmental narrative, optional Easter eggs | Jokes improve game; tension still works |
 | E09 / v0.9–1.0 | Regression, external playtesting, optimization, publish | Release checklist complete and user-approved |
 
+## Current execution order — Build 171
+1. HANDOFF-011-R floor correction and targeted QA (approved).
+2. Remaining office furnishings and environmental details.
+3. Player workstation, sitting and pretending to work.
+4. AI workers and prisoners.
+5. Boss character and streaming behaviour.
+6. Patrol, detection, hiding and capture.
+7. Main objectives and escape progression.
+8. Level 2 data center chase.
+9. Balance, polish, external playtesting and release.
+Doors/glass, sprint/stamina, walk/crouch and optional prison log already implemented in 011 owner revisions; regression pending, do not rebuild. Room dimensions provisional. Later steps require separate approval. Aim around ten minutes for first successful complete run, not a timer.
+
 ## Decision rules
 1. Smallest useful ticket first; avoid building multiple epic phases simultaneously.
 2. Work only on an approved issue; do not treat epics as instructions to implement everything.
