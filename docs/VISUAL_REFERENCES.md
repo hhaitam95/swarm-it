@@ -2,7 +2,7 @@
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
 ## Current development priority: E02 (office blockout)
-Build 142 is the tested booth control, pending final layout acceptance. Owner approved VR-007 / HANDOFF-008 for reversible local depth comparison only. Use primitive geometry only.
+HANDOFF-009 room comparison; preserve Build 143 booth. See VR-008.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -133,3 +133,15 @@ Rear usable clearance is an estimate; compare matched screenshots and measure. O
 - Streamer's personal room: messy dual-monitor gaming setup, rolling chair, trash and gear; contrast with bleak worker area. Clear studio-style observation window and glass sliding door along frontage; LIVE header. Preserve back-of-boss and screen sightlines. No exact displayed search-image links available; record descriptions, not substitute URLs or copyrighted assets.
 - Office route concept: storage near booth (USB), security opposite corner, escape staging across office; Agent Prison optional narrative risk. Three required room stops only as proposed; access-card placement unresolved. Keep all four rooms until objective testing.
 - Concealment references: office cubicle partitions for line-of-sight breaks, crouch under desks (requires future accessible geometry), storage shelving/boxes for room concealment. None implemented. Test one predictable patrol first, then consider middle west cubicle opening variant only if needed.
+
+## VR-008 — Four corner rooms (approved comparison, not final dimensions)
+## ACTIVE REVISION — HANDOFF-009: four corner rooms and concealment geometry comparison
+Owner approved moving forward 2027-01-01. Baseline/rollback Build 143 (0fee45172c53), Spawn 7 space 12, reported unchanged during Savi design discussion. Preserve 143 and 142. Full HANDOFF-008 QA report not yet received; verify baseline before editing. Booth 6 × 3.9 m per Savi, preserve unchanged.
+- SW archive (future access card), NE office server room (future USB backup), NW AI prison (optional story, no required key), SE combined security/exit. Future objective route archive → servers → security/exit; finale later. Approximate ten-minute upper target for first successful run including finale, not a timer.
+- A: current inside widths 5.88 m, south depths 1.88 m, north 2.28 m. Add one distinct primitive cover arrangement per room: archive filing shelf, server rack, prison divider, security station with standing-height solid cover. B: same props and relative placement, extend each room outward 1.50 m (south 3.38 m, north 3.78 m). Keep A and B as separately recoverable comparisons. No permanent selection until owner QA. Keep all openings 1.80 m clear, 1.30 m usable. Preserve six cubicles, booth, center/side/cross aisles, spawn, controller and lighting. No global rectangular bounds expansion; match local floor/walls/collision union, solid booth separation, no gaps or exterior routes. Stop if unsafe.
+- Verify entrances both directions, floor seams, return corners, booth separation, aisle sightline, spawn, collisions and fresh/live B/P/E isolation. Check geometric standing-eye concealment from aisle and threshold, peek/retreat and both ends where loop intended. Report actual clearances, matched overhead and eye-level screenshots, start/A/B/rollback versions and limitations. No claim of enemy detection or actual hiding.
+- Owner QA: unbriefed room recognition and hiding choices before explaining intended route (owner already knows assignments, so not truly blind); time same walking route A/B with and without optional prison, separate voluntary stops and awkward turns. Do not extrapolate full run duration. Choose smallest workable footprint per room after review. Stop for owner decision.
+- No doors, glass, AI, crouch, tasks, interactions, inventory, prompts, audio, final art, publishing or #3. No new gameplay. 
+Evidence: Savi's design discussion reports Build 143 and booth dimensions, not a new playtest or complete HANDOFF-008 QA. [Aisle](https://www.spawn.co/cdn/value.64a07445a103e6e76d484ae7e3d8eecf448cba1ba81939d948727576d2a6b69e.jpeg) · [142/143 overhead](https://www.spawn.co/cdn/value.fad430dc2712219af4a7039cf7b19027db8a2dd7b5bfc0127c67943586ad13a8.jpg). Not independently verified.
+
+Visual inspiration from chat (descriptions only, exact source URLs unavailable): corporate archive filing cabinets, dark office server racks, dystopian AI cells, security monitors and exit. Distinct primitive silhouettes only. Prior VR-005 room assignments superseded by this proposal. No external assets copied.
