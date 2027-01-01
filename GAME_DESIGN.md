@@ -1,5 +1,5 @@
 # Game Design Document — SWARM IT!
-**Status:** Proposed design; mechanics and layouts have **not** been validated in Spawn. Revised only after playtesting/approval.
+**Status:** Connected initial maps accepted for progression at Build 205; reported prototype checks only. Gameplay design remains provisional until validated in Spawn.
 
 ## Vision
 A first-person, single-player, 10–15-minute comedy-horror stealth escape. You are an exhausted AI employee of a cartoonishly tyrannical streamer-boss. Pretend to work, sneak through cubicles, bypass security, grab an emergency override USB, flee a goblin-like boss through the data center, and revoke his administrator privileges to free other agents.
@@ -8,6 +8,9 @@ A first-person, single-player, 10–15-minute comedy-horror stealth escape. You 
 
 ## Player fantasy and controls
 First person. Prototype responsive camera and walking, sprint, crouch, contextual interact, and readable feedback. Use primitive cubes/capsules until mechanics work. Avoid confusing inventory or extensive tutorials.
+
+## Workstation foundation (HANDOFF-013)
+Start seated at worker desk 05, look around, use contextual E to sit/stand and one simple held typing input when seated. AWAY → SEATED_IDLE → WORKING; release returns to idle, standing clears work, no mandatory task completion. State is for later boss integration only; no productivity penalty or inspection in this pass. Retain existing controller and both maps. See [#4](https://github.com/hhaitam95/swarm-it/issues/4).
 
 ## Level 1 — Office (main loop)
 A compact office with the player as one ordinary worker among a bank of accessible worker cubicles (not a separate central workstation), a distinct boss streaming station, storage, security area, escape staging room/locked exit, and a restricted **Agent Prison / Deprecated Models Department** as optional environmental narrative. Rooms are distributed across the office: some near the boss, some elsewhere. Entering other cubicles provides future hiding opportunities; exploring one or two rooms enables objective collection, followed by security and escape. Sightlines, multiple short routes and hiding spots matter more than architectural realism. Concept B in [VR-005](docs/VISUAL_REFERENCES.md#vr-005--concept-b-worker-cubicle-office-restored-original-direction) is the owner-requested provisional greybox direction, not a validated final map.
@@ -56,6 +59,9 @@ An alarm after opening office exit triggers a roughly 60–120-second mostly lin
 
 ### Level 2 — chase route design (HANDOFF-012, map-only)
 The owner wants to complete both physical maps before core gameplay implementation. Level 2 is a linear pressure sequence, not another exploration/stealth level. Office exit → initial corridor and alarm → rack aisles / cart or crate delay → service turn / low shutter → maintenance dodge → heavy shutter → master-server override → final short escape. A short branch may rejoin immediately; no maze or required backtracking. The boss's fictional quadrupedal scuttle is the scarier, faster escalation, with a provisional 6.2 m/s burst compared to current player sprint 5.4 m/s. Balance later via readable obstacles and stamina recovery windows; no inevitable catch. Quick E actions, no lengthy puzzles or mandatory reading. Future signals can suggest the AI workers aiding the player's rebellion; the master server revokes the boss's privileges, and a short comedic release beat may follow. A Level 2-only retry is a hypothesis. No actual boss, interaction, USB, transition, audio or ending in the geometry pass. [Route diagram](docs/visual-references/level-2-chase-route.svg); [#7](https://github.com/hhaitam95/swarm-it/issues/7). 60–120 seconds refers to eventual chase, not an empty sandbox travel time.
+
+### Current connected map prototype (Build 205)
+The office security door now opens physically into Intake. The route has racks, service slalom, bridge overlooking an animated workforce, master console/lockdown gate and final doors. One observation tank room with three figures; distressed Agent 02 motif. Three prototype carts and reversible gate work without an enemy; USB is decorative, security unlocked, final whiteout returns to desk 05 as temporary test behavior. Do not equate this with a completed escape or actual shutdown. Keep current geometry; narrative, objective locks, gameplay ending and enemy balance deferred. [Current evidence](docs/VISUAL_REFERENCES.md#vr-017--build-205-connected-map-study).
 
 ## Narrative conveyed through play
 Act I: normal overworked office. Act II: evidence of discarded agents and shared plight. Act III: collect override and escape office. Act IV: enraged chase. Act V: shut down control and free AI workers. Use signs, overheard remarks, terminal messages, NPCs and environmental props; no lore dump.
