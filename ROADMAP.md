@@ -14,11 +14,15 @@ All milestones are **planned internal labels**, not evidence that corresponding 
 | E08 / v0.8 | Comedy, environmental narrative, optional Easter eggs | Jokes improve game; tension still works |
 | E09 / v0.9–1.0 | Regression, external playtesting, optimization, publish | Release checklist complete and user-approved |
 
-## Current execution order — Build 205
+## Current execution order — Build 211
+## Build 211 — accepted 2027-01-01
+Haitam approved HANDOFF-013 and all five manual QA checks. Preserve Spawn saves 211 (b75ed7fb8ed6), 206 (1e1fa5a74b2c), 205 (bbaf582676a3), 191 (f94439caf3a0), 186 (f39677695283). 206 added E sit/stand and T typing with local AWAY/SEATED_IDLE/WORKING states. 207 added five animated coworkers and streamer scenery; 209–210 added monitoring and repair rooms with two sliders; 211 added symmetric six tanks. Owner checked focus recovery, characters, rooms, tanks and finale reset. Savi reported four workstation transitions and six staged room movement checks on 211; no fresh full regression or timing. Historical 206 synthetic mouse failure and untested focus loss remain recorded; owner manual QA passed on 211. No patrol, detection or chase. Performance and mobile untested. No restore or publishing. HANDOFF-014 discussion only.
+
+
 **Map prototype milestone complete for progression:** Level 1 and Level 2 connected, owner accepted initial maps as working prototypes. Preserve 205 (bbaf582676a3), isolated 191 (f94439caf3a0), office 186 (f39677695283). #7/#14 remain open; full regression and actual gameplay not signed off. No further map dressing unless scoped gameplay need.
 
-1. **HANDOFF-013 / E03-A (#4) — player workstation: sit/stand, simple typing, working state.**
-2. Proposed 014: boss character, streaming/idle behaviour.
+1. **COMPLETE — HANDOFF-013 / E03-A (#4), Build 211.**
+2. Proposed 014: reuse existing streamer; seated streaming behavior and distraction cues. Discussion only.
 3. Proposed 015: inspections and patrol.
 4. Proposed 016: detection, suspicion and hiding.
 5. Proposed 017: pursuit, capture and forced return.
