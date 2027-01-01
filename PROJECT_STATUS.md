@@ -1,10 +1,10 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** E02-B — HANDOFF-009 room comparison approved.
-**Playable-game stage:** Build 143 (0fee45172c53), deeper booth per Savi design report; full HANDOFF-008 QA pending.
+**Planning stage:** E02-B — HANDOFF-009 dimensions accepted; HANDOFF-010 queued, pending interior design review.
+**Playable-game stage:** Build 146 (ad252b77b0d1), reconciled approved dimensional baseline per Savi; furnished interiors not approved.
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
-**Current ticket:** #14 — HANDOFF-009; preserve Build 143.
-**Next gate:** Owner compares compact and extended corner rooms and approves per-room dimensions. HANDOFF-010 primitive furnishing is queued only; not active.
+**Current ticket:** #14 — HANDOFF-009 complete; preserve Build 146 and comparisons.
+**Next gate:** Review function-driven room interiors, then explicitly activate HANDOFF-010. No automatic progression.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -60,15 +60,15 @@ Haitam rejected Concept A's isolated player desk and solid cubicle masses in fav
 - ChatGPT maintains planning on GitHub based on relayed reports. Spawn remains the playable-game source of truth.
 
 ## Current handoff
-HANDOFF-009 supersedes 008; explicit Spawn activation required.
+HANDOFF-009 completed; no active implementation. HANDOFF-010 queued only, Build 146 baseline.
 
 ## New direction — clean restart
 Preserve experimental saves and assets for reference, but do not build further on the old office/shift/chase or controller bay. New project/scene must launch directly into a blank white floor with basic first-person movement only. If safe separation is unsupported, report options without destructive changes. Add walls and layout one approved small step at a time; original GDD remains design intent, not an instruction to implement all mechanics.
 
 ## Next steps
-1. Verify 143 baseline; compare room geometry A/B per #14.
-2. Owner chooses dimensions per corner and verifies the selected combined layout; no gameplay until approved.
-3. Queued HANDOFF-010: primitive room furnishings ([Issue #14](https://github.com/hhaitam95/swarm-it/issues/14#queued--handoff-010-primitive-room-furnishings-and-first-person-feel), [VR-009](docs/VISUAL_REFERENCES.md#vr-009--narrative-room-interiors-and-door-baseline)). Activate only after #009 acceptance and explicit owner authorization; actual start/rollback TBD. Owner judges room identity, hiding geometry, scale, and retreat in first person.
+1. HANDOFF-009 complete; approved mixed layout verified by Savi on Build 146.
+2. Review interior layouts and activate HANDOFF-010 only after explicit approval.
+3. Queued HANDOFF-010: primitive room furnishings ([Issue #14](https://github.com/hhaitam95/swarm-it/issues/14#queued--handoff-010-primitive-room-furnishings-and-first-person-feel), [VR-009](docs/VISUAL_REFERENCES.md#vr-009--narrative-room-interiors-and-door-baseline)). Activate only after #009 acceptance and explicit owner authorization; start/rollback Build 146 (verify at activation). Owner judges room identity, hiding geometry, scale, and retreat in first person.
 4. Proposed HANDOFF-011: doors and booth glass, separate from furniture, pending owner acceptance and authorization.
 
 ## HANDOFF-006 evidence
@@ -89,3 +89,17 @@ Owner approved moving forward 2027-01-01. Baseline/rollback Build 143 (0fee45172
 - Owner QA: unbriefed room recognition and hiding choices before explaining intended route (owner already knows assignments, so not truly blind); time same walking route A/B with and without optional prison, separate voluntary stops and awkward turns. Do not extrapolate full run duration. Choose smallest workable footprint per room after review. Stop for owner decision.
 - No doors, glass, AI, crouch, tasks, interactions, inventory, prompts, audio, final art, publishing or #3. No new gameplay. 
 Evidence: Savi's design discussion reports Build 143 and booth dimensions, not a new playtest or complete HANDOFF-008 QA. [Aisle](https://www.spawn.co/cdn/value.64a07445a103e6e76d484ae7e3d8eecf448cba1ba81939d948727576d2a6b69e.jpeg) · [142/143 overhead](https://www.spawn.co/cdn/value.fad430dc2712219af4a7039cf7b19027db8a2dd7b5bfc0127c67943586ad13a8.jpg). Not independently verified.
+
+## HANDOFF-009 final — accepted dimensions (Savi report, 2027-01-01)
+Haitam approved the mixed dimensions ("approve that mix"). Build **146 (ad252b77b0d1)**, Spawn 7 space 12, is the accepted dimensional baseline only; furnishing/layout feel and stealth are not approved. Immediate start/rollback 145 (fd1b5e7e2b09), all extended; compact 144 (88594bee2b29) and pre-comparison 143 (0fee45172c53) preserved. Undo only 146 from a safe start after checking intervening edits if needed. No restore performed. Full HANDOFF-008 standalone QA not separately received. No publishing.
+| Room | Inside W × D (m) | Rear physical gap / usable player-centre travel (m) | Usable inner / outer end routes (m) |
+|---|---|---|---|
+| NW prison (A) | 5.88 × 2.28 | 1.02 / 0.52 | 1.07 / 1.13 |
+| NE servers (B) | 5.88 × 3.78 | 1.59 / 1.09 | 1.22 / 1.94 |
+| SW archive (B) | 5.88 × 3.38 | 1.45 / 0.95 | 0.98 / 1.70 |
+| SE security/exit (B) | 5.88 × 3.38 | 1.43 / 0.93 | 1.11 / 0.89 |
+Entry 1.80 m physical / 1.30 m usable; booth 6 × 3.90 m. Only NW wing shortened from 145, rear wall z=-9; divider and bars moved 0.75 m toward doorway; preserve booth return, other geometry and controller.
+- Savi reports desktop PASS: isolated/fresh and separate live player, B/P/E isolation; 137 masses and 5 floor sections live, owner device showed save; continuous routes around both ends of all assemblies; collision/jambs/corners/floor seams, booth returns and seat, six cubicles and aisle circulation. NW/NE/south bounds stops at −8.75/−10.25/+10.25 m respectively. Both booth screens visible.
+- Continuous walking route archive→servers→security and out 31.40 s (33 movement legs); with NW detour and different return aisle 42.97 s (41 legs). One run each; no stops/retries; not a human run-length prediction. Standing-eye samples at 1.60 m screened central rear positions, no opening in 27 sampled threshold positions per room; lateral peek and retreat possible. Partial views remain. Some checks staged; actual AI detection, crouch, chase, blind recognition and mobile untested. ChatGPT has not independently tested.
+- [Original A/B evidence](https://www.spawn.co/cdn/value.7ab12cdb0003f5812c04f974568b429c441ea632163a4f384324e9b44ac9414d.txt) · [NW](https://www.spawn.co/cdn/value.dc092b5cf9ddae817028ca7781247ea758293617bdece74ed43f2281f7285d7b.jpeg) · [Peek](https://www.spawn.co/cdn/value.edf1a5c9333c09a283aff00b15143109cd0be8415cd9c2a4069b72b66d90fa3e.jpeg) · [Aisle](https://www.spawn.co/cdn/value.2e082c13d195a131de942da858189fb593dd2d7502725a01e9b4ed9722a3518e.jpeg) · [Plan](https://www.spawn.co/cdn/value.ab9d472bf7e4fee2b215b4440b033791ee76d0ad568f5fb6f65281e29c912681.jpeg) (Savi-supplied, not independently verified).
+- Owner concern: rooms may feel tight; discuss function-driven layouts before furnishing. Protect NW rear strip and both ends; SE outer end 0.89 m, avoid more obstacles. HANDOFF-010 queued, not activated or implemented; no new dimension change authorized.
