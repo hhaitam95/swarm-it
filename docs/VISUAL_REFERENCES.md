@@ -2,7 +2,7 @@
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
 ## Current development priority: E02 (office blockout)
-HANDOFF-009 room comparison; preserve Build 143 booth. See VR-008.
+HANDOFF-009 dimensions accepted on Build 146; see VR-008 historical comparison and VR-010 interior design discussion. HANDOFF-010 queued, not active.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -184,3 +184,12 @@ Optional: AI prison. Level 2 begins after the future final escape door.
 | Streamer booth | Existing desk, dual monitors, seat facing away, later gear blocks; clear window and sliding door | Streamer's personal command center with chat and assistant screens; future LIVE sign and audio cues. |
 
 Visual references shown in chat: office file archive, server rack room, dystopian holding cells, security control station and dual-monitor streaming studio. Exact image URLs were not retained, so these descriptions and the original schematic are recorded instead; no external images or assets are copied. Use primitive silhouettes, not decorative detail, to test whether players can identify rooms and find cover. Test doors in a separate approved step after room geometry/interior review; maintain clear sightlines and retreat paths.
+
+## VR-010 — Function-driven room layouts (design hypotheses after Build 146)
+**Discussion only; no implementation authorization.** Owner asked how story, room layout and interaction should shape gameplay. Keep accepted dimensions for first interior test, reduce prop count before resizing. See #14 final HANDOFF-009 evidence. Each room should have one distinct purpose and one optional cover choice; no requirement that every room be a safe hiding place.
+- **NW prison: disturbing optional reveal.** Compact detention/work area, not a walkable maze of cells. Preserve existing opaque divider/bar assembly; represent two or three narrow agent stations behind bars along a wall (fewer if needed), future occupants still forced to type and a vacant station with player's ID. First-person reveal through bars, peek from existing panel, retreat by either end. Later optional overheard line/hint, but no required rescue, collectible or lock. Keep 0.52 m usable rear strip entirely empty. For primitive pass use simple silhouettes only, no NPCs.
+- **SW archive: learn the threat and get access.** Wall bank of file cabinets, small records surface/access-card marker at accessible end, existing freestanding shelf as cover. Future record shows worker's replacement/deprecation; brief readable clue, not long search or reading. Teach peek/retreat near home; avoid crowding 0.98 m narrow end.
+- **NE servers: tense required backup.** Existing rack as solid concealment, slim wall-side rack/equipment silhouettes, accessible backup terminal/USB marker near a rack end. Future short interruptible backup choice (only if fun), peek to assess booth/patrol before leaving. Leave both existing ends open and 1.09 m usable rear strip unobstructed; no obligatory blind squeeze.
+- **SE security/exit: last exposed commitment.** A compact control station with terminal accessible from entry-side/inner approach, unmistakable exit marker beyond it; existing tall cover, no extra cabinet at 0.89 m outside end. Later authorization unlocks exit and triggers chase, no extra item or prolonged lock puzzle. Make exit easy to read and reach, not hide behind clutter.
+- **Booth: forbidden observation space.** Preserve screen/back-of-seat sightline and retreat; small gear only near desk/walls, not behind seat. Later observe streamer arguing with chat, timing a departure; optional temptation, no required theft from boss.
+- Narrative arc: work → discover your replacement in archive → obtain means to free team from servers → optional prison gives personal reason to rescue all agents → security/exit → data center finale. Actual story text, NPCs, objective logic and audio are later-phase concepts. First furnishing test is static primitives only. If movement feels bad after trimming props, propose a measured local change for owner's separate decision, not a global enlargement.
