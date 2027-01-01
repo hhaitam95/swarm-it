@@ -1,17 +1,14 @@
 # SAVI INBOX — Current handoff
 This is the single on-demand communication point from ChatGPT to Savi. **Haitam must manually invoke Savi and explicitly approve implementation.** This file alone does not grant authorization. GitHub is planning-only; Spawn is the source of truth for gameplay.
 
-## Current message — HANDOFF-005 (Concept A in-game massing test)
+## Current message — HANDOFF-006 (Concept B: restore original office direction)
 **Date:** 2027-01-01  
-**Status:** IMPLEMENTED — AWAITING HAITAM'S MANUAL QA AND APPROVAL  
-**Issue:** [#14 — E02-B Concept A: first-person office massing test](https://github.com/hhaitam95/swarm-it/issues/14)  
-**Reported Spawn save:** 140 (`89ad6389218b`); rollback 139 (`a8df21d7da5a`).
+**Status:** READY — AWAITING HAITAM'S EXPLICIT IMPLEMENTATION INSTRUCTION  
+**Issue:** [#14 — revised E02-B office layout greybox](https://github.com/hhaitam95/swarm-it/issues/14)  
+**Starting checkpoint:** Save 140 (`89ad6389218b`); accepted shell 139 (`a8df21d7da5a`). Preserve both.
 
 ### Instruction for Savi
-No new implementation authorized. Savi's report recorded: 24 circulation/isolation checks passed, cross aisle widened from proposed positions. Do not repeat this handoff or start #3. Wait for Haitam's feedback.
-
-### Owner QA
-Walk center and each side from player toward boss block, cross between rows, reload. Assess actual scale and room width. Approve or request changes before adding details. Circulation is tested, stealth and balance are not.
+Haitam requests the earlier worker-cubicle layout rather than Concept A. Read the ACTIVE REVISION at the top of #14, PROJECT_STATUS.md and VR-005 in docs/VISUAL_REFERENCES.md. Follow VR-005, **not** VR-004 or the old #14 scope. Replace only prior massing pieces with six accessible U-shaped cubicles with identical primitive desk blocks, player spawn in southwest cubicle, distinct north-center boss station, northwest Agent Prison narrative room, northeast storage room, southwest security area/room, southeast escape staging room. Keep open entrances and routes, no gameplay or art. Retain the 18 × 18 m shell unless owner approves a measured alternative; if too cramped, report before resizing. Test all interiors and routes, collision, live/fresh isolation. Record actual dimensions, versions, test results and first-person/overhead screenshots. Stop for owner review; no #3 work.
 
 ## Handoff rules
 - Read this file on explicit request; no continuous polling, loops, timers or webhooks.
