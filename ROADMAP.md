@@ -17,7 +17,7 @@ All milestones are **planned internal labels**, not evidence that corresponding 
 ## Decision rules
 1. Smallest useful ticket first; avoid building multiple epic phases simultaneously.
 2. Work only on an approved issue; do not treat epics as instructions to implement everything.
-3. Sivi records pre/post Spawn save version and recovery path before/after each ticket.
+3. Savi records pre/post Spawn save version and recovery path before/after each ticket.
 4. If a ticket fails acceptance, resolve regressions before new work.
 5. All new ideas go into GitHub backlog or IDEAS.md; prioritize only when their phase is reached.
 6. Complexity escalation (Codex/source sync/multiplayer) requires a concrete need and Haitam approval.
