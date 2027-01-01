@@ -1,15 +1,13 @@
 # SAVI INBOX — Current handoff
 This is the single on-demand communication point from ChatGPT to Savi. **Haitam must manually invoke Savi and explicitly approve implementation.** This file alone does not grant authorization. GitHub is planning-only; Spawn is the source of truth for gameplay.
 
-## Current message — HANDOFF-007 (boss booth refinement)
-**Status:** READY — explicit owner activation required.
+## Current message — HANDOFF-008 (reversible booth depth comparison)
+**Date:** 2027-01-01
+**Status:** READY — scope approved by Haitam; explicit owner activation in Spawn required.
 **Issue:** [#14](https://github.com/hhaitam95/swarm-it/issues/14)
-**Checkpoint:** 141 (65769365e989).
+**Starting / rollback:** Build 142 (`baf8923e680e`), space 12.
 
-## ACTIVE REVISION — HANDOFF-007: boss booth only
-Build 141 (65769365e989) is the starting/rollback checkpoint. Owner completed layout checklist and requested booth refinement; final layout acceptance pending. Read VR-006. Replace only north-center counter with primitive streaming desk, two monitor slabs with screen faces toward south, seat/facing marker northward (back toward workers), partial front wall with viewing opening and accessible side entrance. Preserve six cubicles, four rooms, spawn, shell, controller and isolation. Reserve sign space; LIVE preferred later, no sign/art now. Exact booth dimensions and entrance side provisional; do not resize shell or obstruct main routes. Verify screen faces and rear approach visible from office, walk into/out of booth, collision, existing routes and fresh/live isolation. Report dimensions, versions, first-person and overhead screenshots, QA and limitations. No NPC, gameplay, audio, lighting, publishing or #3. Stop for owner QA.
-
-Read PROJECT_STATUS.md and VR-006. Stop after report; no next ticket.
+Read the ACTIVE REVISION at the top of #14, PROJECT_STATUS.md and VR-007 in docs/VISUAL_REFERENCES.md. Implement only the approved local northward +1.50 m booth extension. Move rear wall and static setup north, keep frontage/window/entrance and cross aisle fixed. Add only local floor/return walls and matching union-shaped collision bounds; no extending the rest of the shell. Preserve 142 for reversible comparison, all other geometry and controller. Stop if safe local containment is unsupported. Compare matched views; measure clearances; test booth entry/retreat, new boundary corners, office circulation and live/fresh isolation. Submit report and screenshots, then stop for owner choice. No glass, signage, audio, NPC, gameplay, cubicle changes or #3. IDEAS.md is backlog, not authorization.
 
 ## Handoff rules
 - Read this file on explicit request; no continuous polling, loops, timers or webhooks.
@@ -17,3 +15,4 @@ Read PROJECT_STATUS.md and VR-006. Stop after report; no next ticket.
 - If the same handoff is already implemented, stop and report rather than repeat it. Do not execute superseded or unapproved instructions.
 - Only ChatGPT/Haitam maintain this repository. Savi returns a single report file to Haitam, who uploads it to ChatGPT. ChatGPT records reviewed findings and prepares the next handoff; old revisions remain in Git history.
 - No credentials, private information, unauthorized assets or raw downloaded recordings in the public repo.
+
