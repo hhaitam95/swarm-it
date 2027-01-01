@@ -2,7 +2,7 @@
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
 ## Current development priority: E02 (office blockout)
-Build 139's standalone white floor and empty four-wall shell are accepted. Next: first-person test of the draft layout concept below, after explicit HANDOFF-005 activation. Use primitive geometry only.
+Build 139's standalone white floor and empty four-wall shell are accepted. Next: revise the layout according to VR-005 (Concept B), after explicit HANDOFF-006 activation. Use primitive geometry only.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -14,7 +14,7 @@ Build 139's standalone white floor and empty four-wall shell are accepted. Next:
 These are newly sourced examples of the previously discussed visual direction, not claimed to be the exact images previously shown in chat. No external image files are uploaded to the repository. Links may change and access by Savi has not yet been tested.
 
 ## VR-004 — Office layout concept A (original schematic, 2027-01-01)
-**Status: implemented in Build 140, awaiting owner QA; not final.** Preserve Build 139 as rollback. This is a conceptual arrangement inside the existing 18 × 18 m shell; not a measured floor plan or final geometry.
+**Status: historical concept, tested in Build 140 but design superseded by owner feedback. See VR-005.** Preserve Build 139 as rollback. This is a conceptual arrangement inside the existing 18 × 18 m shell; not a measured floor plan or final geometry.
 
 ```text
                NORTH / BOSS END
@@ -44,6 +44,42 @@ These are newly sourced examples of the previously discussed visual direction, n
 ### VR-004A — Actual Build 140 massing (Savi report)
 - [First-person screenshot](https://www.spawn.co/cdn/value.ed3906665aa1ef9d92e6fc941e20446ccb951c91425c74829aa9247fbc1f0e49.jpg) · [North-up overhead screenshot](https://www.spawn.co/cdn/value.029c06ebf1677db2019b01530305a456114a9f2bd2748fd52d303154b8a0ab86.jpg) (test camera only).
 - As built: stations x=0, z=±6.5; pod centers x=±3.6, z=±2.35 (0.25 m outward from proposal); pods 3.2 × 2.6 × 1.5 m. Clear/usable center 4/3.5 m, sides 3.8/3.3 m, cross 2.1/1.6 m. [Full reported dimensions and QA](https://github.com/hhaitam95/swarm-it/issues/14). Screenshots supplied by Savi; not independently verified. Not approved final map or art.
+
+## VR-005 — Concept B: worker-cubicle office (restored original direction)
+**Status: Haitam requested this revision after seeing Build 140; provisional greybox only.** Reconstructed from the two screenshots of ChatGPT's earlier Level 1 sandbox proposal that Haitam supplied on 2027-01-01. This supersedes VR-004 as the active design direction; not a measured floor plan.
+
+```text
+                   NORTH / BOSS END
+┌──────────────────────────────────────────────┐
+│  AGENT PRISON  │  BOSS STATION  │  STORAGE   │
+│   (narrative)  │  (own office)  │ (objective)│
+│     opening    │  open frontage │  opening   │
+│ ─────────────── front cross aisle ────────── │
+│    ┌────────┐                   ┌────────┐   │
+│    │ desk  │     MAIN AISLE    │ desk  │   │
+│    │ cub 1 │                   │ cub 2 │   │
+│    └ open ─┘                   └ open ─┘   │
+│             ← cross / side paths →          │
+│    ┌────────┐                   ┌────────┐   │
+│    │ desk  │                   │ desk  │   │
+│    │ cub 3 │                   │ cub 4 │   │
+│    └ open ─┘                   └ open ─┘   │
+│             ← cross / side paths →          │
+│    ┌────────┐                   ┌────────┐   │
+│    │ desk  │                   │ desk  │   │
+│    │ PLAYER │                   │ cub 6 │   │
+│    └ open ─┘                   └ open ─┘   │
+│             SOUTH CROSS AISLE               │
+│  SECURITY ROOM     circulation    EXIT ROOM │
+│    (terminal)                    (future exit)│
+└──────────────────────────────────────────────┘
+```
+
+- Six accessible, ordinary U-shaped worker cubicles in two banks of three. Each contains the same simple desk block and space for the player to enter, stand and turn behind partitions. Player spawns inside the southwest cubicle like any other worker, facing its desk; not a separate central station. No NPCs, chair interaction or special player furniture yet.
+- Boss station in north-center, visually distinct, with open frontage toward office. Agent Prison / Deprecated Models narrative room on northwest; storage objective room on northeast. Security area/room southwest and final escape staging room southeast. Separate areas with actual open entrances and walkable interiors; no locked doors, active terminal, items, or exit transition during this greybox test.
+- Center aisle (future exposed patrol), side and cross paths plus enterable cubicles (future hiding options). Avoid solid masses posing as cubicles. Partitions around 1.6–1.8 m as a provisional test; no actual detection/hiding rules yet. Main routes and entrances should allow comfortable walking, target ~1.5 m usable clearance for major routes where feasible; avoid squeeze points or unreachable interiors.
+- Retain 18 × 18 m shell first; dimensions adjustable within it. If the planned areas cannot fit comfortably, report a measured alternative footprint before resizing. No forced compression, exterior openings, ceiling, art or gameplay. Geometry only; actual placement and sizes reported after testing.
+- Future objective path: ordinary worker leaves desk while boss distracted, explores other cubicles and rooms, collects card/USB, reaches security terminal, then escape room. Agent Prison is optional narrative, not a mandatory fetch quest. Exact locations, mechanics and difficulty remain untested.
 
 ## Reference concepts to develop later (descriptive, not sourced images)
 - Streaming station: dual monitors, boom mic, PC, chair, warm/red accent, burger wrappers and clutter; readable boss silhouette.
