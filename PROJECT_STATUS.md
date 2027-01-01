@@ -4,7 +4,7 @@
 **Playable-game stage:** Build 143 (0fee45172c53), deeper booth per Savi design report; full HANDOFF-008 QA pending.
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
 **Current ticket:** #14 — HANDOFF-009; preserve Build 143.
-**Next gate:** Owner compares compact and extended corner rooms.
+**Next gate:** Owner compares compact and extended corner rooms and approves per-room dimensions. HANDOFF-010 primitive furnishing is queued only; not active.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -67,7 +67,9 @@ Preserve experimental saves and assets for reference, but do not build further o
 
 ## Next steps
 1. Verify 143 baseline; compare room geometry A/B per #14.
-2. Owner chooses dimensions per corner; no gameplay until approved.
+2. Owner chooses dimensions per corner and verifies the selected combined layout; no gameplay until approved.
+3. Queued HANDOFF-010: primitive room furnishings ([Issue #14](https://github.com/hhaitam95/swarm-it/issues/14#queued--handoff-010-primitive-room-furnishings-and-first-person-feel), [VR-009](docs/VISUAL_REFERENCES.md#vr-009--narrative-room-interiors-and-door-baseline)). Activate only after #009 acceptance and explicit owner authorization; actual start/rollback TBD. Owner judges room identity, hiding geometry, scale, and retreat in first person.
+4. Proposed HANDOFF-011: doors and booth glass, separate from furniture, pending owner acceptance and authorization.
 
 ## HANDOFF-006 evidence
 Savi reports Build 141 (65769365e989), start 140, six accessible cubicles and four rooms; 18 m shell retained. Main usable aisle 3.90 m, side 2.70 m, cross 1.50 m, secondary openings 1.30 m. Desktop circulation and isolation passed per report; owner completed checklist and requested booth correction. Stealth untested; defer cubicle rotation. [Overhead](https://www.spawn.co/cdn/value.f20917f7821a87c5fb8bccfe80021506321f0f5cd40cae733ccaaa96485381c3.jpg). No independent ChatGPT playtest.
