@@ -252,3 +252,12 @@ Haitam wants recognizable non-futuristic sheriff-style cells: conventional bars,
 
 ## HANDOFF-010-R — ACCEPTED (2027-01-01)
 Haitam explicitly approved Build 151 (53570e502386), space 12, after all seven manual QA checks passed: jail recognition, cell scale, vacancy distinction, corridor comfort, rack terminal, rack circulation and unchanged office. Start/immediate rollback 150 (69286ada6a93); 146 and earlier comparisons retained. NW 5.88 × 3.78 m, three 1.88 × 1.65 m cells, static bars, bunks and workstations; shared aisle 2.03 m physical / 1.53 m usable, no hiding loop. NE rack-integrated static terminal, unchanged inner/outer/rear usable widths 1.22/1.34/1.09 m. Savi reports fresh/live isolation, 46-leg continuous route 56.13 s, 22 collision probes, floor seam and static sightline checks passed. No actual AI, crouch, mobile, objective or chase validation. Evidence: [rooms](https://www.spawn.co/cdn/value.f3eacee973dad2b77dbbdbc0e5db2eac4fe37f63d4738e5062240805f63f5655.jpg), [plans](https://www.spawn.co/cdn/value.fb67a69ae03e5234dcbe3a313d146b4cb01070a73acb69260771c2ac3a7c95b7.jpg), [comparison](https://www.spawn.co/cdn/value.a7ec1d07a45e757ccc297309400a2e19b1de36f1653c926019294d3ff96477a2.jpg). Evidence supplied by Savi; ChatGPT has not independently playtested. Build 151 is accepted furnished baseline. HANDOFF-011 doors/glass discussion only, not authorized. No new Spawn work or publishing.
+
+## VR-013 — Doors and glass
+Owner approved HANDOFF-011. Reconstructed chat schematic with light background; not measured geometry.
+
+![Door arrangement](visual-references/doors-glass.svg)
+
+[SVG source](visual-references/doors-glass.svg)
+
+Visual inspiration descriptions: ordinary solid commercial office door, industrial metal server access door, reinforced security door, conventional jail open entrance, transparent sliding studio door and observation window. Exact earlier search image URLs unavailable; no external assets copied. E toggles doors, smooth opening/closing and safe collision; final exit remains static. Future audio, locks and detection deferred.
