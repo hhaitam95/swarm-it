@@ -1,14 +1,13 @@
 # SAVI INBOX — Current handoff
 This is the single on-demand communication point from ChatGPT to Savi. **Haitam must manually invoke Savi and explicitly approve implementation.** This file alone does not grant authorization. GitHub is planning-only; Spawn is the source of truth for gameplay.
 
-## ACTIVE — HANDOFF-011: doors, glass and basic interactions
-Owner approved 2027-01-01. Explicit Spawn invocation required. Start and rollback Build 151 (53570e502386), space 12; verify and preserve earlier checkpoints. Issue #14 stays open.
-- Archive: solid ordinary office door; NE servers: solid industrial door; SE security: solid reinforced entrance door. All three unlocked for this test. NW prison entrance stays permanently open, cell fronts unchanged.
-- Booth: transparent fixed window glass and sliding glass entry door, preserving screen/back-of-seat visibility. Final escape: closed static nonfunctional door at existing exit marker, no transition or exterior access.
-- E toggles nearby reachable entrance doors, with reasonable distance and line of sight; choose and report test distance. Smooth motion, correct collision throughout movement, no clipping/pushing/trapping player; safely refuse or defer obstructed closing. Prevent repeated-input desync and through-wall activation. No locks, keys, audio, HUD beyond minimal interaction cue if necessary, NPCs, objectives or publishing.
-- Preserve layout, furniture, spawn, controller, lighting and isolation. Dimensions are provisional for later gameplay; do not resize in this handoff without reporting and obtaining approval. Choose swing directions and sliding track to preserve routes; if blocked, propose local alternative. Keep existing openings and booth retreat.
-- QA: fresh and separate live entry, B/P legacy isolation and E only intended interaction; test both sides, range/occlusion, repeated toggles, moving/closed/open collision, obstructed closing, jambs, all routes, booth sightlines and exit containment. Measure open usable widths, report failures and limitations. Record start/result/rollback, screenshots of closed/open doors, booth glass and overhead; stop for owner review. No additional furnishing or next handoff.
-- Read [VR-013](https://github.com/hhaitam95/swarm-it/blob/main/docs/VISUAL_REFERENCES.md#vr-013--doors-and-glass) and [SVG](https://github.com/hhaitam95/swarm-it/blob/main/docs/visual-references/doors-glass.svg). Concept only, not measured plan. Future card lock, sound/detection and muffled booth audio deferred.
+## ACTIVE — HANDOFF-011-R: archive floor correction and targeted regression
+Owner approved 2027-01-01. Start/rollback 171 (2eca89e5502c), space 12; preserve 151 (53570e502386) as pre-011 rollback. Verify start, stop if different. Explicit Spawn invocation required.
+- Restore only missing white floor surface in SW archive rear rectangle 8.40 × 3.50 m, Z +9 to +12.5; match existing surface and footprint. Inspect looking down at seams. No resizing or new furnishings.
+- Fresh isolated and separate live entry; walk both archive cross lanes, both shelf gaps, records and return through side door. Targeted regression of all five doors from both sides, range/occlusion, repeated input, occupied closing and collision; booth glass visibility; prison open gate and Log 03 copy/retreat; jog/walk/sprint/stamina/crouch; all main routes, sealed exit, containment and legacy isolation. Report actual tests, failures, limitations, before/after floor screenshots, version IDs and rollback. Do not present 163 QA as fresh 171 evidence.
+- Preserve all owner-directed changes through 171. No new mechanics, narrative changes, external playtest recruitment, locks, AI, audio, publishing or next handoff. Stop for owner review. Issue #14 stays open.
+
+Read [VR-014](docs/VISUAL_REFERENCES.md#vr-014--build-171-current-evidence) and current #14 report. Older briefs superseded.
 
 ## Handoff rules
 - Read this file on explicit request; no continuous polling, loops, timers or webhooks.
