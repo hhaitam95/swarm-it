@@ -1,10 +1,10 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** E02-A — Concept A tested; owner requested Concept B layout revision.  
+**Planning stage:** E02-B — Build 141 implemented; booth-only refinement next.  
 **Playable-game stage:** New standalone white sandbox in the same Spawn 7 project; old experiments inactive and preserved per Savi.  
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
-**Current ticket:** [Issue #14](https://github.com/hhaitam95/swarm-it/issues/14) — Build 140 (`89ad6389218b`) technically tested, design not accepted; revised Concept B scope ready for explicit activation. #12 and #13 accepted; #2 on hold; #3 remains backlog.  
-**Next gate:** Owner reviews corrected worker-cubicle office geometry after HANDOFF-006; no gameplay yet.
+**Current ticket:** #14 — HANDOFF-007 booth-only refinement; starting Save 141 (65769365e989).
+**Next gate:** Owner reviews booth geometry before gameplay.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -60,12 +60,14 @@ Haitam rejected Concept A's isolated player desk and solid cubicle masses in fav
 - ChatGPT maintains planning on GitHub based on relayed reports. Spawn remains the playable-game source of truth.
 
 ## Current handoff
-[SAVI_INBOX.md](SAVI_INBOX.md) is the single outbound instruction file. HANDOFF-006 supersedes HANDOFF-005. #14 correction ready for explicit owner activation; no later work authorized. Savi returns one text-file report; Haitam uploads it to ChatGPT.
+[SAVI_INBOX.md](SAVI_INBOX.md): HANDOFF-007 supersedes 006; explicit activation required.
 
 ## New direction — clean restart
 Preserve experimental saves and assets for reference, but do not build further on the old office/shift/chase or controller bay. New project/scene must launch directly into a blank white floor with basic first-person movement only. If safe separation is unsupported, report options without destructive changes. Add walls and layout one approved small step at a time; original GDD remains design intent, not an instruction to implement all mechanics.
 
 ## Next steps
-1. On explicit activation, Savi revises #14 only using VR-005: six accessible worker cubicles (player in southwest), boss station and four distributed narrative/objective/escape rooms or areas; geometry only.
-2. Test entrances, collisions, routes and isolation; owner reviews revised layout in-game. Preserve 140 and 139; report alternatives before resizing shell.
-3. Plan the next small task after acceptance. #3 broader office layout remains backlog, no gameplay yet.
+1. Refine booth only per HANDOFF-007 and VR-006.
+2. Owner QA, then plan next small office task.
+
+## HANDOFF-006 evidence
+Savi reports Build 141 (65769365e989), start 140, six accessible cubicles and four rooms; 18 m shell retained. Main usable aisle 3.90 m, side 2.70 m, cross 1.50 m, secondary openings 1.30 m. Desktop circulation and isolation passed per report; owner completed checklist and requested booth correction. Stealth untested; defer cubicle rotation. [Overhead](https://www.spawn.co/cdn/value.f20917f7821a87c5fb8bccfe80021506321f0f5cd40cae733ccaaa96485381c3.jpg). No independent ChatGPT playtest.
