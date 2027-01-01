@@ -1,15 +1,11 @@
 # SAVI INBOX — Current handoff
 This is the single on-demand communication point from ChatGPT to Savi. **Haitam must manually invoke Savi and explicitly approve implementation.** This file alone does not grant authorization. GitHub is planning-only; Spawn is the source of truth for gameplay.
 
-## Current message — HANDOFF-009 completed
-**Status:** DONE — mixed dimensions approved by Haitam; no active implementation. Build 146 (ad252b77b0d1), space 12; 145 immediate rollback, preserve 144 and 143. See [final report in #14](https://github.com/hhaitam95/swarm-it/issues/14#handoff-009-final--accepted-dimensions-savi-report-2027-01-01) and PROJECT_STATUS.md. Do not repeat comparison. No furnished interior approval yet.
-
-## Next handoff — HANDOFF-010 (queued, not active)
-**Status:** PREPARED only — HANDOFF-009 dimensions accepted; await interior design review and explicit activation by ChatGPT, then Haitam's invocation in Spawn. No automatic progression.
-- [Issue #14 — queued furnishing specification](https://github.com/hhaitam95/swarm-it/issues/14#queued--handoff-010-primitive-room-furnishings-and-first-person-feel)
-- [Narrative room baseline](GAME_DESIGN.md#current-narrative-to-room-baseline-2027-01-01-provisional) · [VR-009](docs/VISUAL_REFERENCES.md#vr-009--narrative-room-interiors-and-door-baseline)
-- Goal: primitive furnishings for archive, office servers, AI prison, security/exit, and minimal gear in existing booth; preserve accepted dimensions, cubicles, openings, main routes, controls and isolation. Reuse comparison cover. No doors/glass or gameplay. Start/rollback Build 146 (ad252b77b0d1), verify actual save. Read [VR-010 proposed layouts](docs/VISUAL_REFERENCES.md#vr-010--function-driven-room-layouts-design-hypotheses-after-build-146); design discussion only. Walk, test cover and collision, report actual screenshots, then stop for owner QA.
-- HANDOFF-011 (doors/glass) remains a future proposal, not authorized.
+## Current message — HANDOFF-010 review
+**Status:** IMPLEMENTED, NOT ACCEPTED — Haitam directly authorized 010 despite prior queued status. Savi reports Build 150 (69286ada6a93), space 12; 149 immediate rollback, preserve 146 pre-furnishing and earlier comparisons. No new implementation unless explicitly authorized; do not repeat original 010. See [Issue #14](https://github.com/hhaitam95/swarm-it/issues/14) and PROJECT_STATUS.md.
+- Haitam likes other rooms as a start but wants normal jail cells rather than central bars and boxes; server terminal should differ from archive desk.
+- [VR-012 proposed concepts](docs/VISUAL_REFERENCES.md#vr-012--jail-cell-and-rack-console-concepts-after-build-150) — conventional barred individual cells on common corridor, rack-integrated USB terminal instead of right-hand desk. Proposed 1.5 m local NW depth extension requires explicit approval; other dimensions and rooms unchanged. Discussion only. No Spawn edits authorized by this entry.
+- HANDOFF-011 doors/glass remains deferred. VR-011 and VR-012 are references, not handoffs.
 
 ## Handoff rules
 - Read this file on explicit request; no continuous polling, loops, timers or webhooks.
