@@ -1,10 +1,10 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** E02-B — HANDOFF-010-R owner approved; ready for explicit Spawn invocation.
-**Playable-game stage:** Build 150 (69286ada6a93) per Savi; Build 146 (ad252b77b0d1) retained as accepted dimensional baseline/full pre-furnishing rollback. Interiors not accepted.
+**Planning stage:** E02-B accepted; HANDOFF-011 discussion only.
+**Playable-game stage:** Build 151 (53570e502386), accepted furnished baseline.
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
-**Current ticket:** #14 — HANDOFF-010-R, preserve 150 and prior checkpoints.
-**Next gate:** Implement approved two-room correction after explicit invocation, then owner QA. NW-only 1.50 m local extension and server console correction; other rooms unchanged. HANDOFF-011 remains deferred.
+**Current ticket:** #14 — HANDOFF-010-R accepted; HANDOFF-011 not authorized.
+**Next gate:** Discuss doors and glass; await explicit approval.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -60,7 +60,7 @@ Haitam rejected Concept A's isolated player desk and solid cubicle masses in fav
 - ChatGPT maintains planning on GitHub based on relayed reports. Spawn remains the playable-game source of truth.
 
 ## Current handoff
-HANDOFF-010-R owner approved; explicit Spawn invocation required.
+No active implementation; Build 151 accepted.
 
 ## New direction — clean restart
 Preserve experimental saves and assets for reference, but do not build further on the old office/shift/chase or controller bay. New project/scene must launch directly into a blank white floor with basic first-person movement only. If safe separation is unsupported, report options without destructive changes. Add walls and layout one approved small step at a time; original GDD remains design intent, not an instruction to implement all mechanics.
@@ -113,3 +113,6 @@ Savi reports Haitam explicitly invoked 010 despite queued inbox, and requested r
 
 ## Owner approval — HANDOFF-010-R (2027-01-01)
 Haitam explicitly approved NW local depth extension 2.28 → 3.78 m for traditional cells, and NE rack-integrated console in place of right desk. Start/rollback Build 150 (69286ada6a93). [Active #14](https://github.com/hhaitam95/swarm-it/issues/14#active-revision--handoff-010-r-prison-and-server-room-corrections) and [VR-012](docs/VISUAL_REFERENCES.md#vr-012--jail-cell-and-rack-console-concepts-after-build-150). No Spawn revision yet; other dimensions and furniture stay as-is. Future narrative details not authorized for greybox. Stop for owner review after correction; no 011.
+
+## HANDOFF-010-R — ACCEPTED (2027-01-01)
+Haitam explicitly approved Build 151 (53570e502386), space 12, after all seven manual QA checks passed: jail recognition, cell scale, vacancy distinction, corridor comfort, rack terminal, rack circulation and unchanged office. Start/immediate rollback 150 (69286ada6a93); 146 and earlier comparisons retained. NW 5.88 × 3.78 m, three 1.88 × 1.65 m cells, static bars, bunks and workstations; shared aisle 2.03 m physical / 1.53 m usable, no hiding loop. NE rack-integrated static terminal, unchanged inner/outer/rear usable widths 1.22/1.34/1.09 m. Savi reports fresh/live isolation, 46-leg continuous route 56.13 s, 22 collision probes, floor seam and static sightline checks passed. No actual AI, crouch, mobile, objective or chase validation. Evidence: [rooms](https://www.spawn.co/cdn/value.f3eacee973dad2b77dbbdbc0e5db2eac4fe37f63d4738e5062240805f63f5655.jpg), [plans](https://www.spawn.co/cdn/value.fb67a69ae03e5234dcbe3a313d146b4cb01070a73acb69260771c2ac3a7c95b7.jpg), [comparison](https://www.spawn.co/cdn/value.a7ec1d07a45e757ccc297309400a2e19b1de36f1653c926019294d3ff96477a2.jpg). Evidence supplied by Savi; ChatGPT has not independently playtested. Build 151 is accepted furnished baseline. HANDOFF-011 doors/glass discussion only, not authorized. No new Spawn work or publishing.
