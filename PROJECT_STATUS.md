@@ -1,10 +1,10 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** E01 — controller bay implemented; owner manual QA pending. E00 approved (per Savi's HANDOFF-002 report).  
+**Planning stage:** E01-R — owner requested clean restart from zero; empty standalone sandbox pending authorization. E00 audit remains historical.  
 **Playable-game stage:** Experimental Spawn 7 prototype, not an approved game design.  
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`); pre-ticket rollback save 133 (`f6ee4ea77196`), architecture summary only. **Latest reported build:** Save 136 (`0ee7bec8573a`), controller bay added. Not fully validated or owner-approved.  
-**Current ticket:** [Issue #2](https://github.com/hhaitam95/swarm-it/issues/2) — implemented, ready for manual QA. No additional implementation authorized.  
-**Next gate:** Haitam validates Build 136 on desktop and approves #2 or requests fixes. No #3 implementation until #2 approved.
+**Current proposed ticket:** [Issue #12](https://github.com/hhaitam95/swarm-it/issues/12) — standalone empty sandbox. #2 implemented in the old experiment but on hold, not owner-approved.  
+**Next gate:** Haitam authorizes #12 and verifies visible blank direct-entry sandbox. Do not start office layout until approved.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -34,9 +34,12 @@
 - ChatGPT maintains planning on GitHub based on relayed reports. Spawn remains the playable-game source of truth.
 
 ## Current handoff
-[SAVI_INBOX.md](SAVI_INBOX.md) is the single outbound instruction file. HANDOFF-002 is implemented and waiting for manual QA; do not re-execute or begin another ticket. Savi returns one text-file report; Haitam uploads it to ChatGPT.
+[SAVI_INBOX.md](SAVI_INBOX.md) is the single outbound instruction file. HANDOFF-003 replaces HANDOFF-002 for the new direction. Pending owner approval; do not re-execute old handoff. Savi returns one text-file report; Haitam uploads it to ChatGPT.
+
+## New direction — clean restart
+Preserve experimental saves and assets for reference, but do not build further on the old office/shift/chase or controller bay. New project/scene must launch directly into a blank white floor with basic first-person movement only. If safe separation is unsupported, report options without destructive changes. Add walls and layout one approved small step at a time; original GDD remains design intent, not an instruction to implement all mechanics.
 
 ## Next steps
-1. Haitam manually tests Build 136 using the checklist in [Issue #2](https://github.com/hhaitam95/swarm-it/issues/2).
-2. Report PASS/FAIL, reproduction details, and whether controls feel right. Approve #2 or request targeted fixes.
-3. Prepare E02 office greybox only following explicit E01 approval. No new implementation now.
+1. Haitam approves HANDOFF-003 / #12.
+2. Savi builds only the standalone empty sandbox and provides a screenshot and short report.
+3. Haitam validates direct entry and movement, then approves or requests fixes. Prepare next small task only after that.
