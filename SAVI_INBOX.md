@@ -3,12 +3,15 @@ This is the single on-demand communication point from ChatGPT to Savi. **Haitam 
 
 ## Current message — HANDOFF-005 (Concept A in-game massing test)
 **Date:** 2027-01-01  
-**Status:** READY — AWAITING HAITAM'S EXPLICIT IMPLEMENTATION INSTRUCTION  
+**Status:** IMPLEMENTED — AWAITING HAITAM'S MANUAL QA AND APPROVAL  
 **Issue:** [#14 — E02-B Concept A: first-person office massing test](https://github.com/hhaitam95/swarm-it/issues/14)  
-**Accepted baseline:** Save 139 (`a8df21d7da5a`), isolated space 12.
+**Reported Spawn save:** 140 (`89ad6389218b`); rollback 139 (`a8df21d7da5a`).
 
 ### Instruction for Savi
-Haitam wants to see and walk the proposed layout before approving it. When he explicitly invokes HANDOFF-005, read #14, PROJECT_STATUS.md and VR-004 in docs/VISUAL_REFERENCES.md. Implement ONLY the provisional primitive massing test described in #14 (two workstation boxes, four plain cubicle-pod masses, three nonblocking floor markers). Preserve four walls and movement. No actual cubicles, doors, gameplay, boss, props or polish. Check route clearance, solid obstacle collision, fresh/live isolation, and report actual dimensions, start/result/rollback versions, limitations, one first-person screenshot and a top-down screenshot if supported. Stop for owner feedback; no #3 work.
+No new implementation authorized. Savi's report recorded: 24 circulation/isolation checks passed, cross aisle widened from proposed positions. Do not repeat this handoff or start #3. Wait for Haitam's feedback.
+
+### Owner QA
+Walk center and each side from player toward boss block, cross between rows, reload. Assess actual scale and room width. Approve or request changes before adding details. Circulation is tested, stealth and balance are not.
 
 ## Handoff rules
 - Read this file on explicit request; no continuous polling, loops, timers or webhooks.
