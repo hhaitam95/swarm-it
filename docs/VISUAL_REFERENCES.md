@@ -1,8 +1,8 @@
 # Visual reference board — SWARM IT!
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
-## Current development priority: HANDOFF-017 creative direction discussion
-Build 228 accepted; see VR-024 for gameplay evidence. No polish implementation authorized.
+## Current development priority: combined HANDOFF-017+018 ready for explicit invocation
+Build 228 accepted; see VR-024 for evidence and VR-025 for production art direction. No publishing authorized.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -340,3 +340,17 @@ The intended movement is frantic scuttle bursts with readable recovery, not perm
 
 ## VR-024 — Build 228 chase and ending evidence
 Owner approved all five checks on 228 (6f69c10177ef). [Stage QA contact sheet](https://www.spawn.co/cdn/value.b669de20a3af0c4f9856b2429bbd13bb2af5f2ddbaa5fd2b64b6de3bd7fbf4d5.jpg): Intake / Scuttle / Cart / Gate / Shutdown / Result, positioned tests, not footage of timed runs. Two continuous full wins reported on 227; 228 localized fixes and focused QA; no independent visual or performance certification. See PROJECT_STATUS and closed #7. Existing visuals are gameplay references, not final art. HANDOFF-017 creative direction pending owner discussion.
+
+
+## VR-025 — Final production art and sound direction
+Owner requested one combined final package. [#11](https://github.com/hhaitam95/swarm-it/issues/11) is scope authority. Start from 228, retain geometry and gameplay. Original conceptual style board (not an exact asset/measurement); use native original materials/3D assets, or documented distribution-cleared assets. No third-party recordings or logos by assumption.
+
+![Production direction](visual-references/final-production-direction.svg)
+
+[SVG source](visual-references/final-production-direction.svg).
+
+- **Office:** mundane dirty workplace, dim green-grey concrete, fluorescent practical lights, muted wood, teal monitors, restrained clutter, red LIVE booth. Existing visual language in VR-002 and Build 186/228 evidence; preserve visibility and cover. Prison ordinary bars with overworked agents/desks, workload cables behind bars, not futuristic cells. Server and security read as distinct rooms.
+- **Data center:** cold charcoal steel, blue-white practical lights, equipment LEDs, amber E cart handles, red accents during active alarm, clear route and readable Master controls. No visual clutter in player route or expensive extra crowds; use existing bridge workforce and tanks.
+- **Character:** original fictional caricature, expressive headset-wearing goblin with lanky silhouette, hunched shoulders, long arms, seated typing / upright patrol / four-limb chase. Original rig/pose fallback, no copying third-party model or exact likeness. Existing passable AI staff, exhausted poses. Keep collider and LOS/reach semantics.
+- **Sound/comedy:** distinguish booth typing/grumbles, chair warning, patrol, chase, capture and shutdown via distance/door gain, original SFX or cleared voice. Rare fart then desk slam, generic funny prompt/chat lines and admin-revoked payoff. No copyrighted music or uncleared stream recordings; original or permission-cleared audio only. Essential cues captioned/visible when muted.
+- **UI:** custom restrained objective and interaction prompts, hold progress, stamina, retry/replay, small title/control/result treatment. Color plus text/shape, adequate contrast, no exact proprietary interface. No decorative signage blocking navigation. Keep production art proportionate to performance. See full #11 acceptance and staged QA.

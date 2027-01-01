@@ -20,6 +20,8 @@
 7. Save and report the resulting Spawn version, limitations and test results. Provide rollback reference.
 8. **Stop for Haitam's playtest and approval.**
 
+**Owner-authorized exception for the final package (2027-01-01):** HANDOFF-017+018 is one combined named scope under #11, with #8–10 supporting tracking only. Haitam requested all remaining handoffs at once. Once explicitly invoked, progress through internal 017 A–F and 018 A–C without separate owner approvals when internal tests pass. Save/test each stage; fix scoped regressions before advancing and stop for material scope conflicts/blockers. One consolidated final report, then owner acceptance. This exception does not authorize publishing, privacy changes, third-party rights assumptions or work outside #11.
+
 Do not implement every roadmap item, add unrelated content, claim unperformed tests, or declare an issue approved without Haitam's feedback.
 
 ## Visual references

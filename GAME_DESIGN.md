@@ -1,5 +1,5 @@
 # Game Design Document — SWARM IT!
-**Status:** Build 228 accepted; complete two-level gameplay prototype. HANDOFF-017 creative direction in discussion only.
+**Status:** Build 228 accepted; complete two-level gameplay prototype. HANDOFF-017+018 bundled final production package ready for explicit invocation.
 
 ## Vision
 A first-person, single-player, short comedy-horror stealth escape (target 6–8 min, roughly 10 min upper planning target; not measured). You are an exhausted AI employee of a cartoonishly tyrannical streamer-boss. Pretend to work, sneak through cubicles, bypass security, grab an emergency override USB, flee a goblin-like boss through the data center, and revoke his administrator privileges to free other agents.
@@ -105,3 +105,6 @@ Prioritize configurable player/boss movement, enemy alert thresholds, distractio
 Multiplayer, free-roaming open world, full procedural level generation, elaborate combat, large cast or extensive branching endings.
 
 **Release criterion:** The greybox game is independently fun before investing in decorative polish.
+
+## Final production direction — combined 017+018 (2027-01-01)
+Owner requested remaining handoffs in one go. [#11](https://github.com/hhaitam95/swarm-it/issues/11) contains full authoritative plan and acceptance; [VR-025](docs/VISUAL_REFERENCES.md#vr-025--final-production-art-and-sound-direction) original style concept. Starting/full rollback 228. Stylized, grounded industrial horror: office green-grey concrete, warm wood, cold fluorescent and teal screens/red LIVE booth; data center charcoal steel, cold blue-white, amber interactive cart cues and red alarm accents. Original fictional goblin model/animation prioritizes readable seated and upright behavior vs quadrupedal burst; exhausted stylized agents, traditional prison cells with overworked desks/cables behind bars. Native/cleared 3D assets, materials and lighting, no route/cover rebuild. Original directional SFX, booth muffling, footsteps and warning cues, rare gag and brief generic quips, audible and muted readability; no unlicensed music/voice/branding. Minimal original controls/objective/hold/capture/retry/result UI, no exact proprietary UI. Preserve bank, collision and actual chase/shutdown/win; measure balance and change only evidenced small tuning within scope. 017 A–F art/sound/comedy/balance, 018 A–C release QA/performance/accessibility/rights/platform checklist. Single consolidated report, no publication until separate approval. Timings and art choices are production starting direction and can be adapted within scope, not tested results.
