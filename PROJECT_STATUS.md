@@ -1,10 +1,10 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** HANDOFF-011-R approved; awaiting Spawn invocation.
-**Playable-game stage:** Build 171 (2eca89e5502c), candidate pending floor correction and QA.
+**Planning stage:** HANDOFF-012 ready for explicit Spawn invocation; Level 2 map-only.
+**Playable-game stage:** Build 186 (f39677695283), furnished office working candidate; final QA/acceptance pending.
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
-**Current ticket:** #14 — HANDOFF-011-R approved.
-**Next gate:** Floor correction, regression and owner acceptance.
+**Current ticket:** #7 — HANDOFF-012; #14 office remains open.
+**Next gate:** Isolated Level 2 map and owner walk-through; focused office regression.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -136,8 +136,16 @@ Candidate only; original 011 delivery 163 (285b886458b5) superseded by direct ow
 - 163 historical QA: 80 door +20 hinge checks, 456 sampled poses, 51-leg 58.2s route, 10 cell checks, 8 movement checks, fresh/live isolation. Not a fresh 171 regression. 171 targeted screenshots and log copy confirmed by Savi; no independent ChatGPT playtest. No boss/workers, stealth, capture, audio, required objectives, inventory, working exit, mobile or multiplayer validation. Savi suggested three-player narrative recognition probe; deferred until core gameplay. No final owner acceptance yet.
 - Current evidence: [six views](https://www.spawn.co/cdn/value.8d474c5f47a37d6ea960a345cc2ac1ea80770778360ed556e93af0ded5840be2.jpg), [north-up plan](https://www.spawn.co/cdn/value.cc0a7c648acd87d231892474a531adede998d6846672871d003d6af14ba3506d.jpeg). Historical 163 [doors](https://www.spawn.co/cdn/value.5481ad8ea2ed6d7c20191b45ff4d09c1345da13852f103fab8c920b716027e4c.jpg), [glass](https://www.spawn.co/cdn/value.e1f2bb50892950fdaf6260426df46c32d14b6c3cb8ee34961705dd3e01c6bbc3.jpg), [swings](https://www.spawn.co/cdn/value.a3360dc3bcced785c613cd9b4539a8ab5271a000df0442f927d06fd7593733ac.jpg). Earlier overhead not current.
 
-## ACTIVE — HANDOFF-011-R: archive floor correction and targeted regression
+## HISTORICAL — HANDOFF-011-R: archive floor correction and targeted regression
 Owner approved 2027-01-01. Start/rollback 171 (2eca89e5502c), space 12; preserve 151 (53570e502386) as pre-011 rollback. Verify start, stop if different. Explicit Spawn invocation required.
 - Restore only missing white floor surface in SW archive rear rectangle 8.40 × 3.50 m, Z +9 to +12.5; match existing surface and footprint. Inspect looking down at seams. No resizing or new furnishings.
 - Fresh isolated and separate live entry; walk both archive cross lanes, both shelf gaps, records and return through side door. Targeted regression of all five doors from both sides, range/occlusion, repeated input, occupied closing and collision; booth glass visibility; prison open gate and Log 03 copy/retreat; jog/walk/sprint/stamina/crouch; all main routes, sealed exit, containment and legacy isolation. Report actual tests, failures, limitations, before/after floor screenshots, version IDs and rollback. Do not present 163 QA as fresh 171 evidence.
 - Preserve all owner-directed changes through 171. No new mechanics, narrative changes, external playtest recruitment, locks, AI, audio, publishing or next handoff. Stop for owner review. Issue #14 stays open.
+
+
+## Office checkpoint update — Builds 174 and 186 (Savi-reported; owner final acceptance pending)
+HANDOFF-011-R was implemented after 171: 172 (7eec121d0123) restored archive flooring, 173 (a3a630facc1d) enclosed corner-room tops and 174 (7a70a2c24492) enclosed the booth top at Haitam's request. Savi reported 130/130 door, 54/54 movement-leg and 22/22 collision checks plus stamina/log/exit/legacy isolation passing on 174; not independently playtested by ChatGPT.
+Subsequent directly requested furnishing passes 175–186 are already implemented; do not repeat them. Current working candidate **186 (f39677695283)** has six dressed worker cubicles, booth equipment, archive/library, server racks with USB placeholder, four prison cells including open log station, enlarged security/exit area, plant/detail variation, five unlocked E doors and existing movement (jog 3.75, sprint 5.4, walk 2.15, crouch 1.35 m/s). Prison depth expanded to 4.93 m in 181; security 6.78 × 4.04 m in 185. 186 has focused QA only, not a repeat of full 174 matrix. No implemented boss, stealth, required objective chain, working exit or finale. [174 floor](https://www.spawn.co/cdn/value.d839e68e4f0b5ef9e2254bedf1d65bd49f2d04dc7c5f8e49fcc262455017dc1a.jpg) · [174 ceiling](https://www.spawn.co/cdn/value.18ec3f430c2850532c6bd5ff75259a4757c51b733949e9f2d7a244c69e4a55a6.jpg) · [186 views](https://www.spawn.co/cdn/value.14ea3d81037a460ea245c0f576b5e9e8f6bda91eb191eeca20db476a88be7941.jpg).
+Owner direction: basic office layout is suitable for now; finish physical Level 2 sandbox next, before implementing the core game mechanics. Preserve 186 and 174. This does not close #14 or imply formal acceptance of 186 or full regression. Prior HANDOFF-011-R superseded; no recurring instructions.
+
+Current handoff: [#7 — HANDOFF-012](https://github.com/hhaitam95/swarm-it/issues/7). See [SAVI_INBOX.md](SAVI_INBOX.md). No gameplay or publishing authorized.
