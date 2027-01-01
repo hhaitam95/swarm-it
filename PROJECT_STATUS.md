@@ -1,13 +1,16 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** HANDOFF-013 accepted; 014 discussion only.
+**Planning stage:** HANDOFF-013 accepted; accelerated roadmap approved; HANDOFF-014 ready for explicit invocation.
 **Playable-game stage:** Build 211 (b75ed7fb8ed6), accepted working candidate.
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
-**Current ticket:** #4 accepted; #7 and #14 remain open.
-**Next gate:** Agree on HANDOFF-014 streaming behavior.
+**Current ticket:** #4 accepted; #5 ready (HANDOFF-014); #6, #7 and #14 remain open.
+**Next gate:** Haitam invokes HANDOFF-014; Savi implements and tests complete Level 1 boss system, then stops for owner QA.
 
 ## Build 211 — accepted 2027-01-01
-Haitam approved HANDOFF-013 and all five manual QA checks. Preserve Spawn saves 211 (b75ed7fb8ed6), 206 (1e1fa5a74b2c), 205 (bbaf582676a3), 191 (f94439caf3a0), 186 (f39677695283). 206 added E sit/stand and T typing with local AWAY/SEATED_IDLE/WORKING states. 207 added five animated coworkers and streamer scenery; 209–210 added monitoring and repair rooms with two sliders; 211 added symmetric six tanks. Owner checked focus recovery, characters, rooms, tanks and finale reset. Savi reported four workstation transitions and six staged room movement checks on 211; no fresh full regression or timing. Historical 206 synthetic mouse failure and untested focus loss remain recorded; owner manual QA passed on 211. No patrol, detection or chase. Performance and mobile untested. No restore or publishing. HANDOFF-014 discussion only.
+Haitam approved HANDOFF-013 and all five manual QA checks. Preserve Spawn saves 211 (b75ed7fb8ed6), 206 (1e1fa5a74b2c), 205 (bbaf582676a3), 191 (f94439caf3a0), 186 (f39677695283). 206 added E sit/stand and T typing with local AWAY/SEATED_IDLE/WORKING states. 207 added five animated coworkers and streamer scenery; 209–210 added monitoring and repair rooms with two sliders; 211 added symmetric six tanks. Owner checked focus recovery, characters, rooms, tanks and finale reset. Savi reported four workstation transitions and six staged room movement checks on 211; no fresh full regression or timing. Historical 206 synthetic mouse failure and untested focus loss remain recorded; owner manual QA passed on 211. No patrol, detection or chase. Performance and mobile untested. No restore or publishing. HANDOFF-014 approved; no implementation reported.
+
+## HANDOFF-014 — approved scope (2027-01-01)
+One comprehensive Level 1 boss package, [Issue #5](https://github.com/hhaitam95/swarm-it/issues/5). Start/rollback 211 (b75ed7fb8ed6); preserve 206, 205, 191, 186. Internal A streaming behavior/readable cues, B inspections/navigation, C geometry-aware detection/suspicion/hiding, D upright pursuit/fair capture and recovery. Each stage requires a tested Spawn history checkpoint; one consolidated report, then owner acceptance. No implementation evidence yet. Existing map/controls and prototype Level 2 route unchanged; no objectives, scuttle, Level 2 chase, final art or publishing. Weekend sequence 014 → 015 objectives → 016 finale → 017 polish → 018 release candidate; dates are targets only, each subsequent scope needs approval. See ROADMAP and SAVI_INBOX.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
