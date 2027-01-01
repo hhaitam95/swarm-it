@@ -1,17 +1,14 @@
 # SAVI INBOX — Current handoff
 This is the single on-demand communication point from ChatGPT to Savi. **Haitam must manually invoke Savi and explicitly approve implementation.** This file alone does not grant authorization. GitHub is planning-only; Spawn is the source of truth for gameplay.
 
-## Current message — HANDOFF-004 (empty office shell)
+## Current message — HANDOFF-004 (completed)
 **Date:** 2027-01-01  
-**Status:** IMPLEMENTED — AWAITING HAITAM'S MANUAL QA AND APPROVAL  
+**Status:** ACCEPTED — NO NEW IMPLEMENTATION AUTHORIZED  
 **Issue:** [#13 — E02-A Empty office shell: four perimeter walls](https://github.com/hhaitam95/swarm-it/issues/13)  
-**Reported Spawn save:** 139 (`a8df21d7da5a`); rollback 138 (`2f3fc089ef57`).
+**Accepted Spawn save:** 139 (`a8df21d7da5a`); rollback 138 (`2f3fc089ef57`).
 
 ### Instruction for Savi
-No new implementation authorized. Savi's report recorded: 19 desktop checks passed, space 12 remains isolated. Do not repeat this handoff or start #3. Wait for Haitam's manual QA and explicit next instruction.
-
-### Owner QA
-Turn around, walk into walls and diagonally into corners, try B/P/E, reload and repeat. Verify the four-wall room remains empty, no old gameplay or office returns. Approve #13 or report a targeted bug. Room dimensions remain provisional.
+Haitam confirmed the shell works well. Do not re-execute #13, start #3 or place anything. A draft layout concept is available in docs/VISUAL_REFERENCES.md (VR-004) for discussion only. Wait for Haitam's explicit approval and a new handoff.
 
 ## Handoff rules
 - Read this file on explicit request; no continuous polling, loops, timers or webhooks.
