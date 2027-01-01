@@ -1,10 +1,10 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** E02-B — Build 141 implemented; booth-only refinement next.  
-**Playable-game stage:** New standalone white sandbox in the same Spawn 7 project; old experiments inactive and preserved per Savi.  
+**Planning stage:** E02-B — Build 142 tested; owner-approved reversible booth depth comparison next.  
+**Playable-game stage:** Concept B office greybox with streaming booth, Build 142 in standalone space 12; old experiments inactive and preserved per Savi.  
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
-**Current ticket:** #14 — HANDOFF-007 booth-only refinement; starting Save 141 (65769365e989).
-**Next gate:** Owner reviews booth geometry before gameplay.
+**Current ticket:** [#14](https://github.com/hhaitam95/swarm-it/issues/14) — HANDOFF-008, reversible local +1.5 m booth extension only; starting/rollback Save 142 (`baf8923e680e`). Final layout not accepted.
+**Next gate:** Owner compares original and deeper booth before gameplay.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -60,14 +60,22 @@ Haitam rejected Concept A's isolated player desk and solid cubicle masses in fav
 - ChatGPT maintains planning on GitHub based on relayed reports. Spawn remains the playable-game source of truth.
 
 ## Current handoff
-[SAVI_INBOX.md](SAVI_INBOX.md): HANDOFF-007 supersedes 006; explicit activation required.
+[SAVI_INBOX.md](SAVI_INBOX.md): HANDOFF-008 supersedes 007; approved scope only, explicit activation in Spawn still required.
 
 ## New direction — clean restart
 Preserve experimental saves and assets for reference, but do not build further on the old office/shift/chase or controller bay. New project/scene must launch directly into a blank white floor with basic first-person movement only. If safe separation is unsupported, report options without destructive changes. Add walls and layout one approved small step at a time; original GDD remains design intent, not an instruction to implement all mechanics.
 
 ## Next steps
-1. Refine booth only per HANDOFF-007 and VR-006.
-2. Owner QA, then plan next small office task.
+1. On explicit activation, extend only north-center booth 1.5 m according to HANDOFF-008 / VR-007; preserve 142 and all non-booth geometry. Measure clearance and comparison sightlines. If local containment cannot be done safely, stop.
+2. Owner compares builds and approves or requests targeted fix. No #3 work.
+3. After layout acceptance, plan basic sprint/crouch, interaction and subsequent office gameplay. Defer chair motion, glass, audio, props and cubicle variant. Creative ideas are in IDEAS.md; not execution authorization.
 
 ## HANDOFF-006 evidence
 Savi reports Build 141 (65769365e989), start 140, six accessible cubicles and four rooms; 18 m shell retained. Main usable aisle 3.90 m, side 2.70 m, cross 1.50 m, secondary openings 1.30 m. Desktop circulation and isolation passed per report; owner completed checklist and requested booth correction. Stealth untested; defer cubicle rotation. [Overhead](https://www.spawn.co/cdn/value.f20917f7821a87c5fb8bccfe80021506321f0f5cd40cae733ccaaa96485381c3.jpg). No independent ChatGPT playtest.
+
+## HANDOFF-007 evidence — Savi's Build 142 report (2027-01-01)
+- Start/rollback 141 (65769365e989), result 142 (baf8923e680e), isolated space 12. Replaced only three counter pieces with 14 primitive pieces; 50 masses in creator page. No gameplay or publishing. Overall layout not finally accepted.
+- Existing bay 6 × 2.4 m, x ±3, z −9 to −6.60. Frontage x −3 to +1.20, thickness 0.12 m, height 2.35 m; window 3.06 × 1.31 m with 0.66 m sill and 1.97 m header underside. East entrance 1.80 m clear / 1.30 m usable. Behind seat 1.16 m clear / 0.66 m usable. Main/side/between-row usable widths 3.90/2.70/1.50 m, end paths 1.30 m. Desk (−0.51,−8.74) 2.86 × 0.52 × 0.76 m, seat (−0.51,−8.15), screens south-facing.
+- Savi reports 31/31 isolated and 4/4 live desktop checks passed: fresh spawn, screen/seat views, booth entry/retreat, static collisions, room/cubicle circulation, legacy B/P/E isolation. Live inputs were separate test player. No verification of mobile, dynamic chair, actual text legibility, AI/stealth or fairness; no rolling-chair bug reproduced. ChatGPT has not independently playtested.
+- Owner liked direction and asked for more room depth, not final approval. Approved 1.5 m local extension comparison only in HANDOFF-008. Defer mirrored-route variant until basic patrol/stealth tests; test future chair stand-up from worst player location before pursuit tuning.
+- [QA report](https://www.spawn.co/cdn/value.9805e07844d171bb82588a99f31af192aa2d47bd6fc3c4ff3bd1a1ea62047dbf.txt) · [Aisle](https://www.spawn.co/cdn/value.d233531175e1ff86dd1c6d34e5836606f61ff3789fce12429b0f44a93f95b313.jpg) · [Window](https://www.spawn.co/cdn/value.c3f9f08286914cb9d5c3e73b3363a5eb6d7f19dda89cef5ae286ab8703afefab.jpg) · [Behind seat](https://www.spawn.co/cdn/value.733c93fd91d4242663998b4e2a54383d0cab73c465fd763c6172107274e9cbe5.jpg) · [Overhead](https://www.spawn.co/cdn/value.74b87c89b3b2c9596df48abb5c87c76ae935c83ada61a6d540e313f53c0327f0.jpg). Links supplied by Savi; not independently verified.
