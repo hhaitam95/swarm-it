@@ -193,3 +193,46 @@ Visual references shown in chat: office file archive, server rack room, dystopia
 - **SE security/exit: last exposed commitment.** A compact control station with terminal accessible from entry-side/inner approach, unmistakable exit marker beyond it; existing tall cover, no extra cabinet at 0.89 m outside end. Later authorization unlocks exit and triggers chase, no extra item or prolonged lock puzzle. Make exit easy to read and reach, not hide behind clutter.
 - **Booth: forbidden observation space.** Preserve screen/back-of-seat sightline and retreat; small gear only near desk/walls, not behind seat. Later observe streamer arguing with chat, timing a departure; optional temptation, no required theft from boss.
 - Narrative arc: work → discover your replacement in archive → obtain means to free team from servers → optional prison gives personal reason to rescue all agents → security/exit → data center finale. Actual story text, NPCs, objective logic and audio are later-phase concepts. First furnishing test is static primitives only. If movement feels bad after trimming props, propose a measured local change for owner's separate decision, not a global enlargement.
+
+
+## VR-011 — Original SVG layout reference library
+
+Reconstructed from the chat concepts for Savi. These are illustrative, not measured Build 146 plans or new implementation authorization. Follow actual accepted dimensions and HANDOFF-010 constraints; reduce props before changing geometry. Cell markers represent future narrative only. Booth glass and doors remain deferred. The server diagram preserves the supplied visual arrangement. SVG source is readable even if image rendering is unavailable.
+
+### Overall office
+
+![Overall office](visual-references/office-layout.svg)
+
+[SVG source](visual-references/office-layout.svg)
+
+### NW AI prison
+
+![NW AI prison](visual-references/ai-prison.svg)
+
+[SVG source](visual-references/ai-prison.svg)
+
+### SW archive
+
+![SW archive](visual-references/archive.svg)
+
+[SVG source](visual-references/archive.svg)
+
+### NE office servers
+
+![NE office servers](visual-references/server-room.svg)
+
+[SVG source](visual-references/server-room.svg)
+
+### SE security / exit
+
+![SE security / exit](visual-references/security-exit.svg)
+
+[SVG source](visual-references/security-exit.svg)
+
+### Streamer booth
+
+![Streamer booth](visual-references/streamer-booth.svg)
+
+[SVG source](visual-references/streamer-booth.svg)
+
+For future original visual references, retain standalone SVG files where applicable, embed them here, and record design purpose, approval status and related handoff. Do not copy external assets without permission.
