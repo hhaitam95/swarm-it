@@ -21,7 +21,7 @@ assignees: []
 
 ## Spawn checkpoint / rollback
 
-## Sivi implementation report
+## Savi implementation report
 _Starting version, resulting version, tests, limitations, rollback version._
 
 ## Haitam review
