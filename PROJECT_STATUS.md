@@ -1,10 +1,13 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** HANDOFF-013 accepted; accelerated roadmap approved; HANDOFF-014 ready for explicit invocation.
-**Playable-game stage:** Build 211 (b75ed7fb8ed6), accepted working candidate.
+**Planning stage:** HANDOFF-014 accepted; 015 in design discussion.
+**Playable-game stage:** Build 219 (1941efcb8253), accepted.
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
-**Current ticket:** #4 accepted; #5 ready (HANDOFF-014); #6, #7 and #14 remain open.
-**Next gate:** Haitam invokes HANDOFF-014; Savi implements and tests complete Level 1 boss system, then stops for owner QA.
+**Current ticket:** #4 and #5 accepted; #6 draft; #7 and #14 open.
+**Next gate:** Owner approves 015 design before invocation.
+
+## Build 219 — HANDOFF-014 accepted 2027-01-01
+Haitam approved all five manual QA checks. Current accepted Spawn save 219 (1941efcb8253); preserve 211 (b75ed7fb8ed6), 206 (1e1fa5a74b2c), 205 (bbaf582676a3), 191 (f94439caf3a0), 186 (f39677695283). Internal saves: 212 0434775609d8 notes only; A 213 f191708ea8ca; B 214 e29a6de0b812; C 215 ab97889878e3; D 216 1d0ab2130c0f, 217 68914d087ac8, 218 8fe9cfa221b1, 219 final. No restore. Streaming 24s, warning 2.6s, one patrol 2.55m/s, sight 8.3m/~99 degrees, confirmation ~0.85s with two samples, search 4.3s, idle grace 2.7s, chase 4.58m/s, capture <0.94m with clear reach, .83s return sequence and fresh safe stream. Savi reported 10 patrol cycles, staged LOS/cover tests, repeated captures and six successful evasions on 218; continuous 53.6s stealth and 75.4s connected route on 217. Tests span revisions, not exhaustive final-build regression. Owner passed five manual checks on 219; mobile, multiplayer, performance and exhaustive collision remain unverified. [Stage screenshots](https://www.spawn.co/cdn/value.bc84c88ed149ebe23c1d8c3c711da22d6931f7e97ce3ece6f56d6cb7eb94b871.jpg). No objectives or Level 2 pursuit. HANDOFF-015 (#6) remains draft pending design approval; use 219 as proposed start/rollback, verify current save at invocation.
 
 ## Build 211 — accepted 2027-01-01
 Haitam approved HANDOFF-013 and all five manual QA checks. Preserve Spawn saves 211 (b75ed7fb8ed6), 206 (1e1fa5a74b2c), 205 (bbaf582676a3), 191 (f94439caf3a0), 186 (f39677695283). 206 added E sit/stand and T typing with local AWAY/SEATED_IDLE/WORKING states. 207 added five animated coworkers and streamer scenery; 209–210 added monitoring and repair rooms with two sliders; 211 added symmetric six tanks. Owner checked focus recovery, characters, rooms, tanks and finale reset. Savi reported four workstation transitions and six staged room movement checks on 211; no fresh full regression or timing. Historical 206 synthetic mouse failure and untested focus loss remain recorded; owner manual QA passed on 211. No patrol, detection or chase. Performance and mobile untested. No restore or publishing. HANDOFF-014 approved; no implementation reported.
