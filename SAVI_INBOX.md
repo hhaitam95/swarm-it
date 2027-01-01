@@ -13,6 +13,13 @@ Owner approved moving forward 2027-01-01. Baseline/rollback Build 143 (0fee45172
 - No doors, glass, AI, crouch, tasks, interactions, inventory, prompts, audio, final art, publishing or #3. No new gameplay. 
 Evidence: Savi's design discussion reports Build 143 and booth dimensions, not a new playtest or complete HANDOFF-008 QA. [Aisle](https://www.spawn.co/cdn/value.64a07445a103e6e76d484ae7e3d8eecf448cba1ba81939d948727576d2a6b69e.jpeg) · [142/143 overhead](https://www.spawn.co/cdn/value.fad430dc2712219af4a7039cf7b19027db8a2dd7b5bfc0127c67943586ad13a8.jpg). Not independently verified.
 
+## Next handoff — HANDOFF-010 (queued, not active)
+**Status:** PREPARED only — do not implement until HANDOFF-009 is completed and Haitam approves the chosen room dimensions, ChatGPT activates this handoff, and Haitam explicitly invokes it in Spawn. No automatic progression.
+- [Issue #14 — queued furnishing specification](https://github.com/hhaitam95/swarm-it/issues/14#queued--handoff-010-primitive-room-furnishings-and-first-person-feel)
+- [Narrative room baseline](GAME_DESIGN.md#current-narrative-to-room-baseline-2027-01-01-provisional) · [VR-009](docs/VISUAL_REFERENCES.md#vr-009--narrative-room-interiors-and-door-baseline)
+- Goal: primitive furnishings for archive, office servers, AI prison, security/exit, and minimal gear in existing booth; preserve accepted dimensions, cubicles, openings, main routes, controls and isolation. Reuse comparison cover. No doors/glass or gameplay. Start/rollback save TBD after dimensions acceptance. Walk, test cover and collision, report actual screenshots, then stop for owner QA.
+- HANDOFF-011 (doors/glass) remains a future proposal, not authorized.
+
 ## Handoff rules
 - Read this file on explicit request; no continuous polling, loops, timers or webhooks.
 - Always confirm the handoff ID, issue number and current Spawn version. Branch views may be cached; if stale or conflicting, request a commit-pinned link or clarification.
