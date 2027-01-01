@@ -1,5 +1,5 @@
 # Game Design Document — SWARM IT!
-**Status:** Build 211 accepted working candidate; connected maps and workstation prototypes approved. HANDOFF-014 approved for complete Level 1 boss mechanics, not yet implemented. Gameplay design remains provisional until validated in Spawn.
+**Status:** Build 219 accepted; Level 1 boss implemented. HANDOFF-015 draft only.
 
 ## Vision
 A first-person, single-player, 10–15-minute comedy-horror stealth escape. You are an exhausted AI employee of a cartoonishly tyrannical streamer-boss. Pretend to work, sneak through cubicles, bypass security, grab an emergency override USB, flee a goblin-like boss through the data center, and revoke his administrator privileges to free other agents.
@@ -12,7 +12,11 @@ First person. Prototype responsive camera and walking, sprint, crouch, contextua
 ## Workstation foundation (HANDOFF-013)
 Start seated at worker desk 05, look around, use contextual E to sit/stand and one simple held typing input when seated. AWAY → SEATED_IDLE → WORKING; release returns to idle, standing clears work, no mandatory task completion. State is for boss integration in HANDOFF-014; no productivity penalty or inspection was implemented in 013. Retain existing controller and both maps. See [#4](https://github.com/hhaitam95/swarm-it/issues/4).
 
-## Level 1 boss — active design scope (HANDOFF-014)
+## Level 1 boss — accepted implementation (HANDOFF-014)
+## Build 219 — HANDOFF-014 accepted 2027-01-01
+Haitam approved all five manual QA checks. Current accepted Spawn save 219 (1941efcb8253); preserve 211 (b75ed7fb8ed6), 206 (1e1fa5a74b2c), 205 (bbaf582676a3), 191 (f94439caf3a0), 186 (f39677695283). Internal saves: 212 0434775609d8 notes only; A 213 f191708ea8ca; B 214 e29a6de0b812; C 215 ab97889878e3; D 216 1d0ab2130c0f, 217 68914d087ac8, 218 8fe9cfa221b1, 219 final. No restore. Streaming 24s, warning 2.6s, one patrol 2.55m/s, sight 8.3m/~99 degrees, confirmation ~0.85s with two samples, search 4.3s, idle grace 2.7s, chase 4.58m/s, capture <0.94m with clear reach, .83s return sequence and fresh safe stream. Savi reported 10 patrol cycles, staged LOS/cover tests, repeated captures and six successful evasions on 218; continuous 53.6s stealth and 75.4s connected route on 217. Tests span revisions, not exhaustive final-build regression. Owner passed five manual checks on 219; mobile, multiplayer, performance and exhaustive collision remain unverified. [Stage screenshots](https://www.spawn.co/cdn/value.bc84c88ed149ebe23c1d8c3c711da22d6931f7e97ce3ece6f56d6cb7eb94b871.jpg). No objectives or Level 2 pursuit. HANDOFF-015 (#6) remains draft pending design approval; use 219 as proposed start/rollback, verify current save at invocation.
+
+
 See [Issue #5](https://github.com/hhaitam95/swarm-it/issues/5) for the approved implementation stages, checkpoints and QA. The boss streams while seated, telegraphs inspections, patrols, builds suspicion from obstructed/clear sight, investigates last-known positions, pursues upright and returns the caught player to desk 05. Work state matters only during a reasonable desk inspection, with grace for idle and no global absence alarm. Cover is geometric, not magical. Capture must be reachable and unobstructed; reset seat and inputs safely. No progression penalty, objective chain, Level 2 boss, scuttle, final art or publication in 014. Numerical assumptions in the issue are tunable. The older broader ideas below are future design context, not implementation authorization.
 
 ## Level 1 — Office (main loop)
