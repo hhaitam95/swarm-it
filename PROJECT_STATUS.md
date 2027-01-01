@@ -1,10 +1,10 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** E02-B — HANDOFF-010 implemented, owner requested prison/server design changes; review pending.
+**Planning stage:** E02-B — HANDOFF-010-R owner approved; ready for explicit Spawn invocation.
 **Playable-game stage:** Build 150 (69286ada6a93) per Savi; Build 146 (ad252b77b0d1) retained as accepted dimensional baseline/full pre-furnishing rollback. Interiors not accepted.
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
-**Current ticket:** #14 — HANDOFF-010 review, preserve 150 and prior checkpoints.
-**Next gate:** Review proposed sheriff-style jail and rack-integrated server terminal (VR-012). No new implementation, dimension changes or 011 until explicitly approved.
+**Current ticket:** #14 — HANDOFF-010-R, preserve 150 and prior checkpoints.
+**Next gate:** Implement approved two-room correction after explicit invocation, then owner QA. NW-only 1.50 m local extension and server console correction; other rooms unchanged. HANDOFF-011 remains deferred.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -60,7 +60,7 @@ Haitam rejected Concept A's isolated player desk and solid cubicle masses in fav
 - ChatGPT maintains planning on GitHub based on relayed reports. Spawn remains the playable-game source of truth.
 
 ## Current handoff
-HANDOFF-010 implemented, owner review pending. No new implementation authorized.
+HANDOFF-010-R owner approved; explicit Spawn invocation required.
 
 ## New direction — clean restart
 Preserve experimental saves and assets for reference, but do not build further on the old office/shift/chase or controller bay. New project/scene must launch directly into a blank white floor with basic first-person movement only. If safe separation is unsupported, report options without destructive changes. Add walls and layout one approved small step at a time; original GDD remains design intent, not an instruction to implement all mechanics.
@@ -110,3 +110,6 @@ Savi reports Haitam explicitly invoked 010 despite queued inbox, and requested r
 - Measured usable inner/outer/rear at centre (m): NW 1.07/0.75/0.52; SW 0.98/1.14/0.95; NE 1.22/1.34/1.09; SE 1.11/0.89/0.93. Doorways 1.30 usable; booth seat to sill 2.16 usable; center/side/row/end paths 3.90/2.70/1.50/1.30. Several tight turns; not validated under pressure.
 - Savi reports PASS fresh isolated and separate live desktop entry; 140 solid masses, 5 floors, 1 fittings study; B/P/E isolation; continuous 48-leg walk all rooms/cover ends and booth retreat in 53.97 s, no missed waypoints. Staged jamb, corners, seams, exterior, prop/collision, peek/retreat tested; 27 threshold samples screened central rear eye points per room. Not evidence of AI/body concealment or chase fairness. Mobile, blind narrative recognition and actual mechanics untested.
 - Owner feedback: other rooms fine as starting point, prison reads confusingly (bars in middle plus tiny enclosures); wants conventional jail cells; server desk too similar to archive on right. Furnishings not approved final. [Contact sheet](https://www.spawn.co/cdn/value.6c98957786669d9f9065cc0c0bccd2d5bda350335b9ea0c52e83adbb7a7ed3c2.jpg) · [Overhead](https://www.spawn.co/cdn/value.b243bfa913d9fb2ccb88259864de43766e30aee8ef9555c3a59434f0082cb55d.jpg) · [Prison](https://www.spawn.co/cdn/value.5209a9bb7da3d427074e3e951a6f68753d9b6642054a360abef92838995ada66.jpeg) · [Empty station](https://www.spawn.co/cdn/value.9365f20f4228677a227e44bc2d716e7832045b9252b966b0de5313d90c503705.jpeg) · [Archive](https://www.spawn.co/cdn/value.da03004b90f6a2ccd8dd8e829b84b6f71e4619c796a8ee1568da35d5b10f01ce.jpeg) · [Servers](https://www.spawn.co/cdn/value.b2f2370533ae607f0fad9759e9842b84c50ee43ca547eaca4cd83be3c3fc08ab.jpeg) · [Terminal](https://www.spawn.co/cdn/value.d2d5ae81bc2e958e148238d9f71342b3255f296391a738d988f87f8c65b48d40.jpeg) · [Security](https://www.spawn.co/cdn/value.655c2d645dfbc0750f01ccc966e0f5e9f759b5dc60aa2439bd73c0ce5eef120d.jpeg) · [Booth](https://www.spawn.co/cdn/value.3a902bbf3e47d371309e29d3df7d0faeba52db5eaabccee761af2030aa690005.jpeg). Evidence supplied by Savi, not independently verified.
+
+## Owner approval — HANDOFF-010-R (2027-01-01)
+Haitam explicitly approved NW local depth extension 2.28 → 3.78 m for traditional cells, and NE rack-integrated console in place of right desk. Start/rollback Build 150 (69286ada6a93). [Active #14](https://github.com/hhaitam95/swarm-it/issues/14#active-revision--handoff-010-r-prison-and-server-room-corrections) and [VR-012](docs/VISUAL_REFERENCES.md#vr-012--jail-cell-and-rack-console-concepts-after-build-150). No Spawn revision yet; other dimensions and furniture stay as-is. Future narrative details not authorized for greybox. Stop for owner review after correction; no 011.
