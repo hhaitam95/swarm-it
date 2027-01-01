@@ -1,8 +1,8 @@
 # Visual reference board — SWARM IT!
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
-## Current development priority: E05-A (Level 2 map-only)
-Build 186 office candidate; VR-015 latest reported office evidence, VR-016 active chase sandbox concept. HANDOFF-012 only.
+## Current development priority: E03-A (workstation foundation)
+Build 205 connected map baseline, VR-017 current evidence; VR-016 historical chase concept. HANDOFF-013 only.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -287,3 +287,11 @@ Original schematic for HANDOFF-012, not a measured floor plan or final art. Seve
 ![Level 2 route concept](visual-references/level-2-chase-route.svg)
 
 [Open SVG](visual-references/level-2-chase-route.svg) · [Active scope #7](https://github.com/hhaitam95/swarm-it/issues/7).
+
+## VR-017 — Build 205 connected map study
+Current Savi-reported [eight-frame contact sheet](https://www.spawn.co/cdn/value.2aff7da51c069b5ee225e6daff9a958259b0874fbc02d30c3aef30d595917d58.jpg): security/Intake, Agent 02 racks, single clone bay, red service slalom, bridge workforce, barred gate, USB prop, final doors. Keep layout as working map prototype. Savi reports 25/25 controlled desktop route checks; no full office regression or pursuit. [189 isolated views](https://www.spawn.co/cdn/value.0a4d340558cf130f61a615566481126f6f69199be7ef20b33ca439c62a38a9e4.jpg) and [plan](https://www.spawn.co/cdn/value.520583b9c6370f748521616f7390b34cc74ed43c832ac20fce4f6f6c965c21b2.jpg) are historical, not current connected geometry. No asset uploads.
+
+## VR-018 — Workstation interaction flow
+Original conceptual sketch for 013 only, no new environment or UI artwork. [SVG](visual-references/workstation-flow.svg).
+
+![Workstation loop](visual-references/workstation-flow.svg)
