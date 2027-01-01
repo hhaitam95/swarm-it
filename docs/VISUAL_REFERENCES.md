@@ -1,8 +1,8 @@
 # Visual reference board — SWARM IT!
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
-## Current development priority: HANDOFF-016 approved / awaiting explicit invocation
-Build 223 accepted; see VR-022 for evidence and VR-023 for approved Level 2 gameplay. No implementation reported.
+## Current development priority: HANDOFF-017 creative direction discussion
+Build 228 accepted; see VR-024 for gameplay evidence. No polish implementation authorized.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -336,3 +336,7 @@ Owner accepted all six manual QA checks 2027-01-01. [Savi's stage QA contact she
 | Exit | Actual physical crossing after shutdown; YOU ARE FREE and explicit Replay. On capture: Retry Level 2 from Intake with USB retained, separate Start Over. |
 
 The intended movement is frantic scuttle bursts with readable recovery, not permanently faster-than-player sprint; use original rig/primitive motions and simple temporary cues. No third-party character or animation copy. No final visual asset pass in this handoff; earlier route diagram is sufficient for topology. 017 handles atmosphere/polish.
+
+
+## VR-024 — Build 228 chase and ending evidence
+Owner approved all five checks on 228 (6f69c10177ef). [Stage QA contact sheet](https://www.spawn.co/cdn/value.b669de20a3af0c4f9856b2429bbd13bb2af5f2ddbaa5fd2b64b6de3bd7fbf4d5.jpg): Intake / Scuttle / Cart / Gate / Shutdown / Result, positioned tests, not footage of timed runs. Two continuous full wins reported on 227; 228 localized fixes and focused QA; no independent visual or performance certification. See PROJECT_STATUS and closed #7. Existing visuals are gameplay references, not final art. HANDOFF-017 creative direction pending owner discussion.
