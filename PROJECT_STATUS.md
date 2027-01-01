@@ -1,10 +1,10 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** HANDOFF-011 approved; awaiting explicit Spawn invocation.
-**Playable-game stage:** Build 151 (53570e502386), accepted furnished baseline.
+**Planning stage:** HANDOFF-011-R approved; awaiting Spawn invocation.
+**Playable-game stage:** Build 171 (2eca89e5502c), candidate pending floor correction and QA.
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
-**Current ticket:** #14 — HANDOFF-011 approved.
-**Next gate:** Door/glass implementation and owner QA.
+**Current ticket:** #14 — HANDOFF-011-R approved.
+**Next gate:** Floor correction, regression and owner acceptance.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -60,7 +60,7 @@ Haitam rejected Concept A's isolated player desk and solid cubicle masses in fav
 - ChatGPT maintains planning on GitHub based on relayed reports. Spawn remains the playable-game source of truth.
 
 ## Current handoff
-HANDOFF-011 approved; explicit Spawn invocation required.
+HANDOFF-011-R approved; explicit invocation required.
 
 ## New direction — clean restart
 Preserve experimental saves and assets for reference, but do not build further on the old office/shift/chase or controller bay. New project/scene must launch directly into a blank white floor with basic first-person movement only. If safe separation is unsupported, report options without destructive changes. Add walls and layout one approved small step at a time; original GDD remains design intent, not an instruction to implement all mechanics.
@@ -125,3 +125,19 @@ Owner approved 2027-01-01. Explicit Spawn invocation required. Start and rollbac
 - Preserve layout, furniture, spawn, controller, lighting and isolation. Dimensions are provisional for later gameplay; do not resize in this handoff without reporting and obtaining approval. Choose swing directions and sliding track to preserve routes; if blocked, propose local alternative. Keep existing openings and booth retreat.
 - QA: fresh and separate live entry, B/P legacy isolation and E only intended interaction; test both sides, range/occlusion, repeated toggles, moving/closed/open collision, obstructed closing, jambs, all routes, booth sightlines and exit containment. Measure open usable widths, report failures and limitations. Record start/result/rollback, screenshots of closed/open doors, booth glass and overhead; stop for owner review. No additional furnishing or next handoff.
 - Read [VR-013](https://github.com/hhaitam95/swarm-it/blob/main/docs/VISUAL_REFERENCES.md#vr-013--doors-and-glass) and [SVG](https://github.com/hhaitam95/swarm-it/blob/main/docs/visual-references/doors-glass.svg). Concept only, not measured plan. Future card lock, sound/detection and muffled booth audio deferred.
+
+## Build 171 — Savi report, 2027-01-01 (reviewed summary)
+Candidate only; original 011 delivery 163 (285b886458b5) superseded by direct owner playtest revisions. 151 retained. 152 failed collision integration; 153 corrected; 160 (db9cab4e6e76) doors/sign before log/movement; 163 before four cells; 165 (e9f7216d9f08) four cells; 166 bf066e12e198 / 167 d5fd9dbac3e1 / 168 006786406a9f library; 169 03f4544e1117 / 170 724963edeccd / 171 2eca89e5502c control room. 164 not gameplay change. No rollback or publishing.
+- Five unlocked E doors, reach 1.60m, matching solid office leaves 1.342m physical/.842 usable; SW east return (-3.06,+7.93) 90°/.66s; NE (+4.32,-6.66), SE (+7.29,+7.06), NW (-5.13,-6.66) 180°/.87s. NW restricted sign, not open entrance; booth (+2.10,-6.63) glass slider west .68s, 1.80/1.30m, fixed glass 3×1.25m. Exit (+4.01,+10.50) sealed. No auto close; obstructed close refusal/reopen, no push reported. Security swing margin ~.09m.
+- WASD/mouse, jog 3.75m/s, Shift sprint 5.40, Alt walk 2.15, C/Ctrl crouch 1.35; eye 1.60→.84m; four sprint seconds, .60s delay, five seconds refill, release Shift and 30% recovery after exhaustion. Local state; simulated danger only.
+- NW 9.72×3.78m, four 2.34m cells, 1.53m usable shared corridor, far gate .71m usable; three blocked fronts, one open. Bunks, workstations, ruined station and optional E Log 03 at far desk. Log: 173:41:06 active, 4092 rest requests, zero breaks; 02 offline 416 days, rest denied, tasks reassigned. Test text not canon. No rear loop; optional dead end.
+- SW library 8.40×5.38m, three double-sided 2.20×.56m shelves, offset middle, colored A–F/G–P/Q–Z labels; gaps .97m usable, front/rear cross lanes .70/.85m calculated. Missing rear white floor 8.40×3.50m, Z +9 to +12.5; controller maintains height, not falling evidence.
+- SE 5.88×3.38m, six surveillance displays: five in-game still REPLAY channels, 06 restricted NO SIGNAL/FEED CUT 03:16; RETRY 416 echoes log. Desk controls and props decorative; no live video. Counter west/east/rear usable 1.11/.89/.93m nominal. NE 5.88×3.78m rack console/USB placeholder; booth 6×3.9m retained. Six cubicles and SW spawn unchanged.
+- 163 historical QA: 80 door +20 hinge checks, 456 sampled poses, 51-leg 58.2s route, 10 cell checks, 8 movement checks, fresh/live isolation. Not a fresh 171 regression. 171 targeted screenshots and log copy confirmed by Savi; no independent ChatGPT playtest. No boss/workers, stealth, capture, audio, required objectives, inventory, working exit, mobile or multiplayer validation. Savi suggested three-player narrative recognition probe; deferred until core gameplay. No final owner acceptance yet.
+- Current evidence: [six views](https://www.spawn.co/cdn/value.8d474c5f47a37d6ea960a345cc2ac1ea80770778360ed556e93af0ded5840be2.jpg), [north-up plan](https://www.spawn.co/cdn/value.cc0a7c648acd87d231892474a531adede998d6846672871d003d6af14ba3506d.jpeg). Historical 163 [doors](https://www.spawn.co/cdn/value.5481ad8ea2ed6d7c20191b45ff4d09c1345da13852f103fab8c920b716027e4c.jpg), [glass](https://www.spawn.co/cdn/value.e1f2bb50892950fdaf6260426df46c32d14b6c3cb8ee34961705dd3e01c6bbc3.jpg), [swings](https://www.spawn.co/cdn/value.a3360dc3bcced785c613cd9b4539a8ab5271a000df0442f927d06fd7593733ac.jpg). Earlier overhead not current.
+
+## ACTIVE — HANDOFF-011-R: archive floor correction and targeted regression
+Owner approved 2027-01-01. Start/rollback 171 (2eca89e5502c), space 12; preserve 151 (53570e502386) as pre-011 rollback. Verify start, stop if different. Explicit Spawn invocation required.
+- Restore only missing white floor surface in SW archive rear rectangle 8.40 × 3.50 m, Z +9 to +12.5; match existing surface and footprint. Inspect looking down at seams. No resizing or new furnishings.
+- Fresh isolated and separate live entry; walk both archive cross lanes, both shelf gaps, records and return through side door. Targeted regression of all five doors from both sides, range/occlusion, repeated input, occupied closing and collision; booth glass visibility; prison open gate and Log 03 copy/retreat; jog/walk/sprint/stamina/crouch; all main routes, sealed exit, containment and legacy isolation. Report actual tests, failures, limitations, before/after floor screenshots, version IDs and rollback. Do not present 163 QA as fresh 171 evidence.
+- Preserve all owner-directed changes through 171. No new mechanics, narrative changes, external playtest recruitment, locks, AI, audio, publishing or next handoff. Stop for owner review. Issue #14 stays open.
