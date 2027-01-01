@@ -1,10 +1,10 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** E01-R — standalone empty sandbox implemented; owner manual QA pending. E00 audit remains historical.  
+**Planning stage:** E02-A — empty office shell; clean restart accepted.  
 **Playable-game stage:** New standalone white sandbox in the same Spawn 7 project; old experiments inactive and preserved per Savi.  
-**Baseline:** Experimental gameplay Build 132 (`7293871e777f`); pre-ticket rollback save 133 (`f6ee4ea77196`), architecture summary only. **Latest reported build:** Save 137 (`02affdfacaf4`), direct-entry standalone white sandbox. Rollback reference save 136 (`0ee7bec8573a`). Awaiting owner acceptance.  
-**Current ticket:** [Issue #12](https://github.com/hhaitam95/swarm-it/issues/12) — implemented, ready for owner QA. #2 implemented in the old experiment but on hold, not owner-approved.  
-**Next gate:** Haitam verifies direct entry, WASD/mouse, edge containment and fresh reload, then approves #12 or requests a fix. No office layout work authorized.
+**Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 138 (`2f3fc089ef57`), standalone space 12. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
+**Current ticket:** [Issue #13](https://github.com/hhaitam95/swarm-it/issues/13) — four perimeter walls, awaiting explicit instruction to Savi. #12 accepted; #2 on hold; #3 remains backlog.  
+**Next gate:** Savi implements only #13 after Haitam explicitly invokes her; then owner checks four walls, collisions, and fresh/live entry isolation.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -23,10 +23,10 @@
 - Rollback: inspect intervening edits and revert only #2 or restore save 133 if safe; build rollback does not restore live player session. No rollback performed.
 
 ## E01-R implementation (HANDOFF-003; Savi's reported evidence)
-- Starting/rollback save 136 (0ee7bec8573a), resulting save 137 (02affdfacaf4), old Build 132 preserved. New direct-entry separate scene within same project, old declarations inactive. No publishing or other ticket changes.
+- Starting/rollback save 136 (0ee7bec8573a), initial save 137 (02affdfacaf4), superseded after live isolation failure, old Build 132 preserved. New direct-entry separate scene within same project, old declarations inactive. No publishing or other ticket changes.
 - Neutral 18 m square floor, local first-person camera, WASD/mouse look, fixed 1.60 m eye height, edge containment at 8.75 m; no old game UI, furniture, walls, boss, shift or sound. These dimensions are provisional, not approved office scale.
 - Savi reports 10 checks passed in two desktop sessions: direct entry, all WASD keys, mouse yaw/pitch, edge containment, identical fresh session spawn, no legacy P/E/B modes. Screenshot provided by Savi: [direct entry](https://www.spawn.co/cdn/value.3537e9ada9770c01ca17b3e03b6ced3ed3231783dfd3399a1ba4f0dcd2798eab.jpg). Haitam also supplied the screenshot in chat, showing a blank floor/view with Spawn rail.
-- Owner hands-on QA pending. No destructive restore tested; inspect intervening changes before reverting save 137 to prior build 136; session state not guaranteed. Desktop only.
+- Revised report: Save 137 FAILED on Haitam's live page; old whitebox office in space 7 overlapped new floor. Savi corrected Save 138 (2f3fc089ef57) using isolated space 12 and view following the floor's space. Savi reports live office disappeared and fresh entry, reported viewpoint, walking and B-key checks passed; no movement tuning. Earlier full movement/edge tests were on 137. [Corrected screenshot](https://www.spawn.co/cdn/value.3537e9ada9770c01ca17b3e03b6ced3ed3231783dfd3399a1ba4f0dcd2798eab.jpg). Haitam approved moving forward. No destructive restore tested; inspect intervening changes and use 136 (not 137) for pre-ticket rollback. Desktop only; no independent ChatGPT playtest.
 
 ## Known issues and open risks
 - Fresh-start clarity: in one saved-state copy, Start Shift resumed round 12 at ~2:39; confirmed New Shift reset round 13 to 5:00 and removed USB. Not established for every fresh player. Track when working on shift reset; do not broaden controller bay ticket.
@@ -40,11 +40,12 @@
 - ChatGPT maintains planning on GitHub based on relayed reports. Spawn remains the playable-game source of truth.
 
 ## Current handoff
-[SAVI_INBOX.md](SAVI_INBOX.md) is the single outbound instruction file. HANDOFF-003 replaces HANDOFF-002 for the new direction. Implemented, owner QA pending; do not re-execute or implement the next task. Savi returns one text-file report; Haitam uploads it to ChatGPT.
+[SAVI_INBOX.md](SAVI_INBOX.md) is the single outbound instruction file. HANDOFF-004 supersedes HANDOFF-003. #12 accepted; #13 awaiting Haitam's explicit activation. Savi returns one text-file report; Haitam uploads it to ChatGPT.
 
 ## New direction — clean restart
 Preserve experimental saves and assets for reference, but do not build further on the old office/shift/chase or controller bay. New project/scene must launch directly into a blank white floor with basic first-person movement only. If safe separation is unsupported, report options without destructive changes. Add walls and layout one approved small step at a time; original GDD remains design intent, not an instruction to implement all mechanics.
 
 ## Next steps
-1. Haitam opens Play in Build 137 and tests looking, walking to edge and reload to blank spawn. Approve #12 or request targeted fixes.
-2. After approval, collaboratively define office dimensions and prepare one small wall/boundary task; no furniture, enemy or objectives yet.
+1. Issue #13: add only four plain perimeter walls around the existing 18 m floor, approximately 3 m tall; dimensions provisional. Preserve space 12 and Build 138 checkpoint.
+2. Review one screenshot, collision checks and live/fresh-entry isolation; Haitam approves or requests fixes.
+3. Plan the next small layout element after the shell is accepted. #3 broader office layout remains backlog, not authorized.
