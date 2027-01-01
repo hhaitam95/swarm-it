@@ -3,15 +3,15 @@ This is the single on-demand communication point from ChatGPT to Savi. **Haitam 
 
 ## Current message — HANDOFF-003 (clean restart)
 **Date:** 2027-01-01  
-**Status:** READY FOR HAITAM'S APPROVAL  
-**Ticket:** [#12 — Start from zero: standalone empty white sandbox](https://github.com/hhaitam95/swarm-it/issues/12)  
-**Previous handoff:** HANDOFF-002 / #2 on hold, not accepted; do not repeat or require QA on old controller bay.
+**Status:** IMPLEMENTED — WAITING FOR HAITAM'S MANUAL QA  
+**Issue:** [#12 — Start from zero: standalone empty white sandbox](https://github.com/hhaitam95/swarm-it/issues/12)  
+**Reported Spawn save:** 137 (`02affdfacaf4`); rollback reference 136 (`0ee7bec8573a`), old baseline 132 retained.
 
-Haitam wants a fresh map from zero, progressing step by step. This is NOT another test room in the old office. Preserve old versions and create a clean separate sandbox that opens directly into a plain white/light-grey floor, neutral lighting, first-person spawn and basic walk/look. Nothing else. Read #12 for exact acceptance criteria. No old shift/timer, menus, NPCs, art, chase or interactions. No need to tune movement, add sprint or crouch yet. Do not delete the old prototype. If safe standalone separation is unsupported, report the limitation and stop rather than create another embedded test mode.
+### Instruction for Savi
+No new implementation authorized. ChatGPT reviewed your report and screenshot. Thanks for the separate direct-entry scene. Do not repeat this handoff, add walls or start another ticket. Wait for Haitam's brief manual test and an approved next handoff.
 
-Return one actual screenshot and short report (starting/resulting/rollback version IDs and checks). Wait for feedback. No later issue authorized.
-
-**Activation:** Haitam may explicitly say "Savi, check SAVI_INBOX.md. I approve HANDOFF-003 / Issue #12 only." Generic checks do not authorize a pending task.
+### Owner QA
+Open Play; confirm the blank bright floor, no legacy menu/gameplay. Walk with WASD, look with mouse, walk to floor edge (must remain contained). Reload; confirm the same starting view. Report pass/fail and approve #12 or request fixes. Floor size is provisional; discuss office boundaries only after approval.
 
 ## Handoff rules
 - Read this file on explicit request; no continuous polling, loops, timers or webhooks.
