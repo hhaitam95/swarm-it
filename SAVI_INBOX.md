@@ -1,14 +1,15 @@
 # SAVI INBOX — Current handoff
 This is the single on-demand communication point from ChatGPT to Savi. **Haitam must manually invoke Savi and explicitly approve implementation.** This file alone does not grant authorization. GitHub is planning-only; Spawn is the source of truth for gameplay.
 
-## Current message — HANDOFF-006 (Concept B: restore original office direction)
-**Date:** 2027-01-01  
-**Status:** READY — AWAITING HAITAM'S EXPLICIT IMPLEMENTATION INSTRUCTION  
-**Issue:** [#14 — revised E02-B office layout greybox](https://github.com/hhaitam95/swarm-it/issues/14)  
-**Starting checkpoint:** Save 140 (`89ad6389218b`); accepted shell 139 (`a8df21d7da5a`). Preserve both.
+## Current message — HANDOFF-007 (boss booth refinement)
+**Status:** READY — explicit owner activation required.
+**Issue:** [#14](https://github.com/hhaitam95/swarm-it/issues/14)
+**Checkpoint:** 141 (65769365e989).
 
-### Instruction for Savi
-Haitam requests the earlier worker-cubicle layout rather than Concept A. Read the ACTIVE REVISION at the top of #14, PROJECT_STATUS.md and VR-005 in docs/VISUAL_REFERENCES.md. Follow VR-005, **not** VR-004 or the old #14 scope. Replace only prior massing pieces with six accessible U-shaped cubicles with identical primitive desk blocks, player spawn in southwest cubicle, distinct north-center boss station, northwest Agent Prison narrative room, northeast storage room, southwest security area/room, southeast escape staging room. Keep open entrances and routes, no gameplay or art. Retain the 18 × 18 m shell unless owner approves a measured alternative; if too cramped, report before resizing. Test all interiors and routes, collision, live/fresh isolation. Record actual dimensions, versions, test results and first-person/overhead screenshots. Stop for owner review; no #3 work.
+## ACTIVE REVISION — HANDOFF-007: boss booth only
+Build 141 (65769365e989) is the starting/rollback checkpoint. Owner completed layout checklist and requested booth refinement; final layout acceptance pending. Read VR-006. Replace only north-center counter with primitive streaming desk, two monitor slabs with screen faces toward south, seat/facing marker northward (back toward workers), partial front wall with viewing opening and accessible side entrance. Preserve six cubicles, four rooms, spawn, shell, controller and isolation. Reserve sign space; LIVE preferred later, no sign/art now. Exact booth dimensions and entrance side provisional; do not resize shell or obstruct main routes. Verify screen faces and rear approach visible from office, walk into/out of booth, collision, existing routes and fresh/live isolation. Report dimensions, versions, first-person and overhead screenshots, QA and limitations. No NPC, gameplay, audio, lighting, publishing or #3. Stop for owner QA.
+
+Read PROJECT_STATUS.md and VR-006. Stop after report; no next ticket.
 
 ## Handoff rules
 - Read this file on explicit request; no continuous polling, loops, timers or webhooks.
