@@ -1,10 +1,10 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** HANDOFF-012 ready for explicit Spawn invocation; Level 2 map-only.
-**Playable-game stage:** Build 186 (f39677695283), furnished office working candidate; final QA/acceptance pending.
+**Planning stage:** Map prototype milestone complete for progression; HANDOFF-013 ready for explicit Spawn invocation.
+**Playable-game stage:** Build 205 (bbaf582676a3), connected map working baseline; final regression/gameplay pending.
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
-**Current ticket:** #7 — HANDOFF-012; #14 office remains open.
-**Next gate:** Isolated Level 2 map and owner walk-through; focused office regression.
+**Current ticket:** #4 — HANDOFF-013; #7 and #14 remain open.
+**Next gate:** Player workstation foundation and focused cross-map regression.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -148,4 +148,15 @@ HANDOFF-011-R was implemented after 171: 172 (7eec121d0123) restored archive flo
 Subsequent directly requested furnishing passes 175–186 are already implemented; do not repeat them. Current working candidate **186 (f39677695283)** has six dressed worker cubicles, booth equipment, archive/library, server racks with USB placeholder, four prison cells including open log station, enlarged security/exit area, plant/detail variation, five unlocked E doors and existing movement (jog 3.75, sprint 5.4, walk 2.15, crouch 1.35 m/s). Prison depth expanded to 4.93 m in 181; security 6.78 × 4.04 m in 185. 186 has focused QA only, not a repeat of full 174 matrix. No implemented boss, stealth, required objective chain, working exit or finale. [174 floor](https://www.spawn.co/cdn/value.d839e68e4f0b5ef9e2254bedf1d65bd49f2d04dc7c5f8e49fcc262455017dc1a.jpg) · [174 ceiling](https://www.spawn.co/cdn/value.18ec3f430c2850532c6bd5ff75259a4757c51b733949e9f2d7a244c69e4a55a6.jpg) · [186 views](https://www.spawn.co/cdn/value.14ea3d81037a460ea245c0f576b5e9e8f6bda91eb191eeca20db476a88be7941.jpg).
 Owner direction: basic office layout is suitable for now; finish physical Level 2 sandbox next, before implementing the core game mechanics. Preserve 186 and 174. This does not close #14 or imply formal acceptance of 186 or full regression. Prior HANDOFF-011-R superseded; no recurring instructions.
 
-Current handoff: [#7 — HANDOFF-012](https://github.com/hhaitam95/swarm-it/issues/7). See [SAVI_INBOX.md](SAVI_INBOX.md). No gameplay or publishing authorized.
+Historical handoff: #7 — HANDOFF-012 (superseded by the milestone below).
+
+
+## Map prototype milestone — COMPLETE for progression (Build 205; 2027-01-01)
+Haitam approved moving forward with both initial maps as working prototypes, not final production geometry or full gameplay acceptance. Savi-reported evidence only; ChatGPT has not independently run Spawn. Preserve:
+- **205 (bbaf582676a3)** — current connected map baseline and immediate rollback for HANDOFF-013.
+- **191 (f94439caf3a0)** — isolated Level 2 geometry reference, before preview transition.
+- **186 (f39677695283)** — pre-Level 2 office rollback; 174 and prior checkpoints retained.
+HANDOFF-012 original isolated scope completed in 187–191. Subsequent owner-directed iterations 192–205 are already implemented; do not repeat or revert them. 197–198 physically connected security to Intake via actual opening, sliding door and walkable sill (office no longer identical to 186); 198 bright comparison, 199–201 lab/cart pass, 202–203 glass/tanks, 204–205 single tank reveal and bridge workforce, 205 cleared support posts. Current path: security → 01 Intake → 02 Racks → 03 Low (standing-clear) → 04 Service slalom → 05 open gate frame → bridge → 06 Master → 07 Exit. Three E carts move laterally once per run (~2.67 m/~0.64 s); Master gate lowers (~0.46 s) and reopens (~0.86 s) with collision; USB prop nonfunctional. Final E doors open, whiteout/YOU ARE FREE, return to desk 05 (~7 s); temporary cinematic/reset, not actual campaign progression. Security intentionally unlocked for prototype. L builder shortcut returns to security, not old pose; R resets Level 2 at Intake. No teleport on physical crossing. 208 animated typing workers and three figures in single observation tank are scenery, not simulated agents. No boss, pursuit, mandatory objectives, shutdown, chase fairness or final ending yet.
+Savi reports 205 desktop isolated copy: **25/25 checks** on continuous controlled jog (23 route points, gate raised, return to desk), 51.2 s threshold to exit interaction including viewing/interactions, 60.6 s total with setup/finale. Separate sprint reached Master. Earlier 189/191 isolated route ~166 m, walk 77.17 s, jog 44.27 s, sprint/recovery 37.13 s; historical, not current timings. Individual cart displacement not independently reasserted in 205. No full Level 1 post-merge regression, full reverse run, mobile/performance/audio validation, live pursuit or blind human run certified. Earlier lighting pass had isolated 52/79 ms frame warnings; investigate worker hall later. [205 eight frames](https://www.spawn.co/cdn/value.2aff7da51c069b5ee225e6daff9a958259b0874fbc02d30c3aef30d595917d58.jpg) · [189 isolated plan](https://www.spawn.co/cdn/value.520583b9c6370f748521616f7390b34cc74ed43c832ac20fce4f6f6c965c21b2.jpg) · [historical isolated recording](https://www.spawn.co/cdn/value.be03c71844f182af58837133bd967d263b4bd1c6fcfe633d9bbd917e82bbffe4.mp4). All supplied by Savi; not independently verified. Keep #7 and #14 open for outstanding mechanics/regression; freeze map work unless a scoped gameplay issue requires a measured correction.
+
+Current handoff: [#4 — HANDOFF-013](https://github.com/hhaitam95/swarm-it/issues/4). See [SAVI_INBOX.md](SAVI_INBOX.md). Workstation foundation only.
