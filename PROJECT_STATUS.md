@@ -1,10 +1,10 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** E02-B accepted; HANDOFF-011 discussion only.
+**Planning stage:** HANDOFF-011 approved; awaiting explicit Spawn invocation.
 **Playable-game stage:** Build 151 (53570e502386), accepted furnished baseline.
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
-**Current ticket:** #14 — HANDOFF-010-R accepted; HANDOFF-011 not authorized.
-**Next gate:** Discuss doors and glass; await explicit approval.
+**Current ticket:** #14 — HANDOFF-011 approved.
+**Next gate:** Door/glass implementation and owner QA.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -60,7 +60,7 @@ Haitam rejected Concept A's isolated player desk and solid cubicle masses in fav
 - ChatGPT maintains planning on GitHub based on relayed reports. Spawn remains the playable-game source of truth.
 
 ## Current handoff
-No active implementation; Build 151 accepted.
+HANDOFF-011 approved; explicit Spawn invocation required.
 
 ## New direction — clean restart
 Preserve experimental saves and assets for reference, but do not build further on the old office/shift/chase or controller bay. New project/scene must launch directly into a blank white floor with basic first-person movement only. If safe separation is unsupported, report options without destructive changes. Add walls and layout one approved small step at a time; original GDD remains design intent, not an instruction to implement all mechanics.
@@ -116,3 +116,12 @@ Haitam explicitly approved NW local depth extension 2.28 → 3.78 m for traditio
 
 ## HANDOFF-010-R — ACCEPTED (2027-01-01)
 Haitam explicitly approved Build 151 (53570e502386), space 12, after all seven manual QA checks passed: jail recognition, cell scale, vacancy distinction, corridor comfort, rack terminal, rack circulation and unchanged office. Start/immediate rollback 150 (69286ada6a93); 146 and earlier comparisons retained. NW 5.88 × 3.78 m, three 1.88 × 1.65 m cells, static bars, bunks and workstations; shared aisle 2.03 m physical / 1.53 m usable, no hiding loop. NE rack-integrated static terminal, unchanged inner/outer/rear usable widths 1.22/1.34/1.09 m. Savi reports fresh/live isolation, 46-leg continuous route 56.13 s, 22 collision probes, floor seam and static sightline checks passed. No actual AI, crouch, mobile, objective or chase validation. Evidence: [rooms](https://www.spawn.co/cdn/value.f3eacee973dad2b77dbbdbc0e5db2eac4fe37f63d4738e5062240805f63f5655.jpg), [plans](https://www.spawn.co/cdn/value.fb67a69ae03e5234dcbe3a313d146b4cb01070a73acb69260771c2ac3a7c95b7.jpg), [comparison](https://www.spawn.co/cdn/value.a7ec1d07a45e757ccc297309400a2e19b1de36f1653c926019294d3ff96477a2.jpg). Evidence supplied by Savi; ChatGPT has not independently playtested. Build 151 is accepted furnished baseline. HANDOFF-011 doors/glass discussion only, not authorized. No new Spawn work or publishing.
+
+## ACTIVE — HANDOFF-011: doors, glass and basic interactions
+Owner approved 2027-01-01. Explicit Spawn invocation required. Start and rollback Build 151 (53570e502386), space 12; verify and preserve earlier checkpoints. Issue #14 stays open.
+- Archive: solid ordinary office door; NE servers: solid industrial door; SE security: solid reinforced entrance door. All three unlocked for this test. NW prison entrance stays permanently open, cell fronts unchanged.
+- Booth: transparent fixed window glass and sliding glass entry door, preserving screen/back-of-seat visibility. Final escape: closed static nonfunctional door at existing exit marker, no transition or exterior access.
+- E toggles nearby reachable entrance doors, with reasonable distance and line of sight; choose and report test distance. Smooth motion, correct collision throughout movement, no clipping/pushing/trapping player; safely refuse or defer obstructed closing. Prevent repeated-input desync and through-wall activation. No locks, keys, audio, HUD beyond minimal interaction cue if necessary, NPCs, objectives or publishing.
+- Preserve layout, furniture, spawn, controller, lighting and isolation. Dimensions are provisional for later gameplay; do not resize in this handoff without reporting and obtaining approval. Choose swing directions and sliding track to preserve routes; if blocked, propose local alternative. Keep existing openings and booth retreat.
+- QA: fresh and separate live entry, B/P legacy isolation and E only intended interaction; test both sides, range/occlusion, repeated toggles, moving/closed/open collision, obstructed closing, jambs, all routes, booth sightlines and exit containment. Measure open usable widths, report failures and limitations. Record start/result/rollback, screenshots of closed/open doors, booth glass and overhead; stop for owner review. No additional furnishing or next handoff.
+- Read [VR-013](https://github.com/hhaitam95/swarm-it/blob/main/docs/VISUAL_REFERENCES.md#vr-013--doors-and-glass) and [SVG](https://github.com/hhaitam95/swarm-it/blob/main/docs/visual-references/doors-glass.svg). Concept only, not measured plan. Future card lock, sound/detection and muffled booth audio deferred.
