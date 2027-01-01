@@ -1,8 +1,8 @@
 # Visual reference board — SWARM IT!
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
-## Current development priority: E03-A (workstation foundation)
-Build 205 connected map baseline, VR-017 current evidence; VR-016 historical chase concept. HANDOFF-013 only.
+## Current development priority: E03-B discussion only
+Build 211 accepted; no active implementation.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -295,3 +295,9 @@ Current Savi-reported [eight-frame contact sheet](https://www.spawn.co/cdn/value
 Original conceptual sketch for 013 only, no new environment or UI artwork. [SVG](visual-references/workstation-flow.svg).
 
 ![Workstation loop](visual-references/workstation-flow.svg)
+
+## VR-019 — Build 211 evidence
+## Build 211 — accepted 2027-01-01
+Haitam approved HANDOFF-013 and all five manual QA checks. Preserve Spawn saves 211 (b75ed7fb8ed6), 206 (1e1fa5a74b2c), 205 (bbaf582676a3), 191 (f94439caf3a0), 186 (f39677695283). 206 added E sit/stand and T typing with local AWAY/SEATED_IDLE/WORKING states. 207 added five animated coworkers and streamer scenery; 209–210 added monitoring and repair rooms with two sliders; 211 added symmetric six tanks. Owner checked focus recovery, characters, rooms, tanks and finale reset. Savi reported four workstation transitions and six staged room movement checks on 211; no fresh full regression or timing. Historical 206 synthetic mouse failure and untested focus loss remain recorded; owner manual QA passed on 211. No patrol, detection or chase. Performance and mobile untested. No restore or publishing. HANDOFF-014 discussion only.
+
+[206 workstation](https://www.spawn.co/cdn/value.508608dcc8c95402387550d791693b287724af349f280992cba51e407ae2f320.jpg) · [211 six views](https://www.spawn.co/cdn/value.ce3e23cd6304430b5e2a99afb85c9652d87f555eb405be7983d5269ba84e7def.jpg). Savi supplied; not independently verified.
