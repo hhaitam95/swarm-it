@@ -1,6 +1,6 @@
 # Playtesting and implementation reports
 ## Development acceptance workflow
-A ticket is **not done** merely because Sivi says implemented. Haitam manually checks requirements in the playable Spawn version. Report *untested* rather than guessing. Maintain the last known-good Spawn save for rollback. Failed validation returns to the same issue as Needs fixes.
+A ticket is **not done** merely because Savi says implemented. Haitam manually checks requirements in the playable Spawn version. Report *untested* rather than guessing. Maintain the last known-good Spawn save for rollback. Failed validation returns to the same issue as Needs fixes.
 
 ### Minimum focused regression
 - Player movement, camera, sprint, crouch, interaction and collision.
@@ -19,7 +19,7 @@ A ticket is **not done** merely because Sivi says implemented. Haitam manually c
 - Did jokes help rather than undercut tension?
 - Record timed runs and catches. Target ~10–15 min successful first run, *not guaranteed*.
 
-## Sivi implementation report template
+## Savi implementation report template
 ```md
 Issue: #...
 Starting Spawn version:
@@ -30,7 +30,7 @@ Status: Implemented / Partial / Blocked
 Changes implemented:
 Technical decisions and constraints:
 Acceptance criteria: pass / fail / untested, with evidence:
-Tests Sivi performed:
+Tests Savi performed:
 Known issues, limitations, possible regressions:
 Manual playtest steps for Haitam:
 Recommended next action:
@@ -59,7 +59,7 @@ Approval: Yes / No
 - [ ] ...
 ### Manual test steps
 ### Starting version and rollback expectations
-### Sivi's implementation report (after build)
+### Savi's implementation report (after build)
 ### Haitam's approval
 ```
 
