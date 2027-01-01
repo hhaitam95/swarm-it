@@ -109,3 +109,5 @@ NORTH
 SOUTH / WORKER AISLE
 ```
 Visual inspiration shown in chat: rear-view dual-monitor gaming setup and industrial observation booth with viewing window. Exact search images not accessible for repository linking; descriptions only, no external assets copied. Original Build 132 booth is a historical visual reference, not approved art.
+
+Owner refinement: prefer LIVE over ON AIR for future streaming signage; defer to art phase. HANDOFF-007 tests booth geometry only.
