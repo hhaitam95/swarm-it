@@ -1,8 +1,8 @@
 # Visual reference board — SWARM IT!
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
-## Current development priority: E02 (office blockout)
-Build 171 candidate; VR-014 current evidence supersedes older room and door plans. HANDOFF-011-R approved.
+## Current development priority: E05-A (Level 2 map-only)
+Build 186 office candidate; VR-015 latest reported office evidence, VR-016 active chase sandbox concept. HANDOFF-012 only.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -274,3 +274,16 @@ Candidate only; original 011 delivery 163 (285b886458b5) superseded by direct ow
 - Current evidence: [six views](https://www.spawn.co/cdn/value.8d474c5f47a37d6ea960a345cc2ac1ea80770778360ed556e93af0ded5840be2.jpg), [north-up plan](https://www.spawn.co/cdn/value.cc0a7c648acd87d231892474a531adede998d6846672871d003d6af14ba3506d.jpeg). Historical 163 [doors](https://www.spawn.co/cdn/value.5481ad8ea2ed6d7c20191b45ff4d09c1345da13852f103fab8c920b716027e4c.jpg), [glass](https://www.spawn.co/cdn/value.e1f2bb50892950fdaf6260426df46c32d14b6c3cb8ee34961705dd3e01c6bbc3.jpg), [swings](https://www.spawn.co/cdn/value.a3360dc3bcced785c613cd9b4539a8ab5271a000df0442f927d06fd7593733ac.jpg). Earlier overhead not current.
 
 Use current overhead above rather than VR-013 conceptual SVG or 163 plan. No new measured drawing inferred from screenshots.
+
+## VR-015 — Office Build 186 candidate (Savi evidence)
+## Office checkpoint update — Builds 174 and 186 (Savi-reported; owner final acceptance pending)
+HANDOFF-011-R was implemented after 171: 172 (7eec121d0123) restored archive flooring, 173 (a3a630facc1d) enclosed corner-room tops and 174 (7a70a2c24492) enclosed the booth top at Haitam's request. Savi reported 130/130 door, 54/54 movement-leg and 22/22 collision checks plus stamina/log/exit/legacy isolation passing on 174; not independently playtested by ChatGPT.
+Subsequent directly requested furnishing passes 175–186 are already implemented; do not repeat them. Current working candidate **186 (f39677695283)** has six dressed worker cubicles, booth equipment, archive/library, server racks with USB placeholder, four prison cells including open log station, enlarged security/exit area, plant/detail variation, five unlocked E doors and existing movement (jog 3.75, sprint 5.4, walk 2.15, crouch 1.35 m/s). Prison depth expanded to 4.93 m in 181; security 6.78 × 4.04 m in 185. 186 has focused QA only, not a repeat of full 174 matrix. No implemented boss, stealth, required objective chain, working exit or finale. [174 floor](https://www.spawn.co/cdn/value.d839e68e4f0b5ef9e2254bedf1d65bd49f2d04dc7c5f8e49fcc262455017dc1a.jpg) · [174 ceiling](https://www.spawn.co/cdn/value.18ec3f430c2850532c6bd5ff75259a4757c51b733949e9f2d7a244c69e4a55a6.jpg) · [186 views](https://www.spawn.co/cdn/value.14ea3d81037a460ea245c0f576b5e9e8f6bda91eb191eeca20db476a88be7941.jpg).
+Owner direction: basic office layout is suitable for now; finish physical Level 2 sandbox next, before implementing the core game mechanics. Preserve 186 and 174. This does not close #14 or imply formal acceptance of 186 or full regression. Prior HANDOFF-011-R superseded; no recurring instructions.
+
+## VR-016 — Level 2 chase sandbox
+Original schematic for HANDOFF-012, not a measured floor plan or final art. Seven connected beats, arrows are a continuous run, amber objects are future interactions. Maintain a clear path, suitable sprint turning and future scuttle footprint; adapt dimensions after playtest. No external image files copied. VR-003 is still mood inspiration only.
+
+![Level 2 route concept](visual-references/level-2-chase-route.svg)
+
+[Open SVG](visual-references/level-2-chase-route.svg) · [Active scope #7](https://github.com/hhaitam95/swarm-it/issues/7).
