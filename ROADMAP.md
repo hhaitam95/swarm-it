@@ -14,17 +14,20 @@ All milestones are **planned internal labels**, not evidence that corresponding 
 | E08 / v0.8 | Comedy, environmental narrative, optional Easter eggs | Jokes improve game; tension still works |
 | E09 / v0.9–1.0 | Regression, external playtesting, optimization, publish | Release checklist complete and user-approved |
 
-## Current execution order — Build 186 (owner-directed map-first revision)
-1. Office map, doors, archive floor correction and primitive furnishing studies already implemented (Build 186 candidate; #14 remains open).
-2. **HANDOFF-012 / E05-A — isolated Level 2 chase route sandbox (#7)**: geometry only, after focused office regression. Owner plays both map prototypes before gameplay work.
-3. Player workstation, sitting and pretending to work.
-4. AI workers and prisoners.
-5. Boss character and streaming behaviour.
-6. Patrol, detection, hiding and capture (Level 1).
-7. Main objectives and office escape progression.
-8. E05-B: connect the maps, implement scuttle chase, quick obstacles, master server USB and ending in separately approved passes.
-9. Balance, polish, external playtesting and release.
-The E05-A map-only exception is now earlier in execution order; E05-B mechanics remain blocked on Level 1 gameplay gates. Later steps require separate approval. Aim around ten minutes for first successful complete run, not a timer. Level 2 chase 60–120 seconds is provisional, not a required walking time.
+## Current execution order — Build 205
+**Map prototype milestone complete for progression:** Level 1 and Level 2 connected, owner accepted initial maps as working prototypes. Preserve 205 (bbaf582676a3), isolated 191 (f94439caf3a0), office 186 (f39677695283). #7/#14 remain open; full regression and actual gameplay not signed off. No further map dressing unless scoped gameplay need.
+
+1. **HANDOFF-013 / E03-A (#4) — player workstation: sit/stand, simple typing, working state.**
+2. Proposed 014: boss character, streaming/idle behaviour.
+3. Proposed 015: inspections and patrol.
+4. Proposed 016: detection, suspicion and hiding.
+5. Proposed 017: pursuit, capture and forced return.
+6. Proposed 018: AI coworkers and prisoners (existing lab workers are scenery).
+7. Proposed 019: Level 1 objective chain and escape progression.
+8. Proposed 020: Level 2 scuttle pursuit; 021: obstacle balance, actual USB shutdown and ending.
+9. Proposed 022: complete gameplay testing/balance; then polish, external playtesting and release.
+Only 013 is prepared for invocation. Numbers and grouping thereafter are provisional, each requires separate approval. E05-A completed ahead of Level 1 core; existing connection, carts, gate and cinematic are prototype experiments, not actual progression. Aim around ten minutes for first successful complete run, chase 60–120 s provisional.
+
 
 ## Decision rules
 1. Smallest useful ticket first; avoid building multiple epic phases simultaneously.
