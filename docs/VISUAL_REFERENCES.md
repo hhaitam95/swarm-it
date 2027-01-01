@@ -14,7 +14,7 @@ Build 139's standalone white floor and empty four-wall shell are accepted. Next:
 These are newly sourced examples of the previously discussed visual direction, not claimed to be the exact images previously shown in chat. No external image files are uploaded to the repository. Links may change and access by Savi has not yet been tested.
 
 ## VR-004 — Office layout concept A (original schematic, 2027-01-01)
-**Status: provisional design approved for in-game testing only; not final.** HANDOFF-005 / Issue #14 authorizes only geometry massing after explicit invocation. Preserve Build 139 as rollback. This is a conceptual arrangement inside the existing 18 × 18 m shell; not a measured floor plan or final geometry.
+**Status: implemented in Build 140, awaiting owner QA; not final.** Preserve Build 139 as rollback. This is a conceptual arrangement inside the existing 18 × 18 m shell; not a measured floor plan or final geometry.
 
 ```text
                NORTH / BOSS END
@@ -40,6 +40,10 @@ These are newly sourced examples of the previously discussed visual direction, n
 - Boss station at far end creates a visible landmark; player begins at the opposite end. Storage on left and terminal/exit on right encourage crossing the room. Future card near the boss desk is a hypothesis, not a placed object.
 - Sizes provisional: preserve the 18 × 18 m shell; aim for roughly 1.5–2 m clear main routes when placing blocks, adjust after first-person playtest. Exit is a future marker only, not a hole in the perimeter wall. Do not add rooms, furnishings, gameplay, NPCs, art, or doors now.
 - Owner requested seeing the layout in game before approving it. #14 tests two workstation boxes, four solid pod-size masses and nonblocking zone markers together so the circulation can actually be assessed. No detailed cubicles or gameplay. Dimensions and placements are provisional; #3 broader layout stays pending.
+
+### VR-004A — Actual Build 140 massing (Savi report)
+- [First-person screenshot](https://www.spawn.co/cdn/value.ed3906665aa1ef9d92e6fc941e20446ccb951c91425c74829aa9247fbc1f0e49.jpg) · [North-up overhead screenshot](https://www.spawn.co/cdn/value.029c06ebf1677db2019b01530305a456114a9f2bd2748fd52d303154b8a0ab86.jpg) (test camera only).
+- As built: stations x=0, z=±6.5; pod centers x=±3.6, z=±2.35 (0.25 m outward from proposal); pods 3.2 × 2.6 × 1.5 m. Clear/usable center 4/3.5 m, sides 3.8/3.3 m, cross 2.1/1.6 m. [Full reported dimensions and QA](https://github.com/hhaitam95/swarm-it/issues/14). Screenshots supplied by Savi; not independently verified. Not approved final map or art.
 
 ## Reference concepts to develop later (descriptive, not sourced images)
 - Streaming station: dual monitors, boom mic, PC, chair, warm/red accent, burger wrappers and clutter; readable boss silhouette.
