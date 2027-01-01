@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Arial,sans-serif">
+<title>SWARM IT! Level 2 — conceptual chase route</title><desc>Seven connected encounter zones. Topological layout, not to scale. Static placeholders beside a clear route.</desc>
+<rect width="1000" height="640" rx="18" fill="#111923"/>
+<text x="34" y="40" font-size="25" font-weight="bold" fill="#f3f5f7">LEVEL 2 / DATA CENTER</text><text x="34" y="64" font-size="14" fill="#a5b6c4">Conceptual route • geometry-only sandbox • not to scale</text>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3L0 6Z" fill="#5ad6aa"/></marker></defs>
+<path d="M95 164 H855 V318 H145 V488 H850" fill="none" stroke="#64748b" stroke-width="92" stroke-linecap="square" stroke-linejoin="round"/>
+<path d="M95 164 H855 V318 H145 V488 H850" fill="none" stroke="#263746" stroke-width="86" stroke-linecap="square" stroke-linejoin="round"/>
+<rect x="540" y="433" width="230" height="110" rx="7" fill="#263746" stroke="#64748b" stroke-width="3"/>
+<path d="M96 164H252 M280 164H480 M510 164H820 M855 183V295 M818 318H620 M590 318H360 M330 318H162 M145 343V465 M172 488H400 M425 488H620 M655 488H842" fill="none" stroke="#5ad6aa" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#arrow)"/>
+<g fill="#697c8a" stroke="#a9bac5" stroke-width="1">
+<rect x="276" y="126" width="70" height="22" rx="2"/><rect x="358" y="126" width="70" height="22" rx="2"/><rect x="440" y="126" width="70" height="22" rx="2"/>
+<rect x="276" y="180" width="70" height="23" rx="2"/><rect x="358" y="180" width="70" height="23" rx="2"/><rect x="440" y="180" width="70" height="23" rx="2"/>
+<rect x="650" y="282" width="37" height="19" rx="2"/><rect x="597" y="335" width="40" height="20" rx="2"/><rect x="522" y="282" width="34" height="18" rx="2"/>
+<rect x="560" y="442" width="52" height="23" rx="2"/><rect x="625" y="442" width="52" height="23" rx="2"/><rect x="690" y="442" width="52" height="23" rx="2"/>
+</g>
+<g fill="#edb65f" stroke="#ffd48c" stroke-width="1"><rect x="526" y="181" width="37" height="20" rx="3"/><rect x="771" y="126" width="12" height="19"/><rect x="771" y="183" width="12" height="19"/><rect x="310" y="283" width="12" height="18"/><rect x="310" y="335" width="12" height="19"/><rect x="654" y="507" width="45" height="24" rx="3"/></g>
+<circle cx="95" cy="164" r="13" fill="#58d5aa"/><circle cx="850" cy="488" r="13" fill="#58d5aa"/>
+<g fill="#f5f7fa" font-size="15" font-weight="bold" text-anchor="middle">
+<text x="140" y="106">1 · Entry / alarm</text><text x="411" y="106">2 · Rack aisle / cart</text><text x="770" y="106">3 · Shutter / turn</text>
+<text x="612" y="261">4 · Maintenance / dodge</text><text x="310" y="261">5 · Heavy shutter</text>
+<text x="650" y="422">6 · Master server / USB</text><text x="865" y="565">7 · Exit</text></g>
+<g fill="#a8bbc9" font-size="13"><text x="35" y="565">Green dashed arrows: intended continuous run</text><rect x="35" y="581" width="16" height="12" rx="2" fill="#edb65f"/><text x="59" y="592">Future interaction marker (not functional)</text><text x="35" y="616">All passages remain open; shutters are frames/markers unless safe crouch clearance is supported.</text></g></svg>
