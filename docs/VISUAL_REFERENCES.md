@@ -1,8 +1,8 @@
 # Visual reference board — SWARM IT!
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
-## Current development priority: HANDOFF-016 draft only
-Build 223 accepted; see VR-022 for evidence and VR-023 for proposed Level 2 gameplay. No new implementation authorized.
+## Current development priority: HANDOFF-016 approved / awaiting explicit invocation
+Build 223 accepted; see VR-022 for evidence and VR-023 for approved Level 2 gameplay. No implementation reported.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -325,7 +325,7 @@ Haitam approved all five manual QA checks. Current accepted Spawn save 219 (1941
 Owner accepted all six manual QA checks 2027-01-01. [Savi's stage QA contact sheet](https://www.spawn.co/cdn/value.f9d8443f809168da699dee12421f67f40d879c3cfc3dfa3faefc845a98f5383d.jpg): row 1 desk and shelf, row 2 prisoner and backup, row 3 guard console and crossing. Positioned cameras and injected USB for C screenshot, not a continuous recording; independent controlled full office routes reported separately. No new game visuals here. See PROJECT_STATUS and #6.
 
 ## VR-023 — Proposed Level 2 chase and ending beats
-**Draft for review only.** Reuse [VR-016 route SVG](visual-references/level-2-chase-route.svg) and [VR-017 existing map evidence](#vr-017--build-205-connected-map-study). Existing route preserved; earlier sketch is not an exact measurement. See [draft #7](https://github.com/hhaitam95/swarm-it/issues/7).
+**Owner-approved scope reference (2027-01-01); not independently verified gameplay.** Reuse [VR-016 route SVG](visual-references/level-2-chase-route.svg) and [VR-017 existing map evidence](#vr-017--build-205-connected-map-study). Existing route preserved; earlier sketch is not an exact measurement. See [approved #7](https://github.com/hhaitam95/swarm-it/issues/7).
 
 | Existing beat | Temporary gameplay visual/readability |
 |---|---|
@@ -335,4 +335,4 @@ Owner accepted all six manual QA checks 2027-01-01. [Savi's stage QA contact she
 | Master | Existing gate delays boss; reachable console shows USB override progress; ADMIN ACCESS REVOKED and worker indicators on completion, chase stops. |
 | Exit | Actual physical crossing after shutdown; YOU ARE FREE and explicit Replay. On capture: Retry Level 2 from Intake with USB retained, separate Start Over. |
 
-The intended movement is frantic scuttle bursts with readable recovery, not permanently faster-than-player sprint; use original rig/primitive motions and simple temporary cues. No third-party character or animation copy. No new visual asset work before approval; earlier route diagram is sufficient for topology. 017 handles atmosphere/polish.
+The intended movement is frantic scuttle bursts with readable recovery, not permanently faster-than-player sprint; use original rig/primitive motions and simple temporary cues. No third-party character or animation copy. No final visual asset pass in this handoff; earlier route diagram is sufficient for topology. 017 handles atmosphere/polish.
