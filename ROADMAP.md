@@ -9,32 +9,35 @@ All milestones are **planned internal labels**, not evidence that corresponding 
 | E03 / v0.3 | Workstation + boss patrol/vision + hide/capture loop | Loop playable, fair and promising **without artwork** |
 | E04 / v0.4 | Office item chain, security, exit, limited randomization | Repeatable, completable Level 1; randomized scenarios valid |
 | E05 / v0.5 | Server greybox, chase, obstacles and ending | Complete two-level run |
-| E06 / v0.6 | Greybox vertical slice playtest, balance and gameplay lock | Complete game fun, stable and 10–15m target tested |
+| E06 / v0.6 | Greybox vertical slice playtest, balance and gameplay lock | Complete game fun, stable and revised short-run target tested |
 | E07 / v0.7 | Art/animation/audio | Visual/audio polish without regression; rights checked |
 | E08 / v0.8 | Comedy, environmental narrative, optional Easter eggs | Jokes improve game; tension still works |
 | E09 / v0.9–1.0 | Regression, external playtesting, optimization, publish | Release checklist complete and user-approved |
 
 ## Current execution order — Build 211
 ## Build 211 — accepted 2027-01-01
-Haitam approved HANDOFF-013 and all five manual QA checks. Preserve Spawn saves 211 (b75ed7fb8ed6), 206 (1e1fa5a74b2c), 205 (bbaf582676a3), 191 (f94439caf3a0), 186 (f39677695283). 206 added E sit/stand and T typing with local AWAY/SEATED_IDLE/WORKING states. 207 added five animated coworkers and streamer scenery; 209–210 added monitoring and repair rooms with two sliders; 211 added symmetric six tanks. Owner checked focus recovery, characters, rooms, tanks and finale reset. Savi reported four workstation transitions and six staged room movement checks on 211; no fresh full regression or timing. Historical 206 synthetic mouse failure and untested focus loss remain recorded; owner manual QA passed on 211. No patrol, detection or chase. Performance and mobile untested. No restore or publishing. HANDOFF-014 discussion only.
+Haitam approved HANDOFF-013 and all five manual QA checks. Preserve Spawn saves 211 (b75ed7fb8ed6), 206 (1e1fa5a74b2c), 205 (bbaf582676a3), 191 (f94439caf3a0), 186 (f39677695283). 206 added E sit/stand and T typing with local AWAY/SEATED_IDLE/WORKING states. 207 added five animated coworkers and streamer scenery; 209–210 added monitoring and repair rooms with two sliders; 211 added symmetric six tanks. Owner checked focus recovery, characters, rooms, tanks and finale reset. Savi reported four workstation transitions and six staged room movement checks on 211; no fresh full regression or timing. Historical 206 synthetic mouse failure and untested focus loss remain recorded; owner manual QA passed on 211. No patrol, detection or chase. Performance and mobile untested. No restore or publishing. HANDOFF-014 approved; ready for explicit invocation.
 
 
 **Map prototype milestone complete for progression:** Level 1 and Level 2 connected, owner accepted initial maps as working prototypes. Preserve 205 (bbaf582676a3), isolated 191 (f94439caf3a0), office 186 (f39677695283). #7/#14 remain open; full regression and actual gameplay not signed off. No further map dressing unless scoped gameplay need.
 
 1. **COMPLETE — HANDOFF-013 / E03-A (#4), Build 211.**
-2. Proposed 014: reuse existing streamer; seated streaming behavior and distraction cues. Discussion only.
-3. Proposed 015: inspections and patrol.
-4. Proposed 016: detection, suspicion and hiding.
-5. Proposed 017: pursuit, capture and forced return.
-6. Proposed 018: AI coworkers and prisoners (existing lab workers are scenery).
-7. Proposed 019: Level 1 objective chain and escape progression.
-8. Proposed 020: Level 2 scuttle pursuit; 021: obstacle balance, actual USB shutdown and ending.
-9. Proposed 022: complete gameplay testing/balance; then polish, external playtesting and release.
-Only 013 is prepared for invocation. Numbers and grouping thereafter are provisional, each requires separate approval. E05-A completed ahead of Level 1 core; existing connection, carts, gate and cinematic are prototype experiments, not actual progression. Aim around ten minutes for first successful complete run, chase 60–120 s provisional.
 
+## Accelerated weekend roadmap — approved 2027-01-01
+Target: a short complete playable release candidate by Sunday 3 January 2027 (Budapest time), not a guaranteed deadline. Larger self-contained packages replace the former micro-handoffs. Savi implements internal stages/checkpoints within one approved package, reports once and stops for owner QA. Future packages are planned, not implementation authorization; Haitam explicitly invokes each in order.
+
+| Target | Package | Deliverable / gate | Status |
+|---|---|---|---|
+| Fri Jan 1 | **014 / E03-B–E03-E [#5](https://github.com/hhaitam95/swarm-it/issues/5)** | Complete Level 1 streamer/inspection/patrol, perception, hiding, pursuit/capture/recovery. Internal A–D checkpoints. | READY, awaiting explicit Spawn invocation |
+| Fri Jan 1 | 015 / E04 [#6](https://github.com/hhaitam95/swarm-it/issues/6) | Full office objective chain: archive card → server USB → security/exit, clear feedback, fair capture progress, limited valid replay variation; optional prison reveal. | Planned |
+| Sat Jan 2 | 016 / E05 [#7](https://github.com/hhaitam95/swarm-it/issues/7) | Actual Level 2 quadrupedal chase, stamina/obstacles, master USB shutdown and ending, retry/recovery; complete two-level playable run. | Planned |
+| Sat Jan 2 | 017 / E06–E08 | Pacing, essential readable character/lighting/audio/UI, narrative/comedy; no excessive art scope; rights review. | Planned |
+| Sun Jan 3 | 018 / E09 | End-to-end QA, external fresh-player feedback if possible, performance/bug fixes, release candidate. | Planned |
+
+Prioritize fun and functional completeness over decoration; drop optional polish before correctness. Target ~6–8 min first successful run, ~10 min upper planning target including ~60–120s chase; measure real first-time and repeat runs. Earlier 10–15 minute target is historical, not a required timer. No publishing without explicit owner approval and rights/platform checklist. Keep prototype maps; only scoped measured gameplay corrections. Record known-good checkpoints per stage and preserve 211/206/205/191/186. If a core gate fails, fix before progressing or adjust the weekend target.
 
 ## Decision rules
-1. Smallest useful ticket first; avoid building multiple epic phases simultaneously.
+1. One approved gameplay package at a time; internal stages and tested checkpoints replace micro-approval turns. Do not mix future packages.
 2. Work only on an approved issue; do not treat epics as instructions to implement everything.
 3. Savi records pre/post Spawn save version and recovery path before/after each ticket.
 4. If a ticket fails acceptance, resolve regressions before new work.
