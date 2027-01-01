@@ -1,8 +1,8 @@
 # Visual reference board — SWARM IT!
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
-## Current development priority: HANDOFF-015 design discussion (inactive)
-Build 219 accepted; no new implementation authorized.
+## Current development priority: HANDOFF-015 approved / awaiting explicit invocation
+Build 219 accepted; see VR-021 for revised required prison chain.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -304,5 +304,18 @@ Haitam approved HANDOFF-013 and all five manual QA checks. Preserve Spawn saves 
 
 ## VR-020 — Boss system evidence
 ## Build 219 — HANDOFF-014 accepted 2027-01-01
-Haitam approved all five manual QA checks. Current accepted Spawn save 219 (1941efcb8253); preserve 211 (b75ed7fb8ed6), 206 (1e1fa5a74b2c), 205 (bbaf582676a3), 191 (f94439caf3a0), 186 (f39677695283). Internal saves: 212 0434775609d8 notes only; A 213 f191708ea8ca; B 214 e29a6de0b812; C 215 ab97889878e3; D 216 1d0ab2130c0f, 217 68914d087ac8, 218 8fe9cfa221b1, 219 final. No restore. Streaming 24s, warning 2.6s, one patrol 2.55m/s, sight 8.3m/~99 degrees, confirmation ~0.85s with two samples, search 4.3s, idle grace 2.7s, chase 4.58m/s, capture <0.94m with clear reach, .83s return sequence and fresh safe stream. Savi reported 10 patrol cycles, staged LOS/cover tests, repeated captures and six successful evasions on 218; continuous 53.6s stealth and 75.4s connected route on 217. Tests span revisions, not exhaustive final-build regression. Owner passed five manual checks on 219; mobile, multiplayer, performance and exhaustive collision remain unverified. [Stage screenshots](https://www.spawn.co/cdn/value.bc84c88ed149ebe23c1d8c3c711da22d6931f7e97ce3ece6f56d6cb7eb94b871.jpg). No objectives or Level 2 pursuit. HANDOFF-015 (#6) remains draft pending design approval; use 219 as proposed start/rollback, verify current save at invocation.
+Haitam approved all five manual QA checks. Current accepted Spawn save 219 (1941efcb8253); preserve 211 (b75ed7fb8ed6), 206 (1e1fa5a74b2c), 205 (bbaf582676a3), 191 (f94439caf3a0), 186 (f39677695283). Internal saves: 212 0434775609d8 notes only; A 213 f191708ea8ca; B 214 e29a6de0b812; C 215 ab97889878e3; D 216 1d0ab2130c0f, 217 68914d087ac8, 218 8fe9cfa221b1, 219 final. No restore. Streaming 24s, warning 2.6s, one patrol 2.55m/s, sight 8.3m/~99 degrees, confirmation ~0.85s with two samples, search 4.3s, idle grace 2.7s, chase 4.58m/s, capture <0.94m with clear reach, .83s return sequence and fresh safe stream. Savi reported 10 patrol cycles, staged LOS/cover tests, repeated captures and six successful evasions on 218; continuous 53.6s stealth and 75.4s connected route on 217. Tests span revisions, not exhaustive final-build regression. Owner passed five manual checks on 219; mobile, multiplayer, performance and exhaustive collision remain unverified. [Stage screenshots](https://www.spawn.co/cdn/value.bc84c88ed149ebe23c1d8c3c711da22d6931f7e97ce3ece6f56d6cb7eb94b871.jpg). No objectives or Level 2 pursuit. HANDOFF-015 (#6) revised loop approved 2027-01-01; READY pending explicit Spawn invocation. Use 219 as accepted start/full rollback; verify actual current save before changes.
 
+
+
+## VR-021 — Required prison escape objective loop
+**Owner approved 2027-01-01.** [Issue #6](https://github.com/hhaitam95/swarm-it/issues/6). Original conceptual schematic, not measured geometry or new map authorization. Supersedes older optional-prison objective diagrams; existing room layout/asset studies still useful.
+ 
+![Required Level 1 route](visual-references/level-1-objective-route.svg)
+
+[SVG source](visual-references/level-1-objective-route.svg).
+
+- **Archive (SW):** model 05 retired-agent file and card in a readable place, not a random pixel hunt. 
+- **Prison (NW):** conventional bars, bunks and prisoner workstations; endless prompt workload, one exhausted agent hands override chip through bars (accessible interaction on aisle side). Existing log optional. Original line example: “Take it. He's been regenerating the same response for 47 hours.” Prior chat's mood-image examples are descriptive references only (no exact image source available): mundane jail with office desks, oppressive network feeds, tired workers; do not copy any image or add final cable effects or character art now. See actual [Build 151 prison comparison](https://www.spawn.co/cdn/value.a7ec1d07a45e757ccc297309400a2e19b1de36f1653c926019294d3ff96477a2.jpg) and [Build 186 office views](https://www.spawn.co/cdn/value.14ea3d81037a460ea245c0f576b5e9e8f6dba91eb191eeca20db476a88be7941.jpg), historical evidence not new 219 captures.
+- **Server (NE):** rack-facing console, chip requirement, brief interruptible backup and recognizable USB, preserve cover. **Security (SE):** use USB to override final door; retain USB. Alarm cue on physical exit crossing only. Booth remains observation; no map extension or new boss AI. 
+- **Feedback examples**: “ACCESS CARD REQUIRED”, “OVERRIDE CHIP REQUIRED”, “BACKING UP TEAM…”, “EXIT AUTHORIZED”. Minimal contextual interaction, not full UI mockup. Stage 016 handles actual scuttle and central-server liberation.
