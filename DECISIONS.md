@@ -3,8 +3,8 @@
 
 | Decision | Rationale | Status |
 |---|---|---|
-| Spawn.co is the source of truth for playable builds | Sivi implements and stores versioned saves there | Approved |
-| Public GitHub is the planning hub | Sivi can read public GitHub on demand; ChatGPT can write planning | Approved |
+| Spawn.co is the source of truth for playable builds | Savi implements and stores versioned saves there | Approved |
+| Public GitHub is the planning hub | Savi can read public GitHub on demand; ChatGPT can write planning | Approved |
 | One approved issue at a time | Prevents uncontrolled changes and QA overload | Approved |
 | Haitam owns creative approval and playtesting | Neither assistant should claim unobserved gameplay quality | Approved |
 | Greybox before detailed art | Validate loop, route, tension and balance first | Approved |
