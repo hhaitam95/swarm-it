@@ -1,10 +1,10 @@
 # Project Status
 **Updated:** 2027-01-01  
-**Planning stage:** E02-A — empty office shell; clean restart accepted.  
+**Planning stage:** E02-A — empty office shell implemented; awaiting owner QA.  
 **Playable-game stage:** New standalone white sandbox in the same Spawn 7 project; old experiments inactive and preserved per Savi.  
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 138 (`2f3fc089ef57`), standalone space 12. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
-**Current ticket:** [Issue #13](https://github.com/hhaitam95/swarm-it/issues/13) — four perimeter walls, awaiting explicit instruction to Savi. #12 accepted; #2 on hold; #3 remains backlog.  
-**Next gate:** Savi implements only #13 after Haitam explicitly invokes her; then owner checks four walls, collisions, and fresh/live entry isolation.
+**Current ticket:** [Issue #13](https://github.com/hhaitam95/swarm-it/issues/13) — implemented in Save 139 (`a8df21d7da5a`); awaiting owner QA. #12 accepted; #2 on hold; #3 remains backlog.  
+**Next gate:** Haitam checks four walls, corners, legacy key isolation and fresh reload, then approves or requests a targeted fix.
 
 ## E00 assessment (Savi's reported evidence, not independently playtested by ChatGPT)
 - Desktop controller smoke checks passed: WASD, mouse look, Shift sprint and recovery, C/Ctrl crouch, hold E interaction, Q USB drop/recovery, desk collision, pursuit/capture, P pause, confirmed restart.
@@ -28,6 +28,13 @@
 - Savi reports 10 checks passed in two desktop sessions: direct entry, all WASD keys, mouse yaw/pitch, edge containment, identical fresh session spawn, no legacy P/E/B modes. Screenshot provided by Savi: [direct entry](https://www.spawn.co/cdn/value.3537e9ada9770c01ca17b3e03b6ced3ed3231783dfd3399a1ba4f0dcd2798eab.jpg). Haitam also supplied the screenshot in chat, showing a blank floor/view with Spawn rail.
 - Revised report: Save 137 FAILED on Haitam's live page; old whitebox office in space 7 overlapped new floor. Savi corrected Save 138 (2f3fc089ef57) using isolated space 12 and view following the floor's space. Savi reports live office disappeared and fresh entry, reported viewpoint, walking and B-key checks passed; no movement tuning. Earlier full movement/edge tests were on 137. [Corrected screenshot](https://www.spawn.co/cdn/value.3537e9ada9770c01ca17b3e03b6ced3ed3231783dfd3399a1ba4f0dcd2798eab.jpg). Haitam approved moving forward. No destructive restore tested; inspect intervening changes and use 136 (not 137) for pre-ticket rollback. Desktop only; no independent ChatGPT playtest.
 
+## Implementation evidence — HANDOFF-004 (Savi report, 2027-01-01)
+- **Implemented, pending owner QA; not accepted.** Start and rollback Save 138 (2f3fc089ef57); result Save 139 (a8df21d7da5a).
+- Four plain walls, 3 m high and 0.2 m thick, open above. Inner faces at ±9 m on unchanged 18 × 18 m floor. Existing 0.25 m inset stops movement at ±8.75 m without controller tuning. Old experiments inactive and preserved, no other features or publishing.
+- Savi reports 19 desktop checks passed (15 fresh isolated session, 4 live room): entry/spawn/eye height, geometry, look/WASD, all walls/corners (staged approaches), wall sliding and no escape. B/P/E did not revive legacy modes in either fresh session or live room as separate player. Existing creator page camera/floor/walls together in space 12.
+- Limitation: Savi did not provide inputs to or reload Haitam's own tab; owner verifies live view, collision and reload. ChatGPT has not independently playtested. Dimensions remain provisional.
+- [Actual entry screenshot](https://www.spawn.co/cdn/value.bde88e7f4a56f9d01e54e7942e4ec3ea4b020e724c7c94d4db2663d263f97155.jpg). Review intervening edits before reverting to 138; never restore failed 137. No rollback performed. No #3 work.
+
 ## Known issues and open risks
 - Fresh-start clarity: in one saved-state copy, Start Shift resumed round 12 at ~2:39; confirmed New Shift reset round 13 to 5:00 and removed USB. Not established for every fresh player. Track when working on shift reset; do not broaden controller bay ticket.
 - Fairness: inspection can trigger pursuit on desk-radius departure and some sprint alerts bypass sight checks, per inspection. Test cues and line-of-sight in E03; wall-grab not established.
@@ -40,12 +47,12 @@
 - ChatGPT maintains planning on GitHub based on relayed reports. Spawn remains the playable-game source of truth.
 
 ## Current handoff
-[SAVI_INBOX.md](SAVI_INBOX.md) is the single outbound instruction file. HANDOFF-004 supersedes HANDOFF-003. #12 accepted; #13 awaiting Haitam's explicit activation. Savi returns one text-file report; Haitam uploads it to ChatGPT.
+[SAVI_INBOX.md](SAVI_INBOX.md) is the single outbound instruction file. HANDOFF-004 supersedes HANDOFF-003. #12 accepted; #13 implemented; awaiting Haitam's manual QA and approval. Savi returns one text-file report; Haitam uploads it to ChatGPT.
 
 ## New direction — clean restart
 Preserve experimental saves and assets for reference, but do not build further on the old office/shift/chase or controller bay. New project/scene must launch directly into a blank white floor with basic first-person movement only. If safe separation is unsupported, report options without destructive changes. Add walls and layout one approved small step at a time; original GDD remains design intent, not an instruction to implement all mechanics.
 
 ## Next steps
-1. Issue #13: add only four plain perimeter walls around the existing 18 m floor, approximately 3 m tall; dimensions provisional. Preserve space 12 and Build 138 checkpoint.
-2. Review one screenshot, collision checks and live/fresh-entry isolation; Haitam approves or requests fixes.
-3. Plan the next small layout element after the shell is accepted. #3 broader office layout remains backlog, not authorized.
+1. Owner playtests Save 139: turn around, walk into corners, try B/P/E, reload and repeat; verify only the empty shell remains.
+2. Accept #13 or request targeted fixes. Preserve Save 138 as pre-ticket checkpoint.
+3. Plan the next small layout element only after approval. #3 broader office layout remains backlog, not authorized.
