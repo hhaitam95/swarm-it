@@ -22,6 +22,11 @@
 
 Do not implement every roadmap item, add unrelated content, claim unperformed tests, or declare an issue approved without Haitam's feedback.
 
+## Visual references
+- ChatGPT maintains [docs/VISUAL_REFERENCES.md](docs/VISUAL_REFERENCES.md) with relevant visual examples shown in project discussions, verifiable source links, desired visual details and design phase. Exact images that cannot be retrieved must be clearly labeled as descriptive or substitute references.
+- Savi reads only the reference entries relevant to the active approved task. References are inspiration, not implementation authorization or asset rights; do not copy existing game assets/levels or polish before approved gameplay gates.
+- Do not upload unauthorized images or third-party assets to this public repository.
+
 ## Ticket standards
 Each issue has: objective, current behavior (if established), scoped tasks, out-of-scope items, dependencies, acceptance criteria, playtest procedure, failure/rollback notes. Proposed numerical parameters are **hypotheses**, not tested settings. Prefer configurable timings and debug visibility where supported.
 
