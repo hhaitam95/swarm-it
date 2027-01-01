@@ -10,7 +10,7 @@ A first-person, single-player, 10–15-minute comedy-horror stealth escape. You 
 First person. Prototype responsive camera and walking, sprint, crouch, contextual interact, and readable feedback. Use primitive cubes/capsules until mechanics work. Avoid confusing inventory or extensive tutorials.
 
 ## Level 1 — Office (main loop)
-A compact office: player cubicle, worker cubicles/cover, boss streaming station, storage, security terminal, locked exit, and potentially a restricted **Deprecated Models Department** as environmental narrative. Sightlines, multiple short routes and hiding spots matter more than architectural realism.
+A compact office with the player as one ordinary worker among a bank of accessible worker cubicles (not a separate central workstation), a distinct boss streaming station, storage, security area, escape staging room/locked exit, and a restricted **Agent Prison / Deprecated Models Department** as optional environmental narrative. Rooms are distributed across the office: some near the boss, some elsewhere. Entering other cubicles provides future hiding opportunities; exploring one or two rooms enables objective collection, followed by security and escape. Sightlines, multiple short routes and hiding spots matter more than architectural realism. Concept B in [VR-005](docs/VISUAL_REFERENCES.md#vr-005--concept-b-worker-cubicle-office-restored-original-direction) is the owner-requested provisional greybox direction, not a validated final map.
 
 **Loop:** brief absurd computer assignment → listen/observe boss → leave workstation in distraction/patrol window → navigate, collect/progress → decide whether to hide, press on or return → avoid capture → repeat until exit unlocked.
 
