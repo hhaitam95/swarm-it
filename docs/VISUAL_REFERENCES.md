@@ -2,7 +2,7 @@
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
 ## Current development priority: E02 (office blockout)
-Build 139's standalone white floor and empty four-wall shell are accepted. Next: review the draft layout concept below. No new implementation until authorized; use primitive geometry only.
+Build 139's standalone white floor and empty four-wall shell are accepted. Next: first-person test of the draft layout concept below, after explicit HANDOFF-005 activation. Use primitive geometry only.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -14,7 +14,7 @@ Build 139's standalone white floor and empty four-wall shell are accepted. Next:
 These are newly sourced examples of the previously discussed visual direction, not claimed to be the exact images previously shown in chat. No external image files are uploaded to the repository. Links may change and access by Savi has not yet been tested.
 
 ## VR-004 — Office layout concept A (original schematic, 2027-01-01)
-**Status: draft for Haitam's review. Not authorized for construction.** Keep Build 139 unchanged until an explicit new handoff. This is a conceptual arrangement inside the existing 18 × 18 m shell; not a measured floor plan or final geometry.
+**Status: provisional design approved for in-game testing only; not final.** HANDOFF-005 / Issue #14 authorizes only geometry massing after explicit invocation. Preserve Build 139 as rollback. This is a conceptual arrangement inside the existing 18 × 18 m shell; not a measured floor plan or final geometry.
 
 ```text
                NORTH / BOSS END
@@ -39,7 +39,7 @@ These are newly sourced examples of the previously discussed visual direction, n
 - Central aisle is the direct, potentially exposed route; clear left and right perimeter aisles offer alternatives. Cross aisle lets players change routes. Cubicle pods are future cover, not solid sealed rooms; entrances and sightlines to be tested.
 - Boss station at far end creates a visible landmark; player begins at the opposite end. Storage on left and terminal/exit on right encourage crossing the room. Future card near the boss desk is a hypothesis, not a placed object.
 - Sizes provisional: preserve the 18 × 18 m shell; aim for roughly 1.5–2 m clear main routes when placing blocks, adjust after first-person playtest. Exit is a future marker only, not a hole in the perimeter wall. Do not add rooms, furnishings, gameplay, NPCs, art, or doors now.
-- After owner approves concept, next implementation should be only the two workstation position placeholders (simple blocks), then review scale and sightlines before adding cubicle pods. Keep Issue #3 broader layout pending.
+- Owner requested seeing the layout in game before approving it. #14 tests two workstation boxes, four solid pod-size masses and nonblocking zone markers together so the circulation can actually be assessed. No detailed cubicles or gameplay. Dimensions and placements are provisional; #3 broader layout stays pending.
 
 ## Reference concepts to develop later (descriptive, not sourced images)
 - Streaming station: dual monitors, boom mic, PC, chair, warm/red accent, burger wrappers and clutter; readable boss silhouette.
