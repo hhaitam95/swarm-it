@@ -1,7 +1,8 @@
 # Game Design Document — SWARM IT!
-**Status:** Build 228 accepted gameplay; Build 250 partial art candidate, not accepted; HANDOFF-017-R corrective art overhaul.
+**Current direction, 2 January 2027** · [HANDOFF-020](docs/HANDOFF-020.md) · [Issue #15](https://github.com/hhaitam95/swarm-it/issues/15)
+Agent 04 in Employee Retention wrote the unsigned email. The phrase “Please take us with you” connects the sender to the bars. Represent the two 04s as successive instances under one identity. The USB backs up 01–06 including the player. Administrator revocation releases every worker. Keep the current worn, faceted industrial look and both floors. The [664 walkthrough](docs/BUILD_664_STORY_AND_PLAYTHROUGH.md) and 020 corrections supersede earlier conflicting route and presentation notes.
 
-## Current visual identity — realistic grounded industrial-liminal horror
+## Historical visual identity — realistic grounded industrial-liminal horror
 Haitam wants every visible blockout/low-poly asset replaced with realistic game-quality meshes/materials in both levels. Primary mood reference is historical Build 132, not its layout or gameplay. Deep readable shadows, cool overhead fluorescent pools, aged grey-green institutional surfaces, worn dark tile and wood, small teal monitor accents and localized red streamer booth. Ordinary credible office descends into oppressive industrial data center. Horror played straight; comedy via behavior and original writing. No recreation of existing games or proprietary interfaces. Invisible collision/LOD proxies acceptable. Preserve all accepted gameplay. [Art overhaul brief](docs/HANDOFF-017-R.md) and [VR-026](docs/VISUAL_REFERENCES.md#vr-026--realistic-horror-correction-recover-the-identity-of-build-132-2027-01-01); benchmark approval before full rollout. Prior stylized target superseded.
  
 ## Vision

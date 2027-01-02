@@ -14,7 +14,12 @@ All milestones are **planned internal labels**, not evidence that corresponding 
 | E08 / v0.8 | Comedy, environmental narrative, optional Easter eggs | Jokes improve game; tension still works |
 | E09 / v0.9–1.0 | Regression, external playtesting, optimization, publish | Release checklist complete and user-approved |
 
-## Current execution order — Build 250 partial / Build 228 accepted
+## Current execution order — 2 January 2027
+1. [HANDOFF-020](docs/HANDOFF-020.md) · [Issue #15](https://github.com/hhaitam95/swarm-it/issues/15) — narrative and emotional polish approved. Preserve 664. Verify on desktop and phone, then owner review.
+2. 021 — proposed fairness, difficulty and recovery testing. No tuning authorized.
+3. 022 — proposed production readiness, rights and performance review. Publication remains separate.
+
+## Historical execution order — Build 250 partial / Build 228 accepted
 1. HANDOFF-017-R A–B: realistic office/booth benchmark; compare to 132 and 250, owner visual gate.
 2. C–E: replace/rebuild all visible low-poly assets across both levels, realistic animation and sound; only after benchmark approval and invocation.
 3. F: full visual coverage, performance/regression QA and rights readiness, then owner acceptance. No release without separate approval.

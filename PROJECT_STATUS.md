@@ -1,10 +1,15 @@
 # Project Status
+**Updated 2 January 2027** · [HANDOFF-020](docs/HANDOFF-020.md) · [Issue #15](https://github.com/hhaitam95/swarm-it/issues/15) · Approved for invocation, awaiting implementation and owner review.
+
+Savi reports gameplay Build 664 (c5d5bd687761) and notes-only save 665 (439a804fe966). Preserve both and all earlier checkpoints. No new Spawn acceptance or release. Read the [664 walkthrough](docs/BUILD_664_STORY_AND_PLAYTHROUGH.md) with the corrections in 020. The office prison and B2 ward coexist. Staged phone checks do not establish continuous clears. Device stability, retries and blind comprehension remain open.
+
+## Historical production records
 **Updated:** 2027-01-01  
 **Planning stage:** HANDOFF-017-R visual correction; 250 partial, not accepted.
 **Playable-game stage:** Build 250 (6b7b089a7f32), unaccepted production review; Build 228 (6f69c10177ef) accepted gameplay rollback.
 **Baseline:** Experimental gameplay Build 132 (`7293871e777f`), retained. **Accepted new sandbox:** Save 139 (`a8df21d7da5a`), four-wall shell in standalone space 12. Previous accepted Save 138 (`2f3fc089ef57`) is shell rollback. Pre-ticket rollback 136 (`0ee7bec8573a`); Save 137 failed live isolation.  
 **Current ticket:** #11 open, A–B visual benchmark ready; #8–10 subordinate; #4–7 accepted/closed.
-**Next gate:** Explicit invocation of 017-R A–B; owner visual approval before C–F rollout. No publishing.
+
 
 ## Build 250 — HANDOFF-017+018 partial report; visual correction required (2027-01-01)
 Savi reported 250 (6b7b089a7f32) as candidate, not owner accepted. Haitam rejected the superficial/stylized direction, wants all visible assets realistic and original Build 132 horror atmosphere. Actual start 229 (52311163daa8) intake boundary fix; preserve accepted 228 (6f69c10177ef), 250, 246 (3be5e87bde0f) recent full-run fallback, 247 (012ac52de103) pre-casework, 132 (7293871e777f), all prior saves. No restore/publication. No new gameplay tuning requested.

@@ -1,12 +1,9 @@
 # SAVI INBOX — Current handoff
 This is the single on-demand communication point from ChatGPT to Savi. **Haitam must manually invoke Savi and explicitly approve implementation.** This file alone does not grant authorization. GitHub is planning-only; Spawn is the source of truth for gameplay.
 
-## READY — HANDOFF-017-R / Issue #11 (2027-01-01)
-**Explicit invocation still required.** Build 250 (6b7b089a7f32) partial visual candidate, not accepted; preserve 250, accepted gameplay rollback 228 (6f69c10177ef), 246, 247, historical 132 and all other saves.
-- Read [full detailed art overhaul](docs/HANDOFF-017-R.md), [VR-026 visual reference board](docs/VISUAL_REFERENCES.md#vr-026--realistic-horror-correction-recover-the-identity-of-build-132-2027-01-01), [lighting schematic](docs/visual-references/horror-lighting-benchmark.svg), [Issue #11](https://github.com/hhaitam95/swarm-it/issues/11) and PROJECT_STATUS.md.
-- Entire game must ultimately have realistic production-quality visual assets, no visible low-poly/blockout models. Recover Build 132 horror mood, not old geometry or gameplay. First implement A–B office/booth lighting and asset benchmark only; record and preserve checkpoint, matched screenshots, realistic asset audit and regression. Stop for owner visual approval. C–F full two-level rollout specified but queued until Haitam approves and explicitly invokes it.
-- Preserve all accepted map/gameplay. No asset imports with undocumented rights, no publicly playable uncleared mic clips, no publication or visibility changes. #8–10 subordinate tracking. Prior combined instructions superseded.
- 
+## READY — [HANDOFF-020](docs/HANDOFF-020.md) · [Issue #15](https://github.com/hhaitam95/swarm-it/issues/15)
+Haitam approved narrative and emotional polish on 2 January 2027. Await manual invocation in Spawn. Agent 04 sent the anonymous email. Leave it unsigned. Read the entire brief before edits. Preserve gameplay 664 (c5d5bd687761), platform record 665 (439a804fe966) and prior saves. Verify actual head. Work only on 020, provide evidence, stop for review. No repeat of 017-R, gameplay tuning, voice selection, publishing or 021/022.
+
 ## Handoff rules
 - Read this file on explicit request; no continuous polling, loops, timers or webhooks.
 - Always confirm the handoff ID, issue number and current Spawn version. Branch views may be cached; if stale or conflicting, request a commit-pinned link or clarification.
