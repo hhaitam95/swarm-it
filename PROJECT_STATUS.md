@@ -1,7 +1,7 @@
 # Project Status
-**Updated 2 January 2027** · [HANDOFF-020](docs/HANDOFF-020.md) · [Issue #15](https://github.com/hhaitam95/swarm-it/issues/15) · Approved for invocation, awaiting implementation and owner review.
+**Updated 2 January 2027** · [HANDOFF-020-C1](docs/HANDOFF-020-C1.md) · [Issue #16](https://github.com/hhaitam95/swarm-it/issues/16) · Ready for explicit invocation.
 
-Savi reports gameplay Build 664 (c5d5bd687761) and notes-only save 665 (439a804fe966). Preserve both and all earlier checkpoints. No new Spawn acceptance or release. Read the [664 walkthrough](docs/BUILD_664_STORY_AND_PLAYTHROUGH.md) with the corrections in 020. The office prison and B2 ward coexist. Staged phone checks do not establish continuous clears. Device stability, retries and blind comprehension remain open.
+Savi reports 673 (ae968b7b1758), HANDOFF-020 stages A–D implemented, staged QA only; owner acceptance still open. Preserve 673, pre-020 gameplay 664 (c5d5bd687761), notes 665 (439a804fe966), all checkpoints 666–672 and earlier saves. Agent 04 anonymous message, 02:17, six-identity backup, B2 transfer and power readability, worker look, shutdown silence and final line implemented as reported. No continuous desktop/phone run, physical audio signoff or blind test. Phone rail overlap and GPU loss remain open. No release. New task is opening presentation only, including the original fictional interactive desktop and optional satire apps; no existing room/puzzle/AI/voice edits. Subsequent chapters and 021/022 deferred.
 
 ## Historical production records
 **Updated:** 2027-01-01  

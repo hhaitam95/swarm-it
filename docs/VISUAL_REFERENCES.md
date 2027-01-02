@@ -1,8 +1,8 @@
 # Visual reference board — SWARM IT!
 **Purpose:** Shared visual language for Haitam, ChatGPT and Savi. Inspiration only, not a final design, implementation ticket, or asset license. No current handoff advances because of a reference.
 
-## Current development priority: HANDOFF-017-R realistic horror correction
-Build 250 partial; 228 accepted gameplay. VR-026 supersedes earlier stylized mood. See [full handoff](HANDOFF-017-R.md). A–B benchmark gate then C–F full visible asset replacement on approval. No publishing.
+## Current development priority: Chapter 1 opening
+[HANDOFF-020-C1](HANDOFF-020-C1.md) / #16; see VR-027 below. Reported Build 673 preserved, acceptance pending. Earlier visual references historical or additional context, not authorization.
 
 ## Reference library
 | ID | Stage | Reference (click to view) | What to take from it | What NOT to copy |
@@ -396,3 +396,18 @@ These sources were found through web search. External artwork and photos are vis
 | [Poly Haven Furniture](https://polyhaven.com/models/furniture) | Candidate catalogue for racks, storage cart or bunk only if native import and performance support. |
 
 Use appropriate small texture variants starting ~1K/2K for near hero surfaces and lower for repeated props; not source 8K/16K by default. Normal/roughness/AO only if supported and efficient; avoid geometry displacement and new collisions. Asset site license does not establish rights for the existing third-party boss head/likeness, user-provided mic clips, or trademarks.
+
+
+## VR-027 — Chapter 1 opening
+User supplied screenshots of assignment and anonymous email; exact source files retained here, including chat overlay artifacts that must NOT be reproduced. New original SVGs adapt them to a fictional corporate desktop, not a copy of an existing proprietary OS. No external images or assets used in this packet.
+
+| Reference | Use |
+|---|---|
+| [Assignment screenshot](visuals/chapter-01/assignment-reference.webp) | Exact text, color and progress example; not actual game capture. |
+| [Email screenshot](visuals/chapter-01/email-reference.webp) | Exact anonymous mail and tone; ignore screenshot overlay. |
+| [Desktop SVG](visuals/chapter-01/desktop.svg) | Original dock + work window (72% illustration only). |
+| [Notification SVG](visuals/chapter-01/notification.svg) | Completion, one new message, user clicks to open. |
+| [Inbox SVG](visuals/chapter-01/inbox.svg) | Readable modal with anonymous text and return action. |
+| [Storyboard SVG](visuals/chapter-01/storyboard.svg) | Silent fade, keyboard, desktop, email, camera pullback, title. Schematic, not a rendered room. |
+
+Use [full brief](HANDOFF-020-C1.md) for all exact interactions and timing. Current 673 monitor views and permitted project assets are the in-engine benchmark. All SVG timings, colors, layout and provisional app names are implementation guidance, not measured game behavior.

@@ -15,9 +15,9 @@ All milestones are **planned internal labels**, not evidence that corresponding 
 | E09 / v0.9–1.0 | Regression, external playtesting, optimization, publish | Release checklist complete and user-approved |
 
 ## Current execution order — 2 January 2027
-1. [HANDOFF-020](docs/HANDOFF-020.md) · [Issue #15](https://github.com/hhaitam95/swarm-it/issues/15) — narrative and emotional polish approved. Preserve 664. Verify on desktop and phone, then owner review.
-2. 021 — proposed fairness, difficulty and recovery testing. No tuning authorized.
-3. 022 — proposed production readiness, rights and performance review. Publication remains separate.
+1. HANDOFF-020 / #15 reported Build 673, pending owner acceptance; preserve 664 and 673. Continuous QA open.
+2. [HANDOFF-020-C1](docs/HANDOFF-020-C1.md) / [#16](https://github.com/hhaitam95/swarm-it/issues/16) — Chapter 1 opening only. Implement after explicit invocation; review separately before moving to next scene/room. 
+3. Remaining chapters/rooms, fairness and recovery (021), readiness/rights/performance (022) remain deferred. No publication authorized.
 
 ## Historical execution order — Build 250 partial / Build 228 accepted
 1. HANDOFF-017-R A–B: realistic office/booth benchmark; compare to 132 and 250, owner visual gate.
